@@ -1,9 +1,9 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-11-29T15:34:08.569470+00:00",
+  "generated_at": "2026-11-30T09:34:45.692527+00:00",
   "summary": {
-    "games": 3849,
-    "projects": 4304,
+    "games": 3850,
+    "projects": 4305,
     "source_records": 4358,
     "platforms": 86,
     "sources": 4,
@@ -162,11 +162,11 @@
         15
       ],
       [
-        "Nintendo Switch 2",
-        14
+        "PC (DOS)",
+        15
       ],
       [
-        "PC (DOS)",
+        "Nintendo Switch 2",
         14
       ],
       [
@@ -389,7 +389,7 @@
       ],
       [
         "port",
-        883
+        884
       ],
       [
         "tool",
@@ -399,7 +399,7 @@
     "statuses": [
       [
         "released",
-        2098
+        2099
       ],
       [
         "in-progress",
@@ -428,6 +428,921 @@
     ]
   },
   "games": [
+    {
+      "id": "the-lord-of-the-rings-the-return-of-the-king-and-the-two-towers--xbox",
+      "title": "The Lord of the Rings: The Return of the King and The Two Towers",
+      "platform": "Xbox",
+      "projects": [
+        {
+          "id": "sig-the-lord-of-the-rings-the-return-of-the-king-and-the-two-towers-athelas-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/athelas/",
+              "source_id": "p/athelas",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "The Lord of the Rings: The Return of the King and The Two Towers",
+          "platform": "Xbox",
+          "type": "recomp",
+          "project": "Athelas",
+          "project_url": "https://www.recompsoftware.com/p/athelas/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "1.9.5Nov",
+          "made": "AI-assisted",
+          "stars": 230,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "the-elder-scrolls-v-skyrim--pc-windows",
+      "title": "The Elder Scrolls V: Skyrim",
+      "platform": "PC (Windows)",
+      "projects": [
+        {
+          "id": "sig-the-elder-scrolls-v-skyrim-skyrim-2011-for-android-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/skyrim-android/",
+              "source_id": "p/skyrim-android",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "The Elder Scrolls V: Skyrim",
+          "platform": "PC (Windows)",
+          "type": "recomp",
+          "project": "Skyrim (2011) for Android",
+          "project_url": "https://www.recompsoftware.com/p/skyrim-android/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "0.50.1Nov",
+          "made": "Not stated",
+          "stars": 447,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "stunt-race-fx--snes",
+      "title": "Stunt Race FX",
+      "platform": "SNES",
+      "projects": [
+        {
+          "id": "sig-stunt-race-fx-stunt-race-fx-decompilation-decomp",
+          "evidence": [
+            {
+              "source": "recomp-software-decomp",
+              "source_url": "https://www.recompsoftware.com/p/stunt-race-fx-decomp/",
+              "source_id": "p/stunt-race-fx-decomp",
+              "claimed": false,
+              "status": "complete",
+              "type": "decomp",
+              "platform": "SNES",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Stunt Race FX",
+          "platform": "SNES",
+          "type": "decomp",
+          "project": "Stunt Race FX decompilation",
+          "project_url": "https://www.recompsoftware.com/p/stunt-race-fx-decomp/",
+          "status": "complete",
+          "last_activity": "2026-11-30",
+          "release": "v0.995Nov",
+          "made": "Not stated",
+          "stars": 96,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "complete"
+      ],
+      "sources": [
+        "recomp-software-decomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "complete",
+      "has_conflict": false
+    },
+    {
+      "id": "robert-ludlum-s-the-bourne-conspiracy--xbox-360",
+      "title": "Robert Ludlum's The Bourne Conspiracy",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "sig-robert-ludlum-s-the-bourne-conspiracy-the-bourne-conspiracy-xbox-360-recompilation-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/bourne-conspiracy-x360-recomp/",
+              "source_id": "p/bourne-conspiracy-x360-recomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Robert Ludlum's The Bourne Conspiracy",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "The Bourne Conspiracy - Xbox 360 Recompilation",
+          "project_url": "https://www.recompsoftware.com/p/bourne-conspiracy-x360-recomp/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "v0.3.8Nov",
+          "made": "AI-assisted",
+          "stars": 48,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "project-gotham-racing-4--xbox-360",
+      "title": "Project Gotham Racing 4",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "sig-project-gotham-racing-4-pgr4-regpu-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/pgr4-regpu/",
+              "source_id": "p/pgr4-regpu",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Project Gotham Racing 4",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "PGR4 ReGPU",
+          "project_url": "https://www.recompsoftware.com/p/pgr4-regpu/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "v0.4.1Nov",
+          "made": "AI-assisted",
+          "stars": 114,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "repo-beatrixzy-pgr4-recomp",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "beatrixzy-pgr4-recomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-28"
+            }
+          ],
+          "embedded_sources": [
+            "quiver",
+            "samidy",
+            "unbaked"
+          ],
+          "game": "Project Gotham Racing 4",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "PGR4-Recomp",
+          "project_url": "https://github.com/beatrixzy/PGR4-Recomp",
+          "repo": "beatrixzy/PGR4-Recomp",
+          "status": "released",
+          "last_activity": "2026-11-28",
+          "release": "v2.0.2",
+          "stars": 284,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-project-gotham-racing-4-pgr4-recomp-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/pgr4-recomp/",
+              "source_id": "p/pgr4-recomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-23"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Project Gotham Racing 4",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "PGR4 Recomp",
+          "project_url": "https://www.recompsoftware.com/p/pgr4-recomp/",
+          "status": "released",
+          "last_activity": "2026-11-23",
+          "release": "v2.0.2Nov",
+          "made": "Not stated",
+          "stars": 286,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-project-gotham-racing-4-pgr4-native-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/pgr4-native/",
+              "source_id": "p/pgr4-native",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-10-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Project Gotham Racing 4",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "pgr4-native",
+          "project_url": "https://www.recompsoftware.com/p/pgr4-native/",
+          "status": "released",
+          "last_activity": "2026-10-29",
+          "release": "v0.3.0Oct",
+          "made": "AI-assisted",
+          "stars": 75,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 4,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games",
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "pokemon-pokopia--nintendo-switch-2",
+      "title": "Pokémon Pokopia",
+      "platform": "Nintendo Switch 2",
+      "projects": [
+        {
+          "id": "sig-pokemon-pokopia-recompia-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/recompia/",
+              "source_id": "p/recompia",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Nintendo Switch 2",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Pokémon Pokopia",
+          "platform": "Nintendo Switch 2",
+          "type": "recomp",
+          "project": "Recompia",
+          "project_url": "https://www.recompsoftware.com/p/recompia/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "v0.19.0Nov",
+          "made": "AI-generated",
+          "stars": 1100,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-pokemon-pokopia-pokopia-recomp-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/pokopia-recomp/",
+              "source_id": "p/pokopia-recomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Nintendo Switch 2",
+              "last_activity": "2026-11-04"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Pokémon Pokopia",
+          "platform": "Nintendo Switch 2",
+          "type": "recomp",
+          "project": "Pokopia Recomp",
+          "project_url": "https://www.recompsoftware.com/p/pokopia-recomp/",
+          "status": "released",
+          "last_activity": "2026-11-04",
+          "release": "v0.2.0Nov",
+          "made": "Not stated",
+          "stars": 536,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 2,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "namco-system-21-22-and-23-arcade-games--arcade",
+      "title": "Namco System 21, 22 and 23 arcade games",
+      "platform": "Arcade",
+      "projects": [
+        {
+          "id": "sig-namco-system-21-22-and-23-arcade-games-namco-2x-systems-for-pc-decomp",
+          "evidence": [
+            {
+              "source": "recomp-software-decomp",
+              "source_url": "https://www.recompsoftware.com/p/namco-2x-pc/",
+              "source_id": "p/namco-2x-pc",
+              "claimed": false,
+              "status": "released",
+              "type": "decomp",
+              "platform": "Arcade",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Namco System 21, 22 and 23 arcade games",
+          "platform": "Arcade",
+          "type": "decomp",
+          "project": "Namco 2x Systems for PC",
+          "project_url": "https://www.recompsoftware.com/p/namco-2x-pc/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "0.11.0Nov",
+          "made": "Not stated",
+          "stars": 316,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-decomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "mario-party-2--n64",
+      "title": "Mario Party 2",
+      "platform": "N64",
+      "projects": [
+        {
+          "id": "sig-mario-party-2-mario-party-2-recompiled-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/mario-party-2-recompiled/",
+              "source_id": "p/mario-party-2-recompiled",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "N64",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Mario Party 2",
+          "platform": "N64",
+          "type": "recomp",
+          "project": "Mario Party 2: Recompiled",
+          "project_url": "https://www.recompsoftware.com/p/mario-party-2-recompiled/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "v0.2.27Nov",
+          "made": "AI-generated",
+          "stars": 36,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "repo-mariopartyrd-marioparty2",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "mariopartyrd-marioparty2",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "decomp",
+              "platform": "N64",
+              "last_activity": "2026-04-26"
+            }
+          ],
+          "embedded_sources": [
+            "charlotte",
+            "samidy",
+            "unbaked"
+          ],
+          "game": "Mario Party 2",
+          "platform": "N64",
+          "type": "decomp",
+          "project": "marioparty2",
+          "project_url": "https://github.com/mariopartyrd/marioparty2",
+          "repo": "mariopartyrd/marioparty2",
+          "status": "in-progress",
+          "last_activity": "2026-04-26",
+          "stars": 56,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-mario-party-2-mario-party-2-decompilation-decomp",
+          "evidence": [
+            {
+              "source": "recomp-software-decomp",
+              "source_url": "https://www.recompsoftware.com/p/marioparty2-decomp/",
+              "source_id": "p/marioparty2-decomp",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "decomp",
+              "platform": "N64",
+              "last_activity": null
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Mario Party 2",
+          "platform": "N64",
+          "type": "decomp",
+          "project": "Mario Party 2 Decompilation",
+          "project_url": "https://www.recompsoftware.com/p/marioparty2-decomp/",
+          "status": "in-progress",
+          "made": "Human-led",
+          "stars": 56,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 3,
+      "types": [
+        "decomp",
+        "recomp"
+      ],
+      "statuses": [
+        "in-progress",
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games",
+        "recomp-software-decomp",
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "mario-party--n64",
+      "title": "Mario Party",
+      "platform": "N64",
+      "projects": [
+        {
+          "id": "sig-mario-party-mario-party-recompiled-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/mario-party-recompiled/",
+              "source_id": "p/mario-party-recompiled",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "N64",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Mario Party",
+          "platform": "N64",
+          "type": "recomp",
+          "project": "Mario Party: Recompiled",
+          "project_url": "https://www.recompsoftware.com/p/mario-party-recompiled/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "v0.2.39Nov",
+          "made": "AI-generated",
+          "stars": 52,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "lego-island--pc-windows",
+      "title": "LEGO Island",
+      "platform": "PC (Windows)",
+      "projects": [
+        {
+          "id": "sig-lego-island-lego-island-decompilation-isle-decomp",
+          "evidence": [
+            {
+              "source": "recomp-software-decomp",
+              "source_url": "https://www.recompsoftware.com/p/isle-decomp/",
+              "source_id": "p/isle-decomp",
+              "claimed": false,
+              "status": "complete",
+              "type": "decomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "LEGO Island",
+          "platform": "PC (Windows)",
+          "type": "decomp",
+          "project": "LEGO Island decompilation (isle)",
+          "project_url": "https://www.recompsoftware.com/p/isle-decomp/",
+          "status": "complete",
+          "last_activity": "2026-11-30",
+          "release": "continuousNov",
+          "progress": 100.0,
+          "made": "Not stated",
+          "stars": 3500,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "repo-isledecomp-isle",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "isledecomp-isle",
+              "claimed": false,
+              "status": "released",
+              "type": "decomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-11-24"
+            }
+          ],
+          "embedded_sources": [
+            "charlotte",
+            "unbaked"
+          ],
+          "game": "Lego Island",
+          "platform": "PC (Windows)",
+          "type": "decomp",
+          "project": "isle",
+          "project_url": "https://github.com/isledecomp/isle",
+          "repo": "isledecomp/isle",
+          "status": "released",
+          "last_activity": "2026-11-24",
+          "release": "continuous",
+          "stars": 3505,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-lego-island-lego-island-port",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "lego-island",
+              "claimed": false,
+              "status": "unknown",
+              "type": "port",
+              "platform": "PC (Windows)",
+              "last_activity": null
+            }
+          ],
+          "embedded_sources": [
+            "recompiledgames.com"
+          ],
+          "game": "LEGO Island",
+          "platform": "PC (Windows)",
+          "type": "port",
+          "project": "LEGO Island",
+          "project_url": "https://isle.pizza",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 3,
+      "types": [
+        "decomp",
+        "port"
+      ],
+      "statuses": [
+        "complete",
+        "released",
+        "unknown"
+      ],
+      "sources": [
+        "awesome-decomp-games",
+        "recomp-software-decomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "complete",
+      "has_conflict": false
+    },
+    {
+      "id": "final-fantasy-vii--pc-windows",
+      "title": "Final Fantasy VII",
+      "platform": "PC (Windows)",
+      "projects": [
+        {
+          "id": "sig-final-fantasy-vii-ff7recomp-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/ff7-recomp-android/",
+              "source_id": "p/ff7-recomp-android",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Final Fantasy VII",
+          "platform": "PC (Windows)",
+          "type": "recomp",
+          "project": "FF7Recomp",
+          "project_url": "https://www.recompsoftware.com/p/ff7-recomp-android/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "v1.1.65Nov",
+          "made": "AI-generated",
+          "stars": 128,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "eye-of-the-beholder--pc-dos",
+      "title": "Eye of the Beholder",
+      "platform": "PC (DOS)",
+      "projects": [
+        {
+          "id": "repo-buyukcaglar-eob",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/eye-of-the-beholder-pc-dos-2",
+              "source_id": "eye-of-the-beholder-buyukcaglar",
+              "claimed": false,
+              "status": "released",
+              "type": "port",
+              "platform": "PC (DOS)",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Eye of the Beholder",
+          "platform": "PC (DOS)",
+          "type": "port",
+          "project": "Eye of the Beholder 64bit",
+          "project_url": "https://github.com/Buyukcaglar/eob",
+          "repo": "Buyukcaglar/eob",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "v1.0.0",
+          "targets": [
+            "Windows",
+            "macOS",
+            "Linux"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "port"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "chrono-trigger-ds--nds",
+      "title": "Chrono Trigger (DS)",
+      "platform": "NDS",
+      "projects": [
+        {
+          "id": "sig-chrono-trigger-ds-egg-of-time-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/egg-of-time/",
+              "source_id": "p/egg-of-time",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "NDS",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Chrono Trigger (DS)",
+          "platform": "NDS",
+          "type": "recomp",
+          "project": "Egg of Time",
+          "project_url": "https://www.recompsoftware.com/p/egg-of-time/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "v1.6.2Nov",
+          "made": "AI-generated",
+          "stars": 149,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "capcom-cps-2-arcade-games--arcade",
+      "title": "Capcom CPS-2 arcade games",
+      "platform": "Arcade",
+      "projects": [
+        {
+          "id": "sig-capcom-cps-2-arcade-games-cps-2-recomp-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/cps2-recomp/",
+              "source_id": "p/cps2-recomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Arcade",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Capcom CPS-2 arcade games",
+          "platform": "Arcade",
+          "type": "recomp",
+          "project": "CPS-2 Recomp",
+          "project_url": "https://www.recompsoftware.com/p/cps2-recomp/",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "v2.0.0Nov",
+          "made": "Not stated",
+          "stars": 224,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
     {
       "id": "zero-k--unknown",
       "title": "Zero-K",
@@ -1583,7 +2498,7 @@
           "project": "Rood Reverse",
           "project_url": "https://www.recompsoftware.com/p/rood-reverse/",
           "status": "in-progress",
-          "progress": 96.15,
+          "progress": 96.41,
           "made": "Not stated",
           "stars": 197,
           "conflicts": {},
@@ -2096,7 +3011,7 @@
           "last_activity": "2026-11-15",
           "release": "v0.12.0Nov",
           "made": "AI-assisted",
-          "stars": 690,
+          "stars": 691,
           "conflicts": {},
           "targets": []
         },
@@ -2494,7 +3409,7 @@
               "status": "in-progress",
               "type": "recomp",
               "platform": "Nintendo Switch",
-              "last_activity": "2026-11-28"
+              "last_activity": "2026-11-29"
             }
           ],
           "embedded_sources": [],
@@ -2504,10 +3419,10 @@
           "project": "Savage Wind Recomp",
           "project_url": "https://www.recompsoftware.com/p/savage-wind-recomp/",
           "status": "in-progress",
-          "last_activity": "2026-11-28",
-          "release": "v0.7.0-beta.1Nov",
+          "last_activity": "2026-11-29",
+          "release": "nightlyNov",
           "made": "AI-generated",
-          "stars": 5300,
+          "stars": 5400,
           "conflicts": {},
           "targets": []
         },
@@ -2782,6 +3697,54 @@
       ],
       "sources": [
         "awesome-decomp-games"
+      ],
+      "last_activity": "2026-11-29",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "the-bigs-2--xbox-360",
+      "title": "The Bigs 2",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "sig-the-bigs-2-the-bigs-2-recompiled-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/thebigs2-recomp/",
+              "source_id": "p/thebigs2-recomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "The Bigs 2",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "The Bigs 2 Recompiled",
+          "project_url": "https://www.recompsoftware.com/p/thebigs2-recomp/",
+          "status": "released",
+          "last_activity": "2026-11-29",
+          "release": "v1.5.5Nov",
+          "made": "Not stated",
+          "stars": 19,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-29",
       "best_status": "released",
@@ -3208,7 +4171,7 @@
           "project": "Garigari",
           "project_url": "https://www.recompsoftware.com/p/garigari/",
           "status": "in-progress",
-          "progress": 20.96,
+          "progress": 21.01,
           "made": "Not stated",
           "stars": 107,
           "conflicts": {},
@@ -3831,7 +4794,7 @@
           "last_activity": "2026-10-18",
           "release": "v0.52.1Oct",
           "made": "AI-assisted",
-          "stars": 133,
+          "stars": 134,
           "conflicts": {},
           "targets": []
         },
@@ -4090,6 +5053,54 @@
       ],
       "last_activity": "2026-11-29",
       "best_status": "in-progress",
+      "has_conflict": false
+    },
+    {
+      "id": "shadow-tower--ps1",
+      "title": "Shadow Tower",
+      "platform": "PS1",
+      "projects": [
+        {
+          "id": "sig-shadow-tower-reshadowtower-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/reshadowtower/",
+              "source_id": "p/reshadowtower",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PS1",
+              "last_activity": "2026-11-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Shadow Tower",
+          "platform": "PS1",
+          "type": "recomp",
+          "project": "ReShadowTower",
+          "project_url": "https://www.recompsoftware.com/p/reshadowtower/",
+          "status": "released",
+          "last_activity": "2026-11-29",
+          "release": "v0.4.0Nov",
+          "made": "Not stated",
+          "stars": 59,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-29",
+      "best_status": "released",
       "has_conflict": false
     },
     {
@@ -4596,54 +5607,6 @@
       "has_conflict": false
     },
     {
-      "id": "robert-ludlum-s-the-bourne-conspiracy--xbox-360",
-      "title": "Robert Ludlum's The Bourne Conspiracy",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "sig-robert-ludlum-s-the-bourne-conspiracy-the-bourne-conspiracy-xbox-360-recompilation-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/bourne-conspiracy-x360-recomp/",
-              "source_id": "p/bourne-conspiracy-x360-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-29"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Robert Ludlum's The Bourne Conspiracy",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "The Bourne Conspiracy - Xbox 360 Recompilation",
-          "project_url": "https://www.recompsoftware.com/p/bourne-conspiracy-x360-recomp/",
-          "status": "released",
-          "last_activity": "2026-11-29",
-          "release": "v0.3.7Nov",
-          "made": "AI-assisted",
-          "stars": 48,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-29",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "resident-evil-code-veronica-x-re-code-veronica-ps3-hd-recomp-pc--ps3",
       "title": "Resident Evil Code: Veronica X (RE-Code-Veronica-PS3-HD-Recomp-PC)",
       "platform": "PS3",
@@ -5096,143 +6059,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-11-29",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "project-gotham-racing-4--xbox-360",
-      "title": "Project Gotham Racing 4",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "sig-project-gotham-racing-4-pgr4-regpu-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/pgr4-regpu/",
-              "source_id": "p/pgr4-regpu",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-29"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Project Gotham Racing 4",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "PGR4 ReGPU",
-          "project_url": "https://www.recompsoftware.com/p/pgr4-regpu/",
-          "status": "released",
-          "last_activity": "2026-11-29",
-          "release": "v0.4.0Nov",
-          "made": "AI-assisted",
-          "stars": 114,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "repo-beatrixzy-pgr4-recomp",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "beatrixzy-pgr4-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-28"
-            }
-          ],
-          "embedded_sources": [
-            "quiver",
-            "samidy",
-            "unbaked"
-          ],
-          "game": "Project Gotham Racing 4",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "PGR4-Recomp",
-          "project_url": "https://github.com/beatrixzy/PGR4-Recomp",
-          "repo": "beatrixzy/PGR4-Recomp",
-          "status": "released",
-          "last_activity": "2026-11-28",
-          "release": "v2.0.2",
-          "stars": 284,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-project-gotham-racing-4-pgr4-recomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/pgr4-recomp/",
-              "source_id": "p/pgr4-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-23"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Project Gotham Racing 4",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "PGR4 Recomp",
-          "project_url": "https://www.recompsoftware.com/p/pgr4-recomp/",
-          "status": "released",
-          "last_activity": "2026-11-23",
-          "release": "v2.0.2Nov",
-          "made": "Not stated",
-          "stars": 284,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-project-gotham-racing-4-pgr4-native-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/pgr4-native/",
-              "source_id": "p/pgr4-native",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-10-29"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Project Gotham Racing 4",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "pgr4-native",
-          "project_url": "https://www.recompsoftware.com/p/pgr4-native/",
-          "status": "released",
-          "last_activity": "2026-10-29",
-          "release": "v0.3.0Oct",
-          "made": "AI-assisted",
-          "stars": 75,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 4,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-29",
       "best_status": "released",
@@ -6332,9 +7158,9 @@
           "project_url": "https://www.recompsoftware.com/p/ng2recomp/",
           "status": "released",
           "last_activity": "2026-11-29",
-          "release": "v0.9.2Nov",
+          "release": "v0.9.3Nov",
           "made": "AI-assisted",
-          "stars": 369,
+          "stars": 371,
           "conflicts": {},
           "targets": []
         },
@@ -6396,6 +7222,54 @@
         }
       ],
       "project_count": 3,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-29",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "ninja-gaiden-black--xbox",
+      "title": "Ninja Gaiden Black",
+      "platform": "Xbox",
+      "projects": [
+        {
+          "id": "sig-ninja-gaiden-black-ninja-gaiden-black-recompiled-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/ngbrecomp/",
+              "source_id": "p/ngbrecomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox",
+              "last_activity": "2026-11-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Ninja Gaiden Black",
+          "platform": "Xbox",
+          "type": "recomp",
+          "project": "Ninja Gaiden Black Recompiled",
+          "project_url": "https://www.recompsoftware.com/p/ngbrecomp/",
+          "status": "released",
+          "last_activity": "2026-11-29",
+          "release": "v1.0.6Nov",
+          "made": "AI-assisted",
+          "stars": 414,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
       "types": [
         "recomp"
       ],
@@ -6709,6 +7583,54 @@
       ],
       "sources": [
         "awesome-decomp-games"
+      ],
+      "last_activity": "2026-11-29",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "monster-hunter-freedom-unite--playstation-portable",
+      "title": "Monster Hunter Freedom Unite",
+      "platform": "PlayStation Portable",
+      "projects": [
+        {
+          "id": "sig-monster-hunter-freedom-unite-mhforever-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/mhforever/",
+              "source_id": "p/mhforever",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PlayStation Portable",
+              "last_activity": "2026-11-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Monster Hunter Freedom Unite",
+          "platform": "PlayStation Portable",
+          "type": "recomp",
+          "project": "MHForever",
+          "project_url": "https://www.recompsoftware.com/p/mhforever/",
+          "status": "released",
+          "last_activity": "2026-11-29",
+          "release": "v0.13.2Nov",
+          "made": "AI-assisted",
+          "stars": 107,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-29",
       "best_status": "released",
@@ -7067,163 +7989,6 @@
       "has_conflict": false
     },
     {
-      "id": "mario-party-2--n64",
-      "title": "Mario Party 2",
-      "platform": "N64",
-      "projects": [
-        {
-          "id": "sig-mario-party-2-mario-party-2-recompiled-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/mario-party-2-recompiled/",
-              "source_id": "p/mario-party-2-recompiled",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "N64",
-              "last_activity": "2026-11-29"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Mario Party 2",
-          "platform": "N64",
-          "type": "recomp",
-          "project": "Mario Party 2: Recompiled",
-          "project_url": "https://www.recompsoftware.com/p/mario-party-2-recompiled/",
-          "status": "released",
-          "last_activity": "2026-11-29",
-          "release": "v0.2.26Nov",
-          "made": "AI-generated",
-          "stars": 36,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "repo-mariopartyrd-marioparty2",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "mariopartyrd-marioparty2",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": "2026-04-26"
-            }
-          ],
-          "embedded_sources": [
-            "charlotte",
-            "samidy",
-            "unbaked"
-          ],
-          "game": "Mario Party 2",
-          "platform": "N64",
-          "type": "decomp",
-          "project": "marioparty2",
-          "project_url": "https://github.com/mariopartyrd/marioparty2",
-          "repo": "mariopartyrd/marioparty2",
-          "status": "in-progress",
-          "last_activity": "2026-04-26",
-          "stars": 56,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-mario-party-2-mario-party-2-decompilation-decomp",
-          "evidence": [
-            {
-              "source": "recomp-software-decomp",
-              "source_url": "https://www.recompsoftware.com/p/marioparty2-decomp/",
-              "source_id": "p/marioparty2-decomp",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": null
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Mario Party 2",
-          "platform": "N64",
-          "type": "decomp",
-          "project": "Mario Party 2 Decompilation",
-          "project_url": "https://www.recompsoftware.com/p/marioparty2-decomp/",
-          "status": "in-progress",
-          "made": "Human-led",
-          "stars": 56,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 3,
-      "types": [
-        "decomp",
-        "recomp"
-      ],
-      "statuses": [
-        "in-progress",
-        "released"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp-software-decomp",
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-29",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "mario-party--n64",
-      "title": "Mario Party",
-      "platform": "N64",
-      "projects": [
-        {
-          "id": "sig-mario-party-mario-party-recompiled-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/mario-party-recompiled/",
-              "source_id": "p/mario-party-recompiled",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "N64",
-              "last_activity": "2026-11-29"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Mario Party",
-          "platform": "N64",
-          "type": "recomp",
-          "project": "Mario Party: Recompiled",
-          "project_url": "https://www.recompsoftware.com/p/mario-party-recompiled/",
-          "status": "released",
-          "last_activity": "2026-11-29",
-          "release": "v0.2.38Nov",
-          "made": "AI-generated",
-          "stars": 52,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-29",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "mario-kart-world-mario-kart-world-recomp--switch2",
       "title": "Mario Kart World (Mario Kart World Recomp)",
       "platform": "switch2",
@@ -7332,7 +8097,7 @@
           "last_activity": "2026-11-23",
           "release": "0.2.3cNov",
           "made": "AI-assisted",
-          "stars": 153,
+          "stars": 155,
           "conflicts": {},
           "targets": []
         }
@@ -8070,7 +8835,7 @@
           "last_activity": "2026-10-30",
           "release": "v1.3.2Oct",
           "made": "AI-assisted",
-          "stars": 47,
+          "stars": 48,
           "conflicts": {},
           "targets": []
         },
@@ -8897,9 +9662,9 @@
           "project": "God Hand decompilation",
           "project_url": "https://www.recompsoftware.com/p/god-hand-decomp/",
           "status": "in-progress",
-          "progress": 59.06,
+          "progress": 59.05,
           "made": "Not stated",
-          "stars": 107,
+          "stars": 106,
           "conflicts": {},
           "targets": []
         }
@@ -9073,6 +9838,82 @@
       "has_conflict": false
     },
     {
+      "id": "forza-horizon--xbox-360",
+      "title": "Forza Horizon",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "sig-forza-horizon-forza-horizon-1-reimagined-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/forza-horizon-1-reimagined/",
+              "source_id": "p/forza-horizon-1-reimagined",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Forza Horizon",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "Forza Horizon 1 ReImagined",
+          "project_url": "https://www.recompsoftware.com/p/forza-horizon-1-reimagined/",
+          "status": "released",
+          "last_activity": "2026-11-29",
+          "release": "v0.4.3Nov",
+          "made": "AI-assisted",
+          "stars": 514,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-forza-horizon-pinyon-shift-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/pinyon-shift/",
+              "source_id": "p/pinyon-shift",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-20"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Forza Horizon",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "Pinyon Shift",
+          "project_url": "https://www.recompsoftware.com/p/pinyon-shift/",
+          "status": "released",
+          "last_activity": "2026-11-20",
+          "release": "v0.9.5Nov",
+          "made": "Not stated",
+          "stars": 1100,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 2,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-29",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
       "id": "fire-emblem-fortune-s-weave-fefw-recomp--switch2",
       "title": "Fire Emblem: Fortune's Weave (fefw-recomp)",
       "platform": "switch2",
@@ -9119,6 +9960,54 @@
       ],
       "sources": [
         "awesome-decomp-games"
+      ],
+      "last_activity": "2026-11-29",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "final-fantasy-xi--pc-windows",
+      "title": "Final Fantasy XI",
+      "platform": "PC (Windows)",
+      "projects": [
+        {
+          "id": "sig-final-fantasy-xi-xi-on-anything-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/xi-on-anything/",
+              "source_id": "p/xi-on-anything",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-11-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Final Fantasy XI",
+          "platform": "PC (Windows)",
+          "type": "recomp",
+          "project": "XI on Anything",
+          "project_url": "https://www.recompsoftware.com/p/xi-on-anything/",
+          "status": "released",
+          "last_activity": "2026-11-29",
+          "release": "v0.4.1Nov",
+          "made": "AI-assisted",
+          "stars": 46,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-29",
       "best_status": "released",
@@ -9660,6 +10549,54 @@
       "has_conflict": false
     },
     {
+      "id": "dragon-ball-z-burst-limit--xbox-360",
+      "title": "Dragon Ball Z: Burst Limit",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "sig-dragon-ball-z-burst-limit-dragon-ball-z-burst-limit-recompiled-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/dbz-burst-limit-recompiled/",
+              "source_id": "p/dbz-burst-limit-recompiled",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Dragon Ball Z: Burst Limit",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "Dragon Ball Z: Burst Limit Recompiled",
+          "project_url": "https://www.recompsoftware.com/p/dbz-burst-limit-recompiled/",
+          "status": "released",
+          "last_activity": "2026-11-29",
+          "release": "v0.8.3Nov",
+          "made": "Not stated",
+          "stars": 132,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-29",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
       "id": "dosbox-x--pc-windows",
       "title": "DOSBox-X",
       "platform": "PC (Windows)",
@@ -10121,6 +11058,82 @@
       "has_conflict": false
     },
     {
+      "id": "demon-s-souls--ps3",
+      "title": "Demon's Souls",
+      "platform": "PS3",
+      "projects": [
+        {
+          "id": "sig-demon-s-souls-demon-s-souls-recomp-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/demons-souls-recomp/",
+              "source_id": "p/demons-souls-recomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PS3",
+              "last_activity": "2026-11-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Demon's Souls",
+          "platform": "PS3",
+          "type": "recomp",
+          "project": "Demon's Souls Recomp",
+          "project_url": "https://www.recompsoftware.com/p/demons-souls-recomp/",
+          "status": "released",
+          "last_activity": "2026-11-29",
+          "release": "v2026.11.29Nov",
+          "made": "AI-assisted",
+          "stars": 279,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-demon-s-souls-soulbrandt-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/soulbrandt/",
+              "source_id": "p/soulbrandt",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PS3",
+              "last_activity": "2026-11-28"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Demon's Souls",
+          "platform": "PS3",
+          "type": "recomp",
+          "project": "Soulbrandt",
+          "project_url": "https://www.recompsoftware.com/p/soulbrandt/",
+          "status": "released",
+          "last_activity": "2026-11-28",
+          "release": "v0.2.1Nov",
+          "made": "AI-assisted",
+          "stars": 621,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 2,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-29",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
       "id": "daytona-usa-daytona-usa-rexglue-recompilation--xbox-360",
       "title": "Daytona USA (Daytona USA ReXGlue Recompilation)",
       "platform": "Xbox 360",
@@ -10241,16 +11254,6 @@
               "type": "recomp",
               "platform": "Xbox 360",
               "last_activity": "2026-11-29"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/crash-mind-over-mutant-xbox-360",
-              "source_id": "crash-mind-over-mutant-maxilure",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-29"
             }
           ],
           "embedded_sources": [
@@ -10261,7 +11264,7 @@
           "game": "Crash: Mind over Mutant",
           "platform": "Xbox 360",
           "type": "recomp",
-          "project": "Maxilure/MindOver-Recomp",
+          "project": "MindOver-Recomp",
           "project_url": "https://github.com/Maxilure/MindOver-Recomp",
           "repo": "Maxilure/MindOver-Recomp",
           "status": "released",
@@ -10269,11 +11272,8 @@
           "release": "v0.2.2-alpha.5",
           "made": "AI-flagged",
           "stars": 51,
-          "toolchain": "Rexglue",
-          "targets": [
-            "Windows"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -10284,8 +11284,7 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-11-29",
       "best_status": "released",
@@ -10620,7 +11619,7 @@
           "last_activity": "2026-10-28",
           "release": "v1.4.7Oct",
           "made": "Not stated",
-          "stars": 201,
+          "stars": 203,
           "conflicts": {},
           "targets": []
         },
@@ -12994,6 +13993,115 @@
       "has_conflict": false
     },
     {
+      "id": "blue-dragon--xbox-360",
+      "title": "Blue Dragon",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "sig-blue-dragon-re-blue-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/reblue/",
+              "source_id": "p/reblue",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Blue Dragon",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "re:Blue",
+          "project_url": "https://www.recompsoftware.com/p/reblue/",
+          "status": "released",
+          "last_activity": "2026-11-29",
+          "release": "v1.4.0Nov",
+          "made": "Not stated",
+          "stars": 951,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "repo-zolaware-reblue",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "zolaware-reblue",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-27"
+            }
+          ],
+          "embedded_sources": [
+            "charlotte",
+            "quiver",
+            "samidy",
+            "unbaked"
+          ],
+          "game": "Blue Dragon",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "reblue",
+          "project_url": "https://github.com/zolaware/reblue",
+          "repo": "zolaware/reblue",
+          "status": "released",
+          "last_activity": "2026-11-27",
+          "release": "v1.3.1",
+          "stars": 949,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-blue-dragon-reblue-blue-dragon-recompiled-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/reblue-weigustavo/",
+              "source_id": "p/reblue-weigustavo",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": null
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Blue Dragon",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "reblue - Blue Dragon Recompiled",
+          "project_url": "https://www.recompsoftware.com/p/reblue-weigustavo/",
+          "status": "in-progress",
+          "made": "Not stated",
+          "stars": 11,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 3,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "in-progress",
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games",
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-29",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
       "id": "bloody-roar-ii--ps1",
       "title": "Bloody Roar II",
       "platform": "PS1",
@@ -13197,7 +14305,7 @@
           "status": "in-progress",
           "progress": 0.01,
           "made": "Not stated",
-          "stars": 232,
+          "stars": 234,
           "conflicts": {},
           "targets": []
         }
@@ -13315,9 +14423,9 @@
           "project": "Black & White Decompilation",
           "project_url": "https://www.recompsoftware.com/p/bw1-decomp/",
           "status": "in-progress",
-          "progress": 62.45,
+          "progress": 62.98,
           "made": "AI-assisted",
-          "stars": 138,
+          "stars": 139,
           "conflicts": {},
           "targets": []
         }
@@ -13627,7 +14735,7 @@
           "last_activity": "2026-11-29",
           "release": "v0.18.0Nov",
           "made": "AI-assisted",
-          "stars": 466,
+          "stars": 470,
           "conflicts": {},
           "targets": []
         },
@@ -13655,7 +14763,7 @@
           "last_activity": "2026-11-28",
           "release": "0.4.1Nov",
           "made": "AI-assisted",
-          "stars": 139,
+          "stars": 141,
           "conflicts": {},
           "targets": []
         },
@@ -13683,7 +14791,7 @@
           "last_activity": "2026-11-27",
           "release": "v0.5.0Nov",
           "made": "AI-assisted",
-          "stars": 58,
+          "stars": 60,
           "conflicts": {},
           "targets": []
         }
@@ -13747,6 +14855,115 @@
       ],
       "last_activity": "2026-11-29",
       "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "banjo-tooie--n64",
+      "title": "Banjo-Tooie",
+      "platform": "N64",
+      "projects": [
+        {
+          "id": "sig-banjo-tooie-banjo-tooie-scurvy-dog-port-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/banjo-tooie-scurvy-dog-port/",
+              "source_id": "p/banjo-tooie-scurvy-dog-port",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "recomp",
+              "platform": "N64",
+              "last_activity": "2026-11-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Banjo-Tooie",
+          "platform": "N64",
+          "type": "recomp",
+          "project": "Banjo-Tooie Scurvy Dog Port",
+          "project_url": "https://www.recompsoftware.com/p/banjo-tooie-scurvy-dog-port/",
+          "status": "in-progress",
+          "last_activity": "2026-11-29",
+          "release": "v0.1.0-alpha.5Nov",
+          "made": "AI-assisted",
+          "stars": 114,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "repo-mr-wiseguy-banjo-tooie",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "mr-wiseguy-banjo-tooie",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "decomp",
+              "platform": "N64",
+              "last_activity": "2026-11-08"
+            }
+          ],
+          "embedded_sources": [
+            "charlotte",
+            "samidy",
+            "unbaked"
+          ],
+          "game": "Banjo-Tooie",
+          "platform": "N64",
+          "type": "decomp",
+          "project": "banjo-tooie",
+          "project_url": "https://github.com/Mr-Wiseguy/banjo-tooie",
+          "repo": "Mr-Wiseguy/banjo-tooie",
+          "status": "in-progress",
+          "last_activity": "2026-11-08",
+          "stars": 158,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-banjo-tooie-banjo-tooie-decomp-decomp",
+          "evidence": [
+            {
+              "source": "recomp-software-decomp",
+              "source_url": "https://www.recompsoftware.com/p/banjo-tooie-decomp/",
+              "source_id": "p/banjo-tooie-decomp",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "decomp",
+              "platform": "N64",
+              "last_activity": null
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Banjo-Tooie",
+          "platform": "N64",
+          "type": "decomp",
+          "project": "Banjo-Tooie Decomp",
+          "project_url": "https://www.recompsoftware.com/p/banjo-tooie-decomp/",
+          "status": "in-progress",
+          "progress": 13.01,
+          "made": "Not stated",
+          "stars": 158,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 3,
+      "types": [
+        "decomp",
+        "recomp"
+      ],
+      "statuses": [
+        "in-progress"
+      ],
+      "sources": [
+        "awesome-decomp-games",
+        "recomp-software-decomp",
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-11-29",
+      "best_status": "in-progress",
       "has_conflict": false
     },
     {
@@ -14053,7 +15270,7 @@
               "status": "released",
               "type": "recomp",
               "platform": "Xbox 360",
-              "last_activity": "2026-11-28"
+              "last_activity": "2026-11-29"
             }
           ],
           "embedded_sources": [],
@@ -14063,10 +15280,10 @@
           "project": "Asura's Wrath Recompiled",
           "project_url": "https://www.recompsoftware.com/p/asuras-wrath-recomp/",
           "status": "released",
-          "last_activity": "2026-11-28",
-          "release": "v0.4.4Nov",
+          "last_activity": "2026-11-29",
+          "release": "v0.4.5Nov",
           "made": "Not stated",
-          "stars": 163,
+          "stars": 167,
           "conflicts": {},
           "targets": []
         }
@@ -14273,7 +15490,7 @@
           "last_activity": "2026-11-21",
           "release": "v1.6.0Nov",
           "made": "Not stated",
-          "stars": 192,
+          "stars": 193,
           "conflicts": {},
           "targets": []
         },
@@ -15142,7 +16359,7 @@
           "last_activity": "2026-11-28",
           "release": "v0.1.22Nov",
           "made": "AI-generated",
-          "stars": 405,
+          "stars": 410,
           "conflicts": {},
           "targets": []
         }
@@ -15290,7 +16507,7 @@
           "last_activity": "2026-11-28",
           "release": "v3.0Nov",
           "made": "Not stated",
-          "stars": 46,
+          "stars": 47,
           "conflicts": {},
           "targets": []
         }
@@ -17791,7 +19008,7 @@
           "last_activity": "2026-11-28",
           "release": "v2026.11.28-e0994a34Nov",
           "made": "AI-assisted",
-          "stars": 33,
+          "stars": 34,
           "conflicts": {},
           "targets": []
         }
@@ -20380,82 +21597,6 @@
       "has_conflict": false
     },
     {
-      "id": "pokemon-pokopia--nintendo-switch-2",
-      "title": "Pokémon Pokopia",
-      "platform": "Nintendo Switch 2",
-      "projects": [
-        {
-          "id": "sig-pokemon-pokopia-recompia-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/recompia/",
-              "source_id": "p/recompia",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Nintendo Switch 2",
-              "last_activity": "2026-11-28"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Pokémon Pokopia",
-          "platform": "Nintendo Switch 2",
-          "type": "recomp",
-          "project": "Recompia",
-          "project_url": "https://www.recompsoftware.com/p/recompia/",
-          "status": "released",
-          "last_activity": "2026-11-28",
-          "release": "v0.18.1Nov",
-          "made": "AI-generated",
-          "stars": 1100,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-pokemon-pokopia-pokopia-recomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/pokopia-recomp/",
-              "source_id": "p/pokopia-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Nintendo Switch 2",
-              "last_activity": "2026-11-04"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Pokémon Pokopia",
-          "platform": "Nintendo Switch 2",
-          "type": "recomp",
-          "project": "Pokopia Recomp",
-          "project_url": "https://www.recompsoftware.com/p/pokopia-recomp/",
-          "status": "released",
-          "last_activity": "2026-11-04",
-          "release": "v0.2.0Nov",
-          "made": "Not stated",
-          "stars": 534,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 2,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-28",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "pokemon-mystery-dungeon-explorers-of-sky-skyrecompiled--ds",
       "title": "Pokémon Mystery Dungeon: Explorers of Sky (SkyRecompiled)",
       "platform": "DS",
@@ -21641,54 +22782,6 @@
       "has_conflict": false
     },
     {
-      "id": "ninja-gaiden-black--xbox",
-      "title": "Ninja Gaiden Black",
-      "platform": "Xbox",
-      "projects": [
-        {
-          "id": "sig-ninja-gaiden-black-ninja-gaiden-black-recompiled-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/ngbrecomp/",
-              "source_id": "p/ngbrecomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox",
-              "last_activity": "2026-11-28"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Ninja Gaiden Black",
-          "platform": "Xbox",
-          "type": "recomp",
-          "project": "Ninja Gaiden Black Recompiled",
-          "project_url": "https://www.recompsoftware.com/p/ngbrecomp/",
-          "status": "released",
-          "last_activity": "2026-11-28",
-          "release": "v1.0.5Nov",
-          "made": "AI-assisted",
-          "stars": 413,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-28",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "nier-reincarnation-nier-reincarnation-pc--mobile",
       "title": "NieR Reincarnation (nier-reincarnation-pc)",
       "platform": "Mobile",
@@ -21798,7 +22891,7 @@
           "last_activity": "2026-11-08",
           "release": "v0.5.0Nov",
           "made": "AI-generated",
-          "stars": 251,
+          "stars": 253,
           "conflicts": {},
           "targets": []
         },
@@ -21825,7 +22918,7 @@
           "status": "in-progress",
           "progress": 9.78,
           "made": "Human-led",
-          "stars": 159,
+          "stars": 160,
           "conflicts": {},
           "targets": []
         }
@@ -23187,7 +24280,7 @@
           "last_activity": "2026-11-28",
           "release": "v0.8.13Nov",
           "made": "AI-assisted",
-          "stars": 770,
+          "stars": 772,
           "conflicts": {},
           "targets": []
         },
@@ -24537,7 +25630,7 @@
           "last_activity": "2026-11-28",
           "release": "v1.2.0Nov",
           "made": "AI-assisted",
-          "stars": 34,
+          "stars": 37,
           "conflicts": {},
           "targets": []
         },
@@ -24647,7 +25740,7 @@
           "last_activity": "2026-11-28",
           "release": "v0.6.0-betaNov",
           "made": "AI-assisted",
-          "stars": 288,
+          "stars": 302,
           "conflicts": {},
           "targets": []
         }
@@ -25149,7 +26242,7 @@
           "last_activity": "2026-11-28",
           "release": "v0.4.11Nov",
           "made": "Not stated",
-          "stars": 199,
+          "stars": 201,
           "conflicts": {},
           "targets": []
         },
@@ -25177,7 +26270,7 @@
           "last_activity": "2026-11-07",
           "release": "v1.1.0Nov",
           "made": "Not stated",
-          "stars": 37,
+          "stars": 38,
           "conflicts": {},
           "targets": []
         }
@@ -25353,7 +26446,7 @@
           "last_activity": "2026-11-10",
           "release": "v0.3.11Nov",
           "made": "Not stated",
-          "stars": 227,
+          "stars": 228,
           "conflicts": {},
           "targets": []
         },
@@ -25885,7 +26978,7 @@
           "last_activity": "2026-11-28",
           "release": "v0.6.4-alphaNov",
           "made": "Not stated",
-          "stars": 373,
+          "stars": 377,
           "conflicts": {},
           "targets": []
         }
@@ -26442,7 +27535,7 @@
           "last_activity": "2026-11-28",
           "release": "Version1.0.17Nov",
           "made": "Not stated",
-          "stars": 274,
+          "stars": 276,
           "conflicts": {},
           "targets": []
         },
@@ -26632,82 +27725,6 @@
       ],
       "last_activity": "2026-11-28",
       "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "demon-s-souls--ps3",
-      "title": "Demon's Souls",
-      "platform": "PS3",
-      "projects": [
-        {
-          "id": "sig-demon-s-souls-soulbrandt-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/soulbrandt/",
-              "source_id": "p/soulbrandt",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": "2026-11-28"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Demon's Souls",
-          "platform": "PS3",
-          "type": "recomp",
-          "project": "Soulbrandt",
-          "project_url": "https://www.recompsoftware.com/p/soulbrandt/",
-          "status": "released",
-          "last_activity": "2026-11-28",
-          "release": "v0.2.1Nov",
-          "made": "AI-assisted",
-          "stars": 613,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-demon-s-souls-demon-s-souls-recomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/demons-souls-recomp/",
-              "source_id": "p/demons-souls-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": "2026-11-22"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Demon's Souls",
-          "platform": "PS3",
-          "type": "recomp",
-          "project": "Demon's Souls Recomp",
-          "project_url": "https://www.recompsoftware.com/p/demons-souls-recomp/",
-          "status": "released",
-          "last_activity": "2026-11-22",
-          "release": "v2026.11.22Nov",
-          "made": "AI-assisted",
-          "stars": 274,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 2,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-28",
-      "best_status": "released",
       "has_conflict": false
     },
     {
@@ -27002,7 +28019,7 @@
           "project": "Dance Central 3 Decomp",
           "project_url": "https://www.recompsoftware.com/p/dc3-decomp/",
           "status": "in-progress",
-          "progress": 54.85,
+          "progress": 54.86,
           "made": "Human-led",
           "stars": 49,
           "conflicts": {},
@@ -27411,7 +28428,7 @@
           "last_activity": "2026-11-28",
           "release": "v0.8.1Nov",
           "made": "Not stated",
-          "stars": 42,
+          "stars": 44,
           "conflicts": {},
           "targets": []
         }
@@ -27476,54 +28493,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-11-28",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "chrono-trigger-ds--nds",
-      "title": "Chrono Trigger (DS)",
-      "platform": "NDS",
-      "projects": [
-        {
-          "id": "sig-chrono-trigger-ds-egg-of-time-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/egg-of-time/",
-              "source_id": "p/egg-of-time",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "NDS",
-              "last_activity": "2026-11-28"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Chrono Trigger (DS)",
-          "platform": "NDS",
-          "type": "recomp",
-          "project": "Egg of Time",
-          "project_url": "https://www.recompsoftware.com/p/egg-of-time/",
-          "status": "released",
-          "last_activity": "2026-11-28",
-          "release": "v1.6.0Nov",
-          "made": "AI-generated",
-          "stars": 147,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-28",
       "best_status": "released",
@@ -27630,54 +28599,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-11-28",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "capcom-cps-2-arcade-games--arcade",
-      "title": "Capcom CPS-2 arcade games",
-      "platform": "Arcade",
-      "projects": [
-        {
-          "id": "sig-capcom-cps-2-arcade-games-cps-2-recomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/cps2-recomp/",
-              "source_id": "p/cps2-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Arcade",
-              "last_activity": "2026-11-28"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Capcom CPS-2 arcade games",
-          "platform": "Arcade",
-          "type": "recomp",
-          "project": "CPS-2 Recomp",
-          "project_url": "https://www.recompsoftware.com/p/cps2-recomp/",
-          "status": "released",
-          "last_activity": "2026-11-28",
-          "release": "v1.6.0-beta.7Nov",
-          "made": "Not stated",
-          "stars": 223,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-28",
       "best_status": "released",
@@ -28781,7 +29702,7 @@
           "last_activity": "2026-11-27",
           "release": "v0.1.14Nov",
           "made": "AI-generated",
-          "stars": 417,
+          "stars": 418,
           "conflicts": {},
           "targets": []
         },
@@ -29214,7 +30135,7 @@
           "last_activity": "2026-11-27",
           "release": "v0.7.0Nov",
           "made": "AI-assisted",
-          "stars": 51,
+          "stars": 52,
           "conflicts": {},
           "targets": []
         },
@@ -29477,7 +30398,7 @@
           "project_url": "https://www.recompsoftware.com/p/tokyo-bus-guide-decomp/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 38,
+          "stars": 39,
           "conflicts": {},
           "targets": []
         }
@@ -29526,7 +30447,7 @@
           "last_activity": "2026-11-27",
           "release": "v1.3.3Nov",
           "made": "AI-generated",
-          "stars": 97,
+          "stars": 99,
           "conflicts": {},
           "targets": []
         }
@@ -29848,7 +30769,7 @@
           "last_activity": "2026-11-08",
           "release": "v0.1.10.1Nov",
           "made": "AI-generated",
-          "stars": 351,
+          "stars": 352,
           "conflicts": {},
           "targets": []
         },
@@ -30338,7 +31259,7 @@
           "last_activity": "2026-11-27",
           "release": "v0.5.4Nov",
           "made": "AI-assisted",
-          "stars": 314,
+          "stars": 320,
           "conflicts": {},
           "targets": []
         },
@@ -30366,7 +31287,7 @@
           "last_activity": "2026-10-18",
           "release": "v0.2.0-alpha.1Oct",
           "made": "Not stated",
-          "stars": 473,
+          "stars": 474,
           "conflicts": {},
           "targets": []
         },
@@ -31090,7 +32011,7 @@
           "last_activity": "2026-11-27",
           "release": "v0.8.0-beta.1Nov",
           "made": "AI-assisted",
-          "stars": 183,
+          "stars": 184,
           "conflicts": {},
           "targets": []
         }
@@ -31943,7 +32864,7 @@
           "last_activity": "2026-11-27",
           "release": "2.2Nov",
           "made": "Not stated",
-          "stars": 99,
+          "stars": 100,
           "conflicts": {},
           "targets": []
         }
@@ -32347,7 +33268,7 @@
           "last_activity": "2026-11-27",
           "release": "v4.12.0Nov",
           "made": "Not stated",
-          "stars": 177,
+          "stars": 178,
           "conflicts": {},
           "targets": []
         }
@@ -32586,54 +33507,6 @@
       "has_conflict": false
     },
     {
-      "id": "monster-hunter-freedom-unite--playstation-portable",
-      "title": "Monster Hunter Freedom Unite",
-      "platform": "PlayStation Portable",
-      "projects": [
-        {
-          "id": "sig-monster-hunter-freedom-unite-mhforever-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/mhforever/",
-              "source_id": "p/mhforever",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PlayStation Portable",
-              "last_activity": "2026-11-27"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Monster Hunter Freedom Unite",
-          "platform": "PlayStation Portable",
-          "type": "recomp",
-          "project": "MHForever",
-          "project_url": "https://www.recompsoftware.com/p/mhforever/",
-          "status": "released",
-          "last_activity": "2026-11-27",
-          "release": "v0.13.1Nov",
-          "made": "AI-assisted",
-          "stars": 106,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-27",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "metroid-fusion--gba",
       "title": "Metroid Fusion",
       "platform": "GBA",
@@ -32692,7 +33565,7 @@
           "status": "in-progress",
           "progress": 88.4,
           "made": "Not stated",
-          "stars": 85,
+          "stars": 84,
           "conflicts": {},
           "targets": []
         }
@@ -33052,7 +33925,7 @@
           "project_url": "https://www.recompsoftware.com/p/mariogolf64-decomp/",
           "status": "in-progress",
           "made": "Not stated",
-          "stars": 28,
+          "stars": 29,
           "conflicts": {},
           "targets": []
         }
@@ -33965,102 +34838,6 @@
       ],
       "last_activity": "2026-11-27",
       "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "final-fantasy-xi--pc-windows",
-      "title": "Final Fantasy XI",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "sig-final-fantasy-xi-xi-on-anything-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/xi-on-anything/",
-              "source_id": "p/xi-on-anything",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-11-27"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Final Fantasy XI",
-          "platform": "PC (Windows)",
-          "type": "recomp",
-          "project": "XI on Anything",
-          "project_url": "https://www.recompsoftware.com/p/xi-on-anything/",
-          "status": "released",
-          "last_activity": "2026-11-27",
-          "release": "v0.4.0Nov",
-          "made": "AI-assisted",
-          "stars": 44,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-27",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "final-fantasy-vii--pc-windows",
-      "title": "Final Fantasy VII",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "sig-final-fantasy-vii-ff7recomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/ff7-recomp-android/",
-              "source_id": "p/ff7-recomp-android",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-11-27"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Final Fantasy VII",
-          "platform": "PC (Windows)",
-          "type": "recomp",
-          "project": "FF7Recomp",
-          "project_url": "https://www.recompsoftware.com/p/ff7-recomp-android/",
-          "status": "released",
-          "last_activity": "2026-11-27",
-          "release": "v1.1.63Nov",
-          "made": "AI-generated",
-          "stars": 128,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-27",
-      "best_status": "released",
       "has_conflict": false
     },
     {
@@ -35033,7 +35810,7 @@
           "last_activity": "2026-11-27",
           "release": "2.8Nov",
           "made": "AI-assisted",
-          "stars": 362,
+          "stars": 363,
           "conflicts": {},
           "targets": []
         },
@@ -35164,7 +35941,7 @@
           "last_activity": "2026-11-27",
           "release": "v6.0.1Nov",
           "made": "AI-generated",
-          "stars": 49,
+          "stars": 50,
           "conflicts": {},
           "targets": []
         },
@@ -35192,7 +35969,7 @@
           "last_activity": "2026-11-16",
           "release": "v1.4.3Nov",
           "made": "AI-assisted",
-          "stars": 197,
+          "stars": 198,
           "conflicts": {},
           "targets": []
         },
@@ -35484,115 +36261,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-11-27",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "blue-dragon--xbox-360",
-      "title": "Blue Dragon",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "repo-zolaware-reblue",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "zolaware-reblue",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-27"
-            }
-          ],
-          "embedded_sources": [
-            "charlotte",
-            "quiver",
-            "samidy",
-            "unbaked"
-          ],
-          "game": "Blue Dragon",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "reblue",
-          "project_url": "https://github.com/zolaware/reblue",
-          "repo": "zolaware/reblue",
-          "status": "released",
-          "last_activity": "2026-11-27",
-          "release": "v1.3.1",
-          "stars": 949,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-blue-dragon-re-blue-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/reblue/",
-              "source_id": "p/reblue",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-10-05"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Blue Dragon",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "re:Blue",
-          "project_url": "https://www.recompsoftware.com/p/reblue/",
-          "status": "released",
-          "last_activity": "2026-10-05",
-          "release": "v1.3.1Oct",
-          "made": "Not stated",
-          "stars": 950,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-blue-dragon-reblue-blue-dragon-recompiled-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/reblue-weigustavo/",
-              "source_id": "p/reblue-weigustavo",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": null
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Blue Dragon",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "reblue - Blue Dragon Recompiled",
-          "project_url": "https://www.recompsoftware.com/p/reblue-weigustavo/",
-          "status": "in-progress",
-          "made": "Not stated",
-          "stars": 11,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 3,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "in-progress",
-        "released"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-27",
       "best_status": "released",
@@ -36397,54 +37065,6 @@
       ],
       "last_activity": "2026-11-26",
       "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "the-lord-of-the-rings-the-return-of-the-king-and-the-two-towers--xbox",
-      "title": "The Lord of the Rings: The Return of the King and The Two Towers",
-      "platform": "Xbox",
-      "projects": [
-        {
-          "id": "sig-the-lord-of-the-rings-the-return-of-the-king-and-the-two-towers-athelas-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/athelas/",
-              "source_id": "p/athelas",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox",
-              "last_activity": "2026-11-26"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "The Lord of the Rings: The Return of the King and The Two Towers",
-          "platform": "Xbox",
-          "type": "recomp",
-          "project": "Athelas",
-          "project_url": "https://www.recompsoftware.com/p/athelas/",
-          "status": "released",
-          "last_activity": "2026-11-26",
-          "release": "1.9.4Nov",
-          "made": "AI-assisted",
-          "stars": 230,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-26",
-      "best_status": "released",
       "has_conflict": false
     },
     {
@@ -37317,7 +37937,7 @@
           "status": "complete",
           "progress": 100.0,
           "made": "Human-led",
-          "stars": 977,
+          "stars": 976,
           "conflicts": {},
           "targets": []
         }
@@ -38533,7 +39153,7 @@
           "last_activity": "2026-11-26",
           "release": "v0.4.0Nov",
           "made": "Not stated",
-          "stars": 6,
+          "stars": 9,
           "conflicts": {},
           "targets": []
         }
@@ -39646,54 +40266,6 @@
       "has_conflict": false
     },
     {
-      "id": "dragon-ball-z-burst-limit--xbox-360",
-      "title": "Dragon Ball Z: Burst Limit",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "sig-dragon-ball-z-burst-limit-dragon-ball-z-burst-limit-recompiled-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/dbz-burst-limit-recompiled/",
-              "source_id": "p/dbz-burst-limit-recompiled",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-26"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Dragon Ball Z: Burst Limit",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "Dragon Ball Z: Burst Limit Recompiled",
-          "project_url": "https://www.recompsoftware.com/p/dbz-burst-limit-recompiled/",
-          "status": "released",
-          "last_activity": "2026-11-26",
-          "release": "v0.8.2Nov",
-          "made": "Not stated",
-          "stars": 132,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-26",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "doom-dsda-doom--dos",
       "title": "Doom (dsda-doom)",
       "platform": "DOS",
@@ -40058,7 +40630,7 @@
           "last_activity": "2026-11-26",
           "release": "v1.2.4Nov",
           "made": "AI-assisted",
-          "stars": 293,
+          "stars": 294,
           "conflicts": {},
           "targets": []
         }
@@ -40311,7 +40883,7 @@
           "last_activity": "2026-11-26",
           "release": "v0.9.1Nov",
           "made": "Not stated",
-          "stars": 227,
+          "stars": 226,
           "conflicts": {},
           "targets": []
         }
@@ -42794,7 +43366,7 @@
           "last_activity": "2026-11-22",
           "release": "v0.1.16Nov",
           "made": "AI-assisted",
-          "stars": 87,
+          "stars": 88,
           "conflicts": {},
           "targets": []
         },
@@ -44200,7 +44772,7 @@
           "last_activity": "2026-11-25",
           "release": "v2026.11.25Nov",
           "made": "AI-assisted",
-          "stars": 116,
+          "stars": 115,
           "conflicts": {},
           "targets": []
         },
@@ -44228,7 +44800,7 @@
           "last_activity": "2026-11-25",
           "release": "v0.4.1Nov",
           "made": "Not stated",
-          "stars": 209,
+          "stars": 213,
           "conflicts": {},
           "targets": []
         },
@@ -44358,7 +44930,7 @@
           "last_activity": "2026-11-25",
           "release": "0.6.9Nov",
           "made": "AI-assisted",
-          "stars": 629,
+          "stars": 631,
           "conflicts": {},
           "targets": []
         }
@@ -44758,7 +45330,7 @@
           "last_activity": "2026-11-25",
           "release": "v0.9.0Nov",
           "made": "AI-generated",
-          "stars": 50,
+          "stars": 53,
           "conflicts": {},
           "targets": []
         }
@@ -44907,7 +45479,7 @@
           "last_activity": "2026-11-25",
           "release": "469d3cfNov",
           "made": "Not stated",
-          "stars": 144,
+          "stars": 145,
           "conflicts": {},
           "targets": []
         }
@@ -46432,7 +47004,7 @@
           "last_activity": "2026-11-24",
           "release": "v0.5.0Nov",
           "made": "AI-assisted",
-          "stars": 82,
+          "stars": 83,
           "conflicts": {},
           "targets": []
         }
@@ -46919,7 +47491,7 @@
           "last_activity": "2026-11-24",
           "release": "v0.8.0Nov",
           "made": "AI-assisted",
-          "stars": 162,
+          "stars": 161,
           "conflicts": {},
           "targets": []
         }
@@ -48709,116 +49281,6 @@
       "has_conflict": false
     },
     {
-      "id": "lego-island--pc-windows",
-      "title": "LEGO Island",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "sig-lego-island-lego-island-decompilation-isle-decomp",
-          "evidence": [
-            {
-              "source": "recomp-software-decomp",
-              "source_url": "https://www.recompsoftware.com/p/isle-decomp/",
-              "source_id": "p/isle-decomp",
-              "claimed": false,
-              "status": "complete",
-              "type": "decomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-11-24"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "LEGO Island",
-          "platform": "PC (Windows)",
-          "type": "decomp",
-          "project": "LEGO Island decompilation (isle)",
-          "project_url": "https://www.recompsoftware.com/p/isle-decomp/",
-          "status": "complete",
-          "last_activity": "2026-11-24",
-          "release": "continuousNov",
-          "progress": 100.0,
-          "made": "Not stated",
-          "stars": 3500,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "repo-isledecomp-isle",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "isledecomp-isle",
-              "claimed": false,
-              "status": "released",
-              "type": "decomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-11-24"
-            }
-          ],
-          "embedded_sources": [
-            "charlotte",
-            "unbaked"
-          ],
-          "game": "Lego Island",
-          "platform": "PC (Windows)",
-          "type": "decomp",
-          "project": "isle",
-          "project_url": "https://github.com/isledecomp/isle",
-          "repo": "isledecomp/isle",
-          "status": "released",
-          "last_activity": "2026-11-24",
-          "release": "continuous",
-          "stars": 3505,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-lego-island-lego-island-port",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "lego-island",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "PC (Windows)",
-              "last_activity": null
-            }
-          ],
-          "embedded_sources": [
-            "recompiledgames.com"
-          ],
-          "game": "LEGO Island",
-          "platform": "PC (Windows)",
-          "type": "port",
-          "project": "LEGO Island",
-          "project_url": "https://isle.pizza",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 3,
-      "types": [
-        "decomp",
-        "port"
-      ],
-      "statuses": [
-        "complete",
-        "released",
-        "unknown"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp-software-decomp"
-      ],
-      "last_activity": "2026-11-24",
-      "best_status": "complete",
-      "has_conflict": false
-    },
-    {
       "id": "jgenesis--genesis",
       "title": "jgenesis",
       "platform": "Genesis",
@@ -49118,82 +49580,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-11-24",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "forza-horizon--xbox-360",
-      "title": "Forza Horizon",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "sig-forza-horizon-forza-horizon-1-reimagined-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/forza-horizon-1-reimagined/",
-              "source_id": "p/forza-horizon-1-reimagined",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-24"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Forza Horizon",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "Forza Horizon 1 ReImagined",
-          "project_url": "https://www.recompsoftware.com/p/forza-horizon-1-reimagined/",
-          "status": "released",
-          "last_activity": "2026-11-24",
-          "release": "v0.4.2Nov",
-          "made": "AI-assisted",
-          "stars": 513,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-forza-horizon-pinyon-shift-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/pinyon-shift/",
-              "source_id": "p/pinyon-shift",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-20"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Forza Horizon",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "Pinyon Shift",
-          "project_url": "https://www.recompsoftware.com/p/pinyon-shift/",
-          "status": "released",
-          "last_activity": "2026-11-20",
-          "release": "v0.9.5Nov",
-          "made": "Not stated",
-          "stars": 1100,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 2,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-24",
       "best_status": "released",
@@ -50743,7 +51129,7 @@
           "last_activity": "2026-11-23",
           "release": "v0.1.9Nov",
           "made": "Not stated",
-          "stars": 17,
+          "stars": 18,
           "conflicts": {},
           "targets": []
         },
@@ -51482,7 +51868,7 @@
           "last_activity": "2026-11-23",
           "release": "v2.0.0-beta.1Nov",
           "made": "AI-generated",
-          "stars": 654,
+          "stars": 660,
           "conflicts": {},
           "targets": []
         },
@@ -51510,7 +51896,7 @@
           "last_activity": "2026-10-21",
           "release": "v1.1.0Oct",
           "made": "AI-assisted",
-          "stars": 29,
+          "stars": 30,
           "conflicts": {},
           "targets": []
         },
@@ -51581,54 +51967,6 @@
       "sources": [
         "recomp-software-decomp",
         "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-23",
-      "best_status": "complete",
-      "has_conflict": false
-    },
-    {
-      "id": "stunt-race-fx--snes",
-      "title": "Stunt Race FX",
-      "platform": "SNES",
-      "projects": [
-        {
-          "id": "sig-stunt-race-fx-stunt-race-fx-decompilation-decomp",
-          "evidence": [
-            {
-              "source": "recomp-software-decomp",
-              "source_url": "https://www.recompsoftware.com/p/stunt-race-fx-decomp/",
-              "source_id": "p/stunt-race-fx-decomp",
-              "claimed": false,
-              "status": "complete",
-              "type": "decomp",
-              "platform": "SNES",
-              "last_activity": "2026-11-23"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Stunt Race FX",
-          "platform": "SNES",
-          "type": "decomp",
-          "project": "Stunt Race FX decompilation",
-          "project_url": "https://www.recompsoftware.com/p/stunt-race-fx-decomp/",
-          "status": "complete",
-          "last_activity": "2026-11-23",
-          "release": "v0.993Nov",
-          "made": "Not stated",
-          "stars": 96,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "complete"
-      ],
-      "sources": [
-        "recomp-software-decomp"
       ],
       "last_activity": "2026-11-23",
       "best_status": "complete",
@@ -52881,7 +53219,7 @@
           "last_activity": "2026-11-23",
           "release": "v2026.11.23Nov",
           "made": "AI-assisted",
-          "stars": 129,
+          "stars": 130,
           "conflicts": {},
           "targets": []
         }
@@ -53081,7 +53419,7 @@
           "last_activity": "2026-11-23",
           "release": "v0.6.3Nov",
           "made": "AI-assisted",
-          "stars": 314,
+          "stars": 319,
           "conflicts": {},
           "targets": []
         },
@@ -53107,7 +53445,7 @@
           "project_url": "https://www.recompsoftware.com/p/mk8-recomp/",
           "status": "in-progress",
           "made": "Not stated",
-          "stars": 186,
+          "stars": 185,
           "conflicts": {},
           "targets": []
         }
@@ -53255,7 +53593,7 @@
           "last_activity": "2026-11-23",
           "release": "v0.1.11Nov",
           "made": "AI-assisted",
-          "stars": 187,
+          "stars": 189,
           "conflicts": {},
           "targets": []
         }
@@ -55058,7 +55396,7 @@
           "last_activity": "2026-10-31",
           "release": "v0.5.3Oct",
           "made": "AI-assisted",
-          "stars": 245,
+          "stars": 246,
           "conflicts": {},
           "targets": []
         },
@@ -55997,7 +56335,7 @@
           "last_activity": "2026-11-22",
           "release": "v1.2.1Nov",
           "made": "Not stated",
-          "stars": 67,
+          "stars": 68,
           "conflicts": {},
           "targets": []
         }
@@ -56450,7 +56788,7 @@
           "last_activity": "2026-11-22",
           "release": "v0.14.1Nov",
           "made": "AI-assisted",
-          "stars": 87,
+          "stars": 88,
           "conflicts": {},
           "targets": []
         }
@@ -58621,7 +58959,7 @@
           "last_activity": "2026-11-21",
           "release": "v0.6.0Nov",
           "made": "AI-assisted",
-          "stars": 392,
+          "stars": 394,
           "conflicts": {},
           "targets": []
         }
@@ -59888,7 +60226,7 @@
           "last_activity": "2026-11-21",
           "release": "v0.1.4Nov",
           "made": "Not stated",
-          "stars": 246,
+          "stars": 247,
           "conflicts": {},
           "targets": []
         },
@@ -61210,7 +61548,7 @@
           "last_activity": "2026-11-20",
           "release": "v0.14.17Nov",
           "made": "Not stated",
-          "stars": 451,
+          "stars": 455,
           "conflicts": {},
           "targets": []
         },
@@ -61238,7 +61576,7 @@
           "last_activity": "2026-11-08",
           "release": "v2.6-2026.11.08Nov",
           "made": "AI-assisted",
-          "stars": 340,
+          "stars": 345,
           "conflicts": {},
           "targets": []
         },
@@ -61363,7 +61701,7 @@
           "last_activity": "2026-11-20",
           "release": "v0.1.17Nov",
           "made": "Not stated",
-          "stars": 172,
+          "stars": 175,
           "conflicts": {},
           "targets": []
         }
@@ -61891,7 +62229,7 @@
           "last_activity": "2026-11-20",
           "release": "v0.1.0-alpha.7Nov",
           "made": "AI-assisted",
-          "stars": 119,
+          "stars": 120,
           "conflicts": {},
           "targets": []
         }
@@ -62364,54 +62702,6 @@
       "has_conflict": false
     },
     {
-      "id": "the-elder-scrolls-v-skyrim--pc-windows",
-      "title": "The Elder Scrolls V: Skyrim",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "sig-the-elder-scrolls-v-skyrim-skyrim-2011-for-android-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/skyrim-android/",
-              "source_id": "p/skyrim-android",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-11-19"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "The Elder Scrolls V: Skyrim",
-          "platform": "PC (Windows)",
-          "type": "recomp",
-          "project": "Skyrim (2011) for Android",
-          "project_url": "https://www.recompsoftware.com/p/skyrim-android/",
-          "status": "released",
-          "last_activity": "2026-11-19",
-          "release": "0.40.1Nov",
-          "made": "Not stated",
-          "stars": 439,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-19",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "streets-of-rage-streetsofrageproject--genesis",
       "title": "Streets of Rage (StreetsOfRageProject)",
       "platform": "Genesis",
@@ -62709,54 +62999,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-11-19",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "shadow-tower--ps1",
-      "title": "Shadow Tower",
-      "platform": "PS1",
-      "projects": [
-        {
-          "id": "sig-shadow-tower-reshadowtower-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/reshadowtower/",
-              "source_id": "p/reshadowtower",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PS1",
-              "last_activity": "2026-11-19"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Shadow Tower",
-          "platform": "PS1",
-          "type": "recomp",
-          "project": "ReShadowTower",
-          "project_url": "https://www.recompsoftware.com/p/reshadowtower/",
-          "status": "released",
-          "last_activity": "2026-11-19",
-          "release": "v0.3.2Nov",
-          "made": "Not stated",
-          "stars": 59,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-19",
       "best_status": "released",
@@ -63242,7 +63484,7 @@
           "last_activity": "2026-11-19",
           "release": "v0.5.10Nov",
           "made": "AI-assisted",
-          "stars": 492,
+          "stars": 493,
           "conflicts": {},
           "targets": []
         }
@@ -64253,7 +64495,7 @@
           "last_activity": "2026-11-18",
           "release": "v1.0.1Nov",
           "made": "Not stated",
-          "stars": 1,
+          "stars": 2,
           "conflicts": {},
           "targets": []
         }
@@ -64754,7 +64996,7 @@
           "last_activity": "2026-11-18",
           "release": "v0.4.0Nov",
           "made": "AI-generated",
-          "stars": 149,
+          "stars": 151,
           "conflicts": {},
           "targets": []
         }
@@ -66380,54 +66622,6 @@
       "has_conflict": false
     },
     {
-      "id": "the-bigs-2--xbox-360",
-      "title": "The Bigs 2",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "sig-the-bigs-2-the-bigs-2-recompiled-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/thebigs2-recomp/",
-              "source_id": "p/thebigs2-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-17"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "The Bigs 2",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "The Bigs 2 Recompiled",
-          "project_url": "https://www.recompsoftware.com/p/thebigs2-recomp/",
-          "status": "released",
-          "last_activity": "2026-11-17",
-          "release": "v1.5Nov",
-          "made": "Not stated",
-          "stars": 18,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-17",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "team-fortress-classic-tf15-client--pc-windows",
       "title": "Team Fortress Classic (TF15-Client)",
       "platform": "PC (Windows)",
@@ -67821,7 +68015,7 @@
           "status": "in-progress",
           "progress": 99.76,
           "made": "Human-led",
-          "stars": 239,
+          "stars": 240,
           "conflicts": {},
           "targets": []
         }
@@ -67919,7 +68113,7 @@
           "last_activity": "2026-11-17",
           "release": "v1.0.0-dev.6Nov",
           "made": "Not stated",
-          "stars": 89,
+          "stars": 90,
           "conflicts": {},
           "targets": []
         }
@@ -68018,7 +68212,7 @@
           "last_activity": "2026-11-17",
           "release": "v1.0.0-dev.6Nov",
           "made": "Not stated",
-          "stars": 89,
+          "stars": 90,
           "conflicts": {},
           "targets": []
         }
@@ -69287,7 +69481,7 @@
           "last_activity": "2026-11-16",
           "release": "v1.6.0Nov",
           "made": "Not stated",
-          "stars": 87,
+          "stars": 89,
           "conflicts": {},
           "targets": []
         },
@@ -69393,7 +69587,7 @@
           "last_activity": "2026-11-16",
           "release": "v1.3.0Nov",
           "made": "AI-assisted",
-          "stars": 39,
+          "stars": 40,
           "conflicts": {},
           "targets": []
         }
@@ -71112,7 +71306,7 @@
           "last_activity": "2026-11-16",
           "release": "0.6.1Nov",
           "made": "Not stated",
-          "stars": 319,
+          "stars": 318,
           "conflicts": {},
           "targets": []
         }
@@ -72037,7 +72231,7 @@
           "last_activity": "2026-11-15",
           "release": "v1.6.2Nov",
           "made": "Not stated",
-          "stars": 297,
+          "stars": 298,
           "conflicts": {},
           "targets": []
         }
@@ -72085,7 +72279,7 @@
           "last_activity": "2026-11-15",
           "release": "uw1-v1.0.3Nov",
           "made": "Not stated",
-          "stars": 111,
+          "stars": 114,
           "conflicts": {},
           "targets": []
         }
@@ -72598,7 +72792,7 @@
           "project_url": "https://www.recompsoftware.com/p/echora/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 37,
+          "stars": 38,
           "conflicts": {},
           "targets": []
         }
@@ -72825,7 +73019,7 @@
           "project_url": "https://www.recompsoftware.com/p/ssx3-decomp/",
           "status": "in-progress",
           "made": "Not stated",
-          "stars": 47,
+          "stars": 48,
           "conflicts": {},
           "targets": []
         },
@@ -73499,7 +73693,7 @@
           "last_activity": "2026-11-15",
           "release": "v0.1.3Nov",
           "made": "AI-assisted",
-          "stars": 18,
+          "stars": 19,
           "conflicts": {},
           "targets": []
         }
@@ -73597,7 +73791,7 @@
           "last_activity": "2026-11-15",
           "release": "v0.2.0Nov",
           "made": "Not stated",
-          "stars": 9,
+          "stars": 8,
           "conflicts": {},
           "targets": []
         }
@@ -74256,7 +74450,7 @@
           "release": "v1.0.0Nov",
           "progress": 100.0,
           "made": "AI-assisted",
-          "stars": 38,
+          "stars": 39,
           "conflicts": {},
           "targets": []
         },
@@ -74482,7 +74676,7 @@
           "last_activity": "2026-11-15",
           "release": "v0.4.5.1Nov",
           "made": "Not stated",
-          "stars": 234,
+          "stars": 235,
           "conflicts": {},
           "targets": []
         }
@@ -75999,7 +76193,7 @@
           "last_activity": "2026-11-15",
           "release": "v1.3.2Nov",
           "made": "AI-assisted",
-          "stars": 116,
+          "stars": 117,
           "conflicts": {},
           "targets": []
         }
@@ -76600,7 +76794,7 @@
           "last_activity": "2026-11-14",
           "release": "v2026.11.14-ee3327dNov",
           "made": "Not stated",
-          "stars": 614,
+          "stars": 615,
           "conflicts": {},
           "targets": []
         }
@@ -76853,7 +77047,7 @@
           "last_activity": "2026-11-14",
           "release": "v0.2.0Nov",
           "made": "AI-assisted",
-          "stars": 44,
+          "stars": 45,
           "conflicts": {},
           "targets": []
         }
@@ -77746,7 +77940,7 @@
           "last_activity": "2026-11-14",
           "release": "v0.3.0Nov",
           "made": "AI-assisted",
-          "stars": 794,
+          "stars": 799,
           "conflicts": {},
           "targets": []
         }
@@ -77845,7 +78039,7 @@
           "last_activity": "2026-11-14",
           "release": "v0.6.1Nov",
           "made": "AI-assisted",
-          "stars": 291,
+          "stars": 290,
           "conflicts": {},
           "targets": []
         },
@@ -77873,7 +78067,7 @@
           "last_activity": "2026-11-13",
           "release": "launcher-v0.4.0Nov",
           "made": "AI-assisted",
-          "stars": 225,
+          "stars": 226,
           "conflicts": {},
           "targets": []
         },
@@ -77899,7 +78093,7 @@
           "project_url": "https://www.recompsoftware.com/p/tobiichi-port/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 62,
+          "stars": 61,
           "conflicts": {},
           "targets": []
         },
@@ -77925,7 +78119,7 @@
           "project_url": "https://www.recompsoftware.com/p/god-of-war-recomp/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 242,
+          "stars": 240,
           "conflicts": {},
           "targets": []
         },
@@ -77951,7 +78145,7 @@
           "project_url": "https://www.recompsoftware.com/p/god-of-war-native-port/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 65,
+          "stars": 64,
           "conflicts": {},
           "targets": []
         }
@@ -78555,7 +78749,7 @@
           "last_activity": "2026-11-13",
           "release": "v1.1.10Nov",
           "made": "AI-assisted",
-          "stars": 41,
+          "stars": 42,
           "conflicts": {},
           "targets": []
         }
@@ -79081,7 +79275,7 @@
           "last_activity": "2026-11-13",
           "release": "v0.1.6Nov",
           "made": "Not stated",
-          "stars": 191,
+          "stars": 192,
           "conflicts": {},
           "targets": []
         }
@@ -79328,7 +79522,7 @@
           "last_activity": "2026-11-13",
           "release": "v0.3.0Nov",
           "made": "AI-assisted",
-          "stars": 100,
+          "stars": 101,
           "conflicts": {},
           "targets": []
         }
@@ -79884,7 +80078,7 @@
           "last_activity": "2026-11-13",
           "release": "v0.1.13Nov",
           "made": "AI-assisted",
-          "stars": 177,
+          "stars": 180,
           "conflicts": {},
           "targets": []
         }
@@ -80923,7 +81117,7 @@
           "last_activity": "2026-11-06",
           "release": "v1.0.3Nov",
           "made": "AI-assisted",
-          "stars": 124,
+          "stars": 126,
           "conflicts": {},
           "targets": []
         }
@@ -81024,7 +81218,7 @@
           "last_activity": "2026-11-12",
           "release": "v1.3.0Nov",
           "made": "AI-assisted",
-          "stars": 288,
+          "stars": 290,
           "conflicts": {},
           "targets": []
         },
@@ -81052,7 +81246,7 @@
           "last_activity": "2026-10-23",
           "release": "v1.14Oct",
           "made": "Not stated",
-          "stars": 160,
+          "stars": 161,
           "conflicts": {},
           "targets": []
         }
@@ -81202,7 +81396,7 @@
           "last_activity": "2026-11-12",
           "release": "0.9.8Nov",
           "made": "Not stated",
-          "stars": 66,
+          "stars": 67,
           "conflicts": {},
           "targets": []
         },
@@ -82000,7 +82194,7 @@
           "last_activity": "2026-11-12",
           "release": "v1.0.0Nov",
           "made": "AI-assisted",
-          "stars": 50,
+          "stars": 49,
           "conflicts": {},
           "targets": []
         }
@@ -82250,7 +82444,7 @@
           "last_activity": "2026-11-12",
           "release": "windows-v0.3.7.4Nov",
           "made": "AI-assisted",
-          "stars": 236,
+          "stars": 239,
           "conflicts": {},
           "targets": []
         },
@@ -83320,7 +83514,7 @@
           "last_activity": "2026-11-11",
           "release": "v0.5.1Nov",
           "made": "AI-assisted",
-          "stars": 303,
+          "stars": 305,
           "conflicts": {},
           "targets": []
         },
@@ -85182,7 +85376,7 @@
           "last_activity": "2026-11-10",
           "release": "v0.2.5Nov",
           "made": "AI-assisted",
-          "stars": 52,
+          "stars": 53,
           "conflicts": {},
           "targets": []
         }
@@ -85832,7 +86026,7 @@
           "last_activity": "2026-11-09",
           "release": "v0.2.0Nov",
           "made": "Not stated",
-          "stars": 299,
+          "stars": 300,
           "conflicts": {},
           "targets": []
         }
@@ -86170,7 +86364,7 @@
           "last_activity": "2026-11-09",
           "release": "v2.1.3Nov",
           "made": "AI-generated",
-          "stars": 300,
+          "stars": 303,
           "conflicts": {},
           "targets": []
         }
@@ -86748,7 +86942,7 @@
           "last_activity": "2026-11-09",
           "release": "v1.3.9Nov",
           "made": "Not stated",
-          "stars": 225,
+          "stars": 228,
           "conflicts": {},
           "targets": []
         }
@@ -87617,54 +87811,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-11-08",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "namco-system-21-22-and-23-arcade-games--arcade",
-      "title": "Namco System 21, 22 and 23 arcade games",
-      "platform": "Arcade",
-      "projects": [
-        {
-          "id": "sig-namco-system-21-22-and-23-arcade-games-namco-2x-systems-for-pc-decomp",
-          "evidence": [
-            {
-              "source": "recomp-software-decomp",
-              "source_url": "https://www.recompsoftware.com/p/namco-2x-pc/",
-              "source_id": "p/namco-2x-pc",
-              "claimed": false,
-              "status": "released",
-              "type": "decomp",
-              "platform": "Arcade",
-              "last_activity": "2026-11-08"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Namco System 21, 22 and 23 arcade games",
-          "platform": "Arcade",
-          "type": "decomp",
-          "project": "Namco 2x Systems for PC",
-          "project_url": "https://www.recompsoftware.com/p/namco-2x-pc/",
-          "status": "released",
-          "last_activity": "2026-11-08",
-          "release": "0.10.3Nov",
-          "made": "Not stated",
-          "stars": 315,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-decomp"
       ],
       "last_activity": "2026-11-08",
       "best_status": "released",
@@ -88565,7 +88711,7 @@
           "last_activity": "2026-09-30",
           "release": "v1.0.3Sep",
           "made": "Not stated",
-          "stars": 599,
+          "stars": 601,
           "conflicts": {},
           "targets": []
         },
@@ -88698,7 +88844,7 @@
           "last_activity": "2026-11-08",
           "release": "v0.8.6-beta-hotfixNov",
           "made": "Human-led",
-          "stars": 979,
+          "stars": 977,
           "conflicts": {},
           "targets": []
         }
@@ -88795,7 +88941,7 @@
           "last_activity": "2026-11-08",
           "release": "0.5.0Nov",
           "made": "Not stated",
-          "stars": 49,
+          "stars": 50,
           "conflicts": {},
           "targets": []
         }
@@ -88895,7 +89041,7 @@
           "last_activity": "2026-11-08",
           "release": "v0.3.3Nov",
           "made": "AI-generated",
-          "stars": 28,
+          "stars": 27,
           "conflicts": {},
           "targets": []
         },
@@ -88991,115 +89137,6 @@
       ],
       "last_activity": "2026-11-08",
       "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "banjo-tooie--n64",
-      "title": "Banjo-Tooie",
-      "platform": "N64",
-      "projects": [
-        {
-          "id": "repo-mr-wiseguy-banjo-tooie",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "mr-wiseguy-banjo-tooie",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": "2026-11-08"
-            }
-          ],
-          "embedded_sources": [
-            "charlotte",
-            "samidy",
-            "unbaked"
-          ],
-          "game": "Banjo-Tooie",
-          "platform": "N64",
-          "type": "decomp",
-          "project": "banjo-tooie",
-          "project_url": "https://github.com/Mr-Wiseguy/banjo-tooie",
-          "repo": "Mr-Wiseguy/banjo-tooie",
-          "status": "in-progress",
-          "last_activity": "2026-11-08",
-          "stars": 158,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-banjo-tooie-banjo-tooie-scurvy-dog-port-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/banjo-tooie-scurvy-dog-port/",
-              "source_id": "p/banjo-tooie-scurvy-dog-port",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "recomp",
-              "platform": "N64",
-              "last_activity": "2026-10-27"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Banjo-Tooie",
-          "platform": "N64",
-          "type": "recomp",
-          "project": "Banjo-Tooie Scurvy Dog Port",
-          "project_url": "https://www.recompsoftware.com/p/banjo-tooie-scurvy-dog-port/",
-          "status": "in-progress",
-          "last_activity": "2026-10-27",
-          "release": "v0.1.0-alpha.4.5Oct",
-          "made": "AI-assisted",
-          "stars": 114,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-banjo-tooie-banjo-tooie-decomp-decomp",
-          "evidence": [
-            {
-              "source": "recomp-software-decomp",
-              "source_url": "https://www.recompsoftware.com/p/banjo-tooie-decomp/",
-              "source_id": "p/banjo-tooie-decomp",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": null
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Banjo-Tooie",
-          "platform": "N64",
-          "type": "decomp",
-          "project": "Banjo-Tooie Decomp",
-          "project_url": "https://www.recompsoftware.com/p/banjo-tooie-decomp/",
-          "status": "in-progress",
-          "progress": 13.01,
-          "made": "Not stated",
-          "stars": 158,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 3,
-      "types": [
-        "decomp",
-        "recomp"
-      ],
-      "statuses": [
-        "in-progress"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp-software-decomp",
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-08",
-      "best_status": "in-progress",
       "has_conflict": false
     },
     {
@@ -89382,7 +89419,7 @@
           "last_activity": "2026-11-07",
           "release": "v2.0.0Nov",
           "made": "AI-assisted",
-          "stars": 70,
+          "stars": 71,
           "conflicts": {},
           "targets": []
         }
@@ -89932,7 +89969,7 @@
           "last_activity": "2026-11-07",
           "release": "v0.6.0Nov",
           "made": "Not stated",
-          "stars": 141,
+          "stars": 143,
           "conflicts": {},
           "targets": []
         }
@@ -90032,7 +90069,7 @@
           "last_activity": "2026-11-07",
           "release": "v0.4.2Nov",
           "made": "Not stated",
-          "stars": 65,
+          "stars": 66,
           "conflicts": {},
           "targets": []
         }
@@ -91352,7 +91389,7 @@
           "release": "dependencyJul",
           "progress": 83.23,
           "made": "Human-led",
-          "stars": 312,
+          "stars": 313,
           "conflicts": {},
           "targets": []
         }
@@ -91749,7 +91786,7 @@
           "last_activity": "2026-11-06",
           "release": "v0.2.1Nov",
           "made": "AI-assisted",
-          "stars": 33,
+          "stars": 34,
           "conflicts": {},
           "targets": []
         }
@@ -92296,7 +92333,7 @@
           "last_activity": "2026-11-06",
           "release": "v0.3.1Nov",
           "made": "AI-assisted",
-          "stars": 668,
+          "stars": 670,
           "conflicts": {},
           "targets": []
         }
@@ -93391,7 +93428,7 @@
           "status": "paused",
           "last_activity": "2026-11-05",
           "release": "runtime-v3Nov",
-          "progress": 59.29,
+          "progress": 41.68,
           "made": "AI-assisted",
           "stars": 1,
           "conflicts": {},
@@ -95092,7 +95129,7 @@
           "project_url": "https://www.recompsoftware.com/p/killzone-recomp-extended/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 20,
+          "stars": 21,
           "conflicts": {},
           "targets": []
         }
@@ -96879,7 +96916,7 @@
           "last_activity": "2026-11-03",
           "release": "v0.30Nov",
           "made": "Not stated",
-          "stars": 37,
+          "stars": 39,
           "conflicts": {},
           "targets": []
         }
@@ -98106,7 +98143,7 @@
           "last_activity": "2026-11-02",
           "release": "v0.3.0Nov",
           "made": "AI-assisted",
-          "stars": 356,
+          "stars": 362,
           "conflicts": {},
           "targets": []
         }
@@ -98411,7 +98448,7 @@
           "last_activity": "2026-11-01",
           "release": "v0.1.7Nov",
           "made": "AI-assisted",
-          "stars": 300,
+          "stars": 303,
           "conflicts": {},
           "targets": []
         }
@@ -99046,7 +99083,7 @@
           "last_activity": "2026-11-01",
           "release": "v0.5.2-betaNov",
           "made": "AI-assisted",
-          "stars": 8,
+          "stars": 9,
           "conflicts": {},
           "targets": []
         }
@@ -99554,7 +99591,7 @@
           "last_activity": "2026-10-31",
           "release": "v0.1.2Oct",
           "made": "Not stated",
-          "stars": 408,
+          "stars": 409,
           "conflicts": {},
           "targets": []
         }
@@ -101397,7 +101434,7 @@
           "last_activity": "2026-10-30",
           "release": "v1.1Oct",
           "made": "Not stated",
-          "stars": 535,
+          "stars": 536,
           "conflicts": {},
           "targets": []
         },
@@ -101473,7 +101510,7 @@
           "last_activity": "2026-10-30",
           "release": "win-test-7Oct",
           "made": "Not stated",
-          "stars": 12,
+          "stars": 13,
           "conflicts": {},
           "targets": []
         }
@@ -102513,7 +102550,7 @@
           "last_activity": "2026-10-30",
           "release": "v0.3.1Oct",
           "made": "AI-assisted",
-          "stars": 88,
+          "stars": 89,
           "conflicts": {},
           "targets": []
         }
@@ -103321,7 +103358,7 @@
           "last_activity": "2026-10-29",
           "release": "V3Oct",
           "made": "Not stated",
-          "stars": 515,
+          "stars": 517,
           "conflicts": {},
           "targets": []
         }
@@ -104582,7 +104619,7 @@
           "last_activity": "2026-10-21",
           "release": "v0.5.0Oct",
           "made": "Not stated",
-          "stars": 455,
+          "stars": 456,
           "conflicts": {},
           "targets": []
         }
@@ -105831,7 +105868,7 @@
           "last_activity": "2026-10-28",
           "release": "v1.0.2Oct",
           "made": "Not stated",
-          "stars": 256,
+          "stars": 258,
           "conflicts": {},
           "targets": []
         }
@@ -105931,7 +105968,7 @@
           "last_activity": "2026-10-28",
           "release": "v1.0.8Oct",
           "made": "Not stated",
-          "stars": 136,
+          "stars": 138,
           "conflicts": {},
           "targets": []
         },
@@ -106395,7 +106432,7 @@
           "status": "complete",
           "progress": 100.0,
           "made": "Not stated",
-          "stars": 138,
+          "stars": 139,
           "conflicts": {},
           "targets": []
         }
@@ -106694,7 +106731,7 @@
           "last_activity": "2026-10-27",
           "release": "portable64-2026.10.27Oct",
           "made": "AI-assisted",
-          "stars": 40,
+          "stars": 41,
           "conflicts": {},
           "targets": []
         }
@@ -109320,7 +109357,7 @@
           "status": "in-progress",
           "progress": 35.03,
           "made": "Human-led",
-          "stars": 190,
+          "stars": 191,
           "conflicts": {},
           "targets": []
         }
@@ -109846,7 +109883,7 @@
           "last_activity": "2026-10-25",
           "release": "v0.7.1Oct",
           "made": "Not stated",
-          "stars": 89,
+          "stars": 90,
           "conflicts": {},
           "targets": []
         }
@@ -110242,7 +110279,7 @@
           "last_activity": "2026-10-24",
           "release": "nightlyOct",
           "made": "Human-led",
-          "stars": 53,
+          "stars": 54,
           "conflicts": {},
           "targets": []
         }
@@ -110393,7 +110430,7 @@
           "last_activity": "2026-10-24",
           "release": "v0.2.0-alphaOct",
           "made": "Not stated",
-          "stars": 64,
+          "stars": 65,
           "conflicts": {},
           "targets": []
         }
@@ -111146,7 +111183,7 @@
           "last_activity": "2026-10-24",
           "release": "v2026.10.24-a2e69a1Oct",
           "made": "Not stated",
-          "stars": 197,
+          "stars": 198,
           "conflicts": {},
           "targets": []
         }
@@ -111295,7 +111332,7 @@
           "last_activity": "2026-10-24",
           "release": "v0.9.6Oct",
           "made": "Not stated",
-          "stars": 224,
+          "stars": 225,
           "conflicts": {},
           "targets": []
         },
@@ -111453,7 +111490,7 @@
           "last_activity": "2026-10-24",
           "release": "v1.0.7Oct",
           "made": "Not stated",
-          "stars": 127,
+          "stars": 126,
           "conflicts": {},
           "targets": []
         }
@@ -111802,7 +111839,7 @@
           "last_activity": "2026-10-24",
           "release": "V3.0Oct",
           "made": "Not stated",
-          "stars": 162,
+          "stars": 163,
           "conflicts": {},
           "targets": []
         }
@@ -112990,7 +113027,7 @@
           "last_activity": "2026-10-23",
           "release": "v0.5.8Oct",
           "made": "Not stated",
-          "stars": 35,
+          "stars": 36,
           "conflicts": {},
           "targets": []
         }
@@ -114491,7 +114528,7 @@
           "last_activity": "2026-10-22",
           "release": "v0.3.3Oct",
           "made": "AI-assisted",
-          "stars": 655,
+          "stars": 656,
           "conflicts": {},
           "targets": []
         }
@@ -114892,7 +114929,7 @@
           "last_activity": "2026-10-21",
           "release": "alpha_1Oct",
           "made": "AI-assisted",
-          "stars": 179,
+          "stars": 181,
           "conflicts": {},
           "targets": []
         }
@@ -119519,7 +119556,7 @@
           "last_activity": "2026-10-17",
           "release": "release-3.0.0Oct",
           "made": "Human-led",
-          "stars": 598,
+          "stars": 599,
           "conflicts": {},
           "targets": []
         }
@@ -122384,7 +122421,7 @@
           "last_activity": "2026-10-14",
           "release": "v1.1.0Oct",
           "made": "Not stated",
-          "stars": 115,
+          "stars": 116,
           "conflicts": {},
           "targets": []
         }
@@ -123538,7 +123575,7 @@
           "last_activity": "2026-10-13",
           "release": "v0.7.5Oct",
           "made": "AI-assisted",
-          "stars": 638,
+          "stars": 640,
           "conflicts": {},
           "targets": []
         }
@@ -123985,7 +124022,7 @@
           "last_activity": "2026-10-12",
           "release": "v0.9.8Oct",
           "made": "Not stated",
-          "stars": 163,
+          "stars": 164,
           "conflicts": {},
           "targets": []
         }
@@ -124385,7 +124422,7 @@
           "last_activity": "2026-10-12",
           "release": "v0.3.3Oct",
           "made": "Not stated",
-          "stars": 124,
+          "stars": 125,
           "conflicts": {},
           "targets": []
         }
@@ -125800,7 +125837,7 @@
           "last_activity": "2026-10-10",
           "release": "v0.6.1Oct",
           "made": "AI-assisted",
-          "stars": 258,
+          "stars": 259,
           "conflicts": {},
           "targets": []
         }
@@ -127070,7 +127107,7 @@
           "status": "complete",
           "progress": 100.0,
           "made": "Human-led",
-          "stars": 815,
+          "stars": 816,
           "conflicts": {},
           "targets": []
         },
@@ -127096,7 +127133,7 @@
           "project_url": "https://www.recompsoftware.com/p/goldenrecomp/",
           "status": "in-progress",
           "made": "Not stated",
-          "stars": 219,
+          "stars": 218,
           "conflicts": {},
           "targets": []
         },
@@ -128316,7 +128353,7 @@
           "last_activity": "2026-10-07",
           "release": "v0.1.6Oct",
           "made": "Not stated",
-          "stars": 319,
+          "stars": 318,
           "conflicts": {},
           "targets": []
         }
@@ -130635,7 +130672,7 @@
           "release": "v0.2.0Oct",
           "progress": 100.0,
           "made": "Not stated",
-          "stars": 182,
+          "stars": 183,
           "conflicts": {},
           "targets": []
         }
@@ -131515,7 +131552,7 @@
           "last_activity": "2026-10-02",
           "release": "V0.5-BETAOct",
           "made": "Not stated",
-          "stars": 54,
+          "stars": 56,
           "conflicts": {},
           "targets": []
         }
@@ -136667,7 +136704,7 @@
           "last_activity": "2026-09-15",
           "release": "v2.1.0Sep",
           "made": "AI-assisted",
-          "stars": 289,
+          "stars": 290,
           "conflicts": {},
           "targets": []
         },
@@ -136948,7 +136985,7 @@
           "last_activity": "2026-09-15",
           "release": "ddr-1st-recomp-0.4.0Sep",
           "made": "Not stated",
-          "stars": 18,
+          "stars": 20,
           "conflicts": {},
           "targets": []
         }
@@ -138176,7 +138213,7 @@
           "last_activity": "2026-09-08",
           "release": "v1.1Sep",
           "made": "Not stated",
-          "stars": 24,
+          "stars": 23,
           "conflicts": {},
           "targets": []
         }
@@ -140677,7 +140714,7 @@
           "last_activity": "2026-08-28",
           "release": "V1.5-releaseAug",
           "made": "Not stated",
-          "stars": 109,
+          "stars": 110,
           "conflicts": {},
           "targets": []
         }
@@ -141181,7 +141218,7 @@
           "last_activity": "2026-08-24",
           "release": "v0.3.0Aug",
           "made": "AI-assisted",
-          "stars": 61,
+          "stars": 62,
           "conflicts": {},
           "targets": []
         }
@@ -141281,7 +141318,7 @@
           "last_activity": "2026-08-24",
           "release": "v0.1.0Aug",
           "made": "Not stated",
-          "stars": 35,
+          "stars": 36,
           "conflicts": {},
           "targets": []
         }
@@ -143294,7 +143331,7 @@
           "last_activity": "2026-02-13",
           "release": "v0.9.2Feb",
           "made": "Not stated",
-          "stars": 644,
+          "stars": 645,
           "conflicts": {},
           "targets": []
         },
@@ -143824,7 +143861,7 @@
           "last_activity": "2026-08-08",
           "release": "release-1.1.3Aug",
           "made": "Not stated",
-          "stars": 44,
+          "stars": 45,
           "conflicts": {},
           "targets": []
         }
@@ -147886,7 +147923,7 @@
           "last_activity": "2026-06-18",
           "release": "Goldeneye1.2.4Jun",
           "made": "AI-assisted",
-          "stars": 949,
+          "stars": 948,
           "conflicts": {},
           "targets": []
         }
@@ -151465,7 +151502,7 @@
           "last_activity": "2026-04-30",
           "release": "v0.9.1Apr",
           "made": "Not stated",
-          "stars": 292,
+          "stars": 293,
           "conflicts": {},
           "targets": []
         }
@@ -153716,7 +153753,7 @@
           "last_activity": "2026-03-16",
           "release": "P0335Mar",
           "made": "Human-led",
-          "stars": 890,
+          "stars": 891,
           "conflicts": {},
           "targets": []
         }
@@ -158552,7 +158589,7 @@
           "status": "complete",
           "progress": 100.0,
           "made": "Human-led",
-          "stars": 280,
+          "stars": 279,
           "conflicts": {},
           "targets": []
         }
@@ -158852,7 +158889,7 @@
           "last_activity": "2025-11-02",
           "release": "1.3.3Nov",
           "made": "Human-led",
-          "stars": 726,
+          "stars": 727,
           "conflicts": {},
           "targets": []
         }
@@ -158948,7 +158985,7 @@
           "last_activity": "2025-11-01",
           "release": "v1.1.1Nov",
           "made": "Human-led",
-          "stars": 587,
+          "stars": 588,
           "conflicts": {},
           "targets": []
         }
@@ -159704,7 +159741,7 @@
           "project_url": "https://www.recompsoftware.com/p/star-ocean-blue-sphere-disassembly/",
           "status": "in-progress",
           "made": "Human-led",
-          "stars": 19,
+          "stars": 20,
           "conflicts": {},
           "targets": []
         }
@@ -180787,7 +180824,7 @@
           "project_url": "https://www.recompsoftware.com/p/zelda1-disasm/",
           "status": "complete",
           "made": "Human-led",
-          "stars": 285,
+          "stars": 287,
           "conflicts": {},
           "targets": []
         },
@@ -185202,7 +185239,7 @@
           "project_url": "https://www.recompsoftware.com/p/pokered-disasm/",
           "status": "complete",
           "made": "Human-led",
-          "stars": 5000,
+          "stars": 5100,
           "conflicts": {},
           "targets": []
         }
@@ -186230,7 +186267,7 @@
           "project_url": "https://www.recompsoftware.com/p/circleshootapp/",
           "status": "in-progress",
           "made": "Human-led",
-          "stars": 106,
+          "stars": 107,
           "conflicts": {},
           "targets": []
         }
@@ -186425,7 +186462,7 @@
           "project_url": "https://www.recompsoftware.com/p/xenosaga-i-decomp/",
           "status": "complete",
           "made": "AI-assisted",
-          "stars": 51,
+          "stars": 53,
           "progress": 100.0,
           "conflicts": {
             "status": [
@@ -186664,7 +186701,7 @@
           "project_url": "https://www.recompsoftware.com/p/white-knight-chronicles-2-recomp/",
           "status": "in-progress",
           "made": "Not stated",
-          "stars": 37,
+          "stars": 38,
           "conflicts": {},
           "targets": []
         }
@@ -186709,9 +186746,8 @@
           "project": "Way of the Samurai decompilation",
           "project_url": "https://www.recompsoftware.com/p/way-of-the-samurai-decomp/",
           "status": "in-progress",
-          "progress": 6.98,
+          "progress": 7.0,
           "made": "AI-assisted",
-          "stars": 1,
           "conflicts": {},
           "targets": []
         }
@@ -187635,7 +187671,7 @@
           "project_url": "https://www.recompsoftware.com/p/th06-decomp/",
           "status": "in-progress",
           "made": "Not stated",
-          "stars": 637,
+          "stars": 639,
           "conflicts": {},
           "targets": []
         },
@@ -188572,7 +188608,7 @@
           "project": "Spirit Tracks decompilation",
           "project_url": "https://www.recompsoftware.com/p/zeldaret-spirit-tracks/",
           "status": "in-progress",
-          "progress": 12.41,
+          "progress": 12.44,
           "made": "Not stated",
           "stars": 91,
           "conflicts": {},
@@ -188989,7 +189025,7 @@
           "project": "The Last Story decompilation",
           "project_url": "https://www.recompsoftware.com/p/the-last-story-decomp/",
           "status": "in-progress",
-          "progress": 66.64,
+          "progress": 66.7,
           "made": "AI-assisted",
           "stars": 4,
           "conflicts": {},
@@ -189498,7 +189534,7 @@
           "status": "in-progress",
           "progress": 96.62,
           "made": "Not stated",
-          "stars": 7,
+          "stars": 8,
           "conflicts": {},
           "targets": []
         }
@@ -190190,7 +190226,7 @@
           "status": "in-progress",
           "progress": 87.22,
           "made": "AI-assisted",
-          "stars": 273,
+          "stars": 278,
           "conflicts": {},
           "targets": []
         }
@@ -192321,7 +192357,7 @@
           "status": "in-progress",
           "progress": 95.02,
           "made": "Not stated",
-          "stars": 51,
+          "stars": 52,
           "conflicts": {},
           "targets": []
         }
@@ -192554,7 +192590,7 @@
           "status": "in-progress",
           "progress": 12.87,
           "made": "Not stated",
-          "stars": 159,
+          "stars": 160,
           "conflicts": {},
           "targets": []
         }
@@ -193369,7 +193405,7 @@
           "project_url": "https://www.recompsoftware.com/p/re4-gamecube-decomp/",
           "status": "complete",
           "made": "Not stated",
-          "stars": 411,
+          "stars": 413,
           "conflicts": {},
           "targets": []
         }
@@ -193676,7 +193712,7 @@
           "status": "in-progress",
           "progress": 95.5,
           "made": "AI-assisted",
-          "stars": 19,
+          "stars": 20,
           "conflicts": {},
           "targets": []
         }
@@ -193770,7 +193806,7 @@
           "status": "complete",
           "progress": 100.0,
           "made": "AI-assisted",
-          "stars": 48,
+          "stars": 49,
           "conflicts": {},
           "targets": []
         }
@@ -195143,7 +195179,7 @@
           "project_url": "https://www.recompsoftware.com/p/pokeplatinum-decomp/",
           "status": "in-progress",
           "made": "Not stated",
-          "stars": 622,
+          "stars": 623,
           "conflicts": {},
           "targets": []
         },
@@ -195678,7 +195714,7 @@
           "status": "complete",
           "progress": 100.0,
           "made": "Human-led",
-          "stars": 336,
+          "stars": 337,
           "conflicts": {},
           "targets": []
         }
@@ -195847,7 +195883,7 @@
           "status": "complete",
           "progress": 100.0,
           "made": "AI-assisted",
-          "stars": 81,
+          "stars": 79,
           "conflicts": {},
           "targets": []
         }
@@ -195893,7 +195929,7 @@
           "project_url": "https://www.recompsoftware.com/p/parasite-eve-2-hd-remaster/",
           "status": "in-progress",
           "made": "Not stated",
-          "stars": 294,
+          "stars": 295,
           "conflicts": {},
           "targets": []
         }
@@ -195939,7 +195975,7 @@
           "project_url": "https://www.recompsoftware.com/p/parasite-eve-hd-remaster/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 252,
+          "stars": 255,
           "conflicts": {},
           "targets": []
         }
@@ -196632,7 +196668,7 @@
           "project_url": "https://www.recompsoftware.com/p/nfsmw-recomp-veritr1x/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 48,
+          "stars": 49,
           "conflicts": {},
           "targets": []
         }
@@ -197144,7 +197180,7 @@
           "project": "Monster Hunter (JP) decompilation",
           "project_url": "https://www.recompsoftware.com/p/mh1j/",
           "status": "in-progress",
-          "progress": 1.2,
+          "progress": 1.4,
           "made": "Not stated",
           "stars": 50,
           "conflicts": {},
@@ -199140,7 +199176,7 @@
           "status": "in-progress",
           "progress": 99.58,
           "made": "Not stated",
-          "stars": 30,
+          "stars": 31,
           "conflicts": {},
           "targets": []
         }
@@ -199186,7 +199222,7 @@
           "project_url": "https://www.recompsoftware.com/p/killzone-liberation-recomp/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 28,
+          "stars": 29,
           "conflicts": {},
           "targets": []
         }
@@ -200062,9 +200098,9 @@
           "project": "Halo 2 Decompilation",
           "project_url": "https://www.recompsoftware.com/p/halo2-decompiled/",
           "status": "in-progress",
-          "progress": 83.31,
+          "progress": 83.48,
           "made": "Not stated",
-          "stars": 162,
+          "stars": 165,
           "conflicts": {},
           "targets": []
         }
@@ -200759,7 +200795,7 @@
           "status": "in-progress",
           "progress": 93.12,
           "made": "AI-assisted",
-          "stars": 144,
+          "stars": 142,
           "conflicts": {},
           "targets": []
         }
@@ -201038,7 +201074,7 @@
           "status": "complete",
           "progress": 100.0,
           "made": "AI-assisted",
-          "stars": 1,
+          "stars": 3,
           "conflicts": {},
           "targets": []
         }
@@ -201593,7 +201629,7 @@
           "project": "ff8-decomp",
           "project_url": "https://www.recompsoftware.com/p/ff8-decomp/",
           "status": "in-progress",
-          "progress": 75.6,
+          "progress": 75.69,
           "made": "Not stated",
           "stars": 66,
           "conflicts": {},
@@ -202154,7 +202190,7 @@
           "project_url": "https://www.recompsoftware.com/p/cricket07-browser/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 243,
+          "stars": 244,
           "conflicts": {},
           "targets": []
         }
@@ -202200,7 +202236,7 @@
           "project_url": "https://www.recompsoftware.com/p/dx-ball-reconstruction/",
           "status": "in-progress",
           "made": "AI-assisted",
-          "stars": 112,
+          "stars": 115,
           "conflicts": {},
           "targets": []
         }
@@ -202432,7 +202468,7 @@
           "project_url": "https://www.recompsoftware.com/p/bt3-recomp/",
           "status": "in-progress",
           "made": "Not stated",
-          "stars": 140,
+          "stars": 139,
           "conflicts": {},
           "targets": []
         },
@@ -202827,9 +202863,9 @@
           "project": "Redivivus",
           "project_url": "https://www.recompsoftware.com/p/redivivus/",
           "status": "in-progress",
-          "progress": 58.27,
+          "progress": 65.3,
           "made": "Not stated",
-          "stars": 81,
+          "stars": 82,
           "conflicts": {},
           "targets": []
         }
@@ -202968,7 +203004,7 @@
           "status": "complete",
           "progress": 100.0,
           "made": "Not stated",
-          "stars": 65,
+          "stars": 67,
           "conflicts": {},
           "targets": []
         }
@@ -205653,7 +205689,7 @@
           "status": "complete",
           "progress": 100.0,
           "made": "AI-assisted",
-          "stars": 19,
+          "stars": 20,
           "conflicts": {},
           "targets": []
         }
