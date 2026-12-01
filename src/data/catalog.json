@@ -1,13 +1,13 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-01T03:35:47.207351+00:00",
+  "generated_at": "2026-12-01T09:36:00.803317+00:00",
   "summary": {
-    "games": 3843,
-    "projects": 4299,
+    "games": 3844,
+    "projects": 4300,
     "source_records": 4352,
     "platforms": 86,
     "sources": 4,
-    "conflicted_projects": 13
+    "conflicted_projects": 12
   },
   "sources": [
     {
@@ -78,11 +78,11 @@
         101
       ],
       [
-        "DOS",
-        98
+        "Xbox",
+        99
       ],
       [
-        "Xbox",
+        "DOS",
         98
       ],
       [
@@ -385,7 +385,7 @@
       ],
       [
         "recomp",
-        1584
+        1585
       ],
       [
         "port",
@@ -399,7 +399,7 @@
     "statuses": [
       [
         "released",
-        2094
+        2096
       ],
       [
         "in-progress",
@@ -411,7 +411,7 @@
       ],
       [
         "complete",
-        102
+        101
       ],
       [
         "unknown",
@@ -500,6 +500,56 @@
       "sources": [
         "recomp-software-decomp",
         "recomp-software-recomp"
+      ],
+      "last_activity": "2026-12-01",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "sega-gt-online--xbox",
+      "title": "Sega GT Online",
+      "platform": "Xbox",
+      "projects": [
+        {
+          "id": "repo-asukaneo-agesgt-offline",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/sega-gt-online-xbox",
+              "source_id": "sega-gt-online-asukaneo",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox",
+              "last_activity": "2026-12-01"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Sega GT Online",
+          "platform": "Xbox",
+          "type": "recomp",
+          "project": "AgesGT Offline",
+          "project_url": "https://github.com/AsukaNeo/agesgt-offline",
+          "repo": "AsukaNeo/agesgt-offline",
+          "status": "released",
+          "last_activity": "2026-12-01",
+          "release": "v0.9.0-beta",
+          "toolchain": "Xboxrecomp",
+          "targets": [
+            "Windows"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp.fyi"
       ],
       "last_activity": "2026-12-01",
       "best_status": "released",
@@ -11659,7 +11709,7 @@
           "evidence": [
             {
               "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/eye-of-the-beholder-pc-dos-2",
+              "source_url": "https://recomp.fyi/game/eye-of-the-beholder-pc-dos",
               "source_id": "eye-of-the-beholder-buyukcaglar",
               "claimed": false,
               "status": "released",
@@ -12846,6 +12896,88 @@
         "port"
       ],
       "statuses": [
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games"
+      ],
+      "last_activity": "2026-11-30",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "crash-bash--ps1",
+      "title": "Crash Bash",
+      "platform": "PS1",
+      "projects": [
+        {
+          "id": "repo-jake-r-r-w-crash-bash-decomp",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "jake-r-r-w-crash-bash-decomp",
+              "claimed": false,
+              "status": "released",
+              "type": "decomp",
+              "platform": "PS1",
+              "last_activity": "2026-11-30"
+            }
+          ],
+          "embedded_sources": [
+            "quiver",
+            "recomp.fyi"
+          ],
+          "game": "Crash Bash",
+          "platform": "PS1",
+          "type": "decomp",
+          "project": "crash_bash_decomp",
+          "project_url": "https://github.com/jake-r-r-w/crash_bash_decomp",
+          "repo": "jake-r-r-w/crash_bash_decomp",
+          "status": "released",
+          "last_activity": "2026-11-30",
+          "release": "v1.6.0",
+          "made": "AI-flagged",
+          "stars": 34,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "repo-mateusfavarin-crashbash",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "mateusfavarin-crashbash",
+              "claimed": false,
+              "status": "paused",
+              "type": "decomp",
+              "platform": "PS1",
+              "last_activity": "2024-05-17"
+            }
+          ],
+          "embedded_sources": [
+            "unbaked"
+          ],
+          "game": "Crash Bash",
+          "platform": "PS1",
+          "type": "decomp",
+          "project": "crashbash",
+          "project_url": "https://github.com/mateusfavarin/crashbash",
+          "repo": "mateusfavarin/crashbash",
+          "status": "paused",
+          "last_activity": "2024-05-17",
+          "stars": 24,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 2,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "paused",
         "released"
       ],
       "sources": [
@@ -23022,107 +23154,6 @@
       "last_activity": "2026-11-29",
       "best_status": "released",
       "has_conflict": false
-    },
-    {
-      "id": "crash-bash--ps1",
-      "title": "Crash Bash",
-      "platform": "PS1",
-      "projects": [
-        {
-          "id": "repo-jake-r-r-w-crash-bash-decomp",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "jake-r-r-w-crash-bash-decomp",
-              "claimed": false,
-              "status": "released",
-              "type": "decomp",
-              "platform": "PS1",
-              "last_activity": "2026-11-30"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/crash-bash-ps1",
-              "source_id": "crash-bash-jake-r-r-w",
-              "claimed": false,
-              "status": "complete",
-              "type": "decomp",
-              "platform": "PS1",
-              "last_activity": "2026-11-29"
-            }
-          ],
-          "embedded_sources": [
-            "quiver",
-            "recomp.fyi"
-          ],
-          "game": "Crash Bash",
-          "platform": "PS1",
-          "type": "decomp",
-          "project": "crash_bash_decomp",
-          "project_url": "https://github.com/jake-r-r-w/crash_bash_decomp",
-          "repo": "jake-r-r-w/crash_bash_decomp",
-          "status": "complete",
-          "last_activity": "2026-11-29",
-          "release": "v1.6.0",
-          "made": "AI-flagged",
-          "stars": 34,
-          "toolchain": "Splat, Maspsx, Old-gcc, Custom scripts",
-          "targets": [
-            "PS1"
-          ],
-          "conflicts": {
-            "status": [
-              "complete",
-              "released"
-            ]
-          }
-        },
-        {
-          "id": "repo-mateusfavarin-crashbash",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "mateusfavarin-crashbash",
-              "claimed": false,
-              "status": "paused",
-              "type": "decomp",
-              "platform": "PS1",
-              "last_activity": "2024-05-17"
-            }
-          ],
-          "embedded_sources": [
-            "unbaked"
-          ],
-          "game": "Crash Bash",
-          "platform": "PS1",
-          "type": "decomp",
-          "project": "crashbash",
-          "project_url": "https://github.com/mateusfavarin/crashbash",
-          "repo": "mateusfavarin/crashbash",
-          "status": "paused",
-          "last_activity": "2024-05-17",
-          "stars": 24,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 2,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "complete",
-        "paused"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-11-29",
-      "best_status": "complete",
-      "has_conflict": true
     },
     {
       "id": "crackdown-2-crackdown-2-decompilation--xbox-360",
