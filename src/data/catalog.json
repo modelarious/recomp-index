@@ -1,9 +1,9 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-02T03:36:33.650173+00:00",
+  "generated_at": "2026-12-02T09:36:44.463036+00:00",
   "summary": {
-    "games": 3906,
-    "projects": 4359,
+    "games": 3908,
+    "projects": 4362,
     "source_records": 4412,
     "platforms": 85,
     "sources": 4,
@@ -51,7 +51,7 @@
       ],
       [
         "PS2",
-        278
+        279
       ],
       [
         "GameCube",
@@ -63,7 +63,7 @@
       ],
       [
         "GBA",
-        153
+        154
       ],
       [
         "Wii",
@@ -74,12 +74,12 @@
         106
       ],
       [
-        "NES",
+        "Xbox",
         103
       ],
       [
-        "Xbox",
-        101
+        "NES",
+        102
       ],
       [
         "DOS",
@@ -377,11 +377,11 @@
     "types": [
       [
         "decomp",
-        1826
+        1827
       ],
       [
         "recomp",
-        1631
+        1633
       ],
       [
         "port",
@@ -411,7 +411,7 @@
       ],
       [
         "unknown",
-        79
+        82
       ],
       [
         "playable",
@@ -424,6 +424,178 @@
     ]
   },
   "games": [
+    {
+      "id": "maximo-vs-army-of-zin--ps2",
+      "title": "Maximo vs. Army of Zin",
+      "platform": "PS2",
+      "projects": [
+        {
+          "id": "repo-openmaximo-aoz",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/maximo-vs-army-of-zin-ps2",
+              "source_id": "maximo-vs-army-of-zin-openmaximo",
+              "claimed": false,
+              "status": "unknown",
+              "type": "decomp",
+              "platform": "PS2",
+              "last_activity": "2026-12-02"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Maximo vs. Army of Zin",
+          "platform": "PS2",
+          "type": "decomp",
+          "project": "OpenMaximo/AoZ",
+          "project_url": "https://github.com/OpenMaximo/AoZ",
+          "repo": "OpenMaximo/AoZ",
+          "last_activity": "2026-12-02",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-02",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "kingdom-hearts-chain-of-memories--gba",
+      "title": "Kingdom Hearts: Chain of Memories",
+      "platform": "GBA",
+      "projects": [
+        {
+          "id": "repo-batteryjuice4-kh-com-recomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/kingdom-hearts-chain-of-memories-gba",
+              "source_id": "kingdom-hearts-chain-of-memories-battery",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "GBA",
+              "last_activity": "2026-12-02"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Kingdom Hearts: Chain of Memories",
+          "platform": "GBA",
+          "type": "recomp",
+          "project": "BatteryJuice4/KH-COM_Recomp",
+          "project_url": "https://github.com/BatteryJuice4/KH-COM_Recomp",
+          "repo": "BatteryJuice4/KH-COM_Recomp",
+          "last_activity": "2026-12-02",
+          "toolchain": "Gbarecomp",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        },
+        {
+          "id": "repo-pheenoh-khcom",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "pheenoh-khcom",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "decomp",
+              "platform": "GBA",
+              "last_activity": "2026-10-12"
+            }
+          ],
+          "embedded_sources": [
+            "samidy",
+            "unbaked"
+          ],
+          "game": "Kingdom Hearts: Chain of Memories",
+          "platform": "GBA",
+          "type": "decomp",
+          "project": "khcom",
+          "project_url": "https://github.com/Pheenoh/khcom",
+          "repo": "Pheenoh/khcom",
+          "status": "in-progress",
+          "last_activity": "2026-10-12",
+          "stars": 66,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 2,
+      "types": [
+        "decomp",
+        "recomp"
+      ],
+      "statuses": [
+        "in-progress",
+        "unknown"
+      ],
+      "sources": [
+        "awesome-decomp-games",
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-02",
+      "best_status": "in-progress",
+      "has_conflict": false
+    },
+    {
+      "id": "jade-empire--xbox",
+      "title": "Jade Empire",
+      "platform": "Xbox",
+      "projects": [
+        {
+          "id": "repo-jeremybris-jadeempire-recompiled",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/jade-empire-xbox",
+              "source_id": "jade-empire-jeremybris",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Xbox",
+              "last_activity": "2026-12-02"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Jade Empire",
+          "platform": "Xbox",
+          "type": "recomp",
+          "project": "jeremybris/JadeEmpire-Recompiled",
+          "project_url": "https://github.com/jeremybris/JadeEmpire-Recompiled",
+          "repo": "jeremybris/JadeEmpire-Recompiled",
+          "last_activity": "2026-12-02",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-02",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
     {
       "id": "zero-k--unknown",
       "title": "Zero-K",
@@ -15654,53 +15826,6 @@
       "has_conflict": false
     },
     {
-      "id": "contra-force--nes",
-      "title": "Contra Force",
-      "platform": "NES",
-      "projects": [
-        {
-          "id": "repo-scandro1d-contraforce-pc-recomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/contra-force-nes",
-              "source_id": "contra-force-scandro1d",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "NES",
-              "last_activity": "2026-12-01"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Contra Force",
-          "platform": "NES",
-          "type": "recomp",
-          "project": "scandro1d/ContraForce-PC-recomp",
-          "project_url": "https://github.com/scandro1d/ContraForce-PC-recomp",
-          "repo": "scandro1d/ContraForce-PC-recomp",
-          "last_activity": "2026-12-01",
-          "release": "v1.1",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-01",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
       "id": "conker-s-bad-fur-day--n64",
       "title": "Conker's Bad Fur Day",
       "platform": "N64",
@@ -15717,16 +15842,6 @@
               "type": "decomp",
               "platform": "N64",
               "last_activity": "2026-12-01"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/conkers-bad-fur-day-n64",
-              "source_id": "conker-s-bad-fur-day-sholdee",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": "2026-12-01"
             }
           ],
           "embedded_sources": [
@@ -15735,7 +15850,7 @@
           "game": "Conker's Bad Fur Day",
           "platform": "N64",
           "type": "decomp",
-          "project": "sholdee/conker-decomp",
+          "project": "conker-decomp",
           "project_url": "https://github.com/sholdee/conker-decomp",
           "repo": "sholdee/conker-decomp",
           "status": "in-progress",
@@ -15756,16 +15871,6 @@
               "type": "decomp",
               "platform": "N64",
               "last_activity": "2026-12-01"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/conkers-bad-fur-day-n64",
-              "source_id": "conker-s-bad-fur-day-decomp-gipson-dev",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": "2026-12-01"
             }
           ],
           "embedded_sources": [
@@ -15775,7 +15880,7 @@
           "game": "Conker's Bad Fur Day",
           "platform": "N64",
           "type": "decomp",
-          "project": "gipson-dev/64CBFD",
+          "project": "64CBFD",
           "project_url": "https://github.com/gipson-dev/64CBFD",
           "repo": "gipson-dev/64CBFD",
           "status": "in-progress",
@@ -15911,8 +16016,7 @@
       "sources": [
         "awesome-decomp-games",
         "recomp-software-decomp",
-        "recomp-software-recomp",
-        "recomp.fyi"
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-01",
       "best_status": "released",
@@ -16031,16 +16135,6 @@
               "type": "decomp",
               "platform": "PC (Windows)",
               "last_activity": "2026-12-01"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/command-and-conquer-yuris-revenge-pc-windows",
-              "source_id": "command-conquer-red-alert-2-yuri-s-reven",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-01"
             }
           ],
           "embedded_sources": [
@@ -16049,7 +16143,7 @@
           "game": "Command & Conquer: Red Alert 2 – Yuri's Revenge",
           "platform": "PC (Windows)",
           "type": "decomp",
-          "project": "gibbo101/ra2-decomp",
+          "project": "ra2-decomp",
           "project_url": "https://github.com/gibbo101/ra2-decomp",
           "repo": "gibbo101/ra2-decomp",
           "status": "in-progress",
@@ -18087,6 +18181,52 @@
       "project_count": 2,
       "types": [
         "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-01",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "breakdown--xbox",
+      "title": "Breakdown",
+      "platform": "Xbox",
+      "projects": [
+        {
+          "id": "repo-vini1264-breakdown-xberecomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/breakdown-xbox",
+              "source_id": "breakdown-vini1264",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Xbox",
+              "last_activity": "2026-12-01"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Breakdown",
+          "platform": "Xbox",
+          "type": "recomp",
+          "project": "vini1264/Breakdown-XBERecomp",
+          "project_url": "https://github.com/vini1264/Breakdown-XBERecomp",
+          "repo": "vini1264/Breakdown-XBERecomp",
+          "last_activity": "2026-12-01",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
       ],
       "statuses": [
         "unknown"
@@ -127414,56 +127554,6 @@
       ],
       "sources": [
         "recomp-software-recomp"
-      ],
-      "last_activity": "2026-10-12",
-      "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "kingdom-hearts-chain-of-memories--gba",
-      "title": "Kingdom Hearts: Chain of Memories",
-      "platform": "GBA",
-      "projects": [
-        {
-          "id": "repo-pheenoh-khcom",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "pheenoh-khcom",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "GBA",
-              "last_activity": "2026-10-12"
-            }
-          ],
-          "embedded_sources": [
-            "samidy",
-            "unbaked"
-          ],
-          "game": "Kingdom Hearts: Chain of Memories",
-          "platform": "GBA",
-          "type": "decomp",
-          "project": "khcom",
-          "project_url": "https://github.com/Pheenoh/khcom",
-          "repo": "Pheenoh/khcom",
-          "status": "in-progress",
-          "last_activity": "2026-10-12",
-          "stars": 66,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "in-progress"
-      ],
-      "sources": [
-        "awesome-decomp-games"
       ],
       "last_activity": "2026-10-12",
       "best_status": "in-progress",
