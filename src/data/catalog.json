@@ -1,9 +1,9 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-02T15:36:56.224282+00:00",
+  "generated_at": "2026-12-03T00:37:32.201374+00:00",
   "summary": {
     "games": 3906,
-    "projects": 4367,
+    "projects": 4368,
     "source_records": 4412,
     "platforms": 85,
     "sources": 4,
@@ -35,7 +35,7 @@
     "platforms": [
       [
         "PC (Windows)",
-        773
+        774
       ],
       [
         "Xbox 360",
@@ -381,7 +381,7 @@
       ],
       [
         "recomp",
-        1635
+        1636
       ],
       [
         "port",
@@ -395,7 +395,7 @@
     "statuses": [
       [
         "released",
-        2138
+        2139
       ],
       [
         "in-progress",
@@ -425,57 +425,71 @@
   },
   "games": [
     {
-      "id": "crystal-defenders--xbox-360",
-      "title": "Crystal Defenders",
-      "platform": "Xbox 360",
+      "id": "need-for-speed-iii-hot-pursuit--pc-windows",
+      "title": "Need for Speed III: Hot Pursuit",
+      "platform": "PC (Windows)",
       "projects": [
         {
-          "id": "repo-claudio5702-cristalis",
+          "id": "repo-buyukcaglar-nfs3",
           "evidence": [
             {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "claudio5702-cristalis",
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/need-for-speed-iii-hot-pursuit-pc-windows",
+              "source_id": "need-for-speed-iii-hot-pursuit-buyukcaglar",
               "claimed": false,
               "status": "released",
               "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-02"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/crystal-defenders-xbox-360",
-              "source_id": "crystal-defenders-claudio5702",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-02"
+              "platform": "PC (Windows)",
+              "last_activity": "2026-12-03"
             }
           ],
-          "embedded_sources": [
-            "quiver",
-            "unbaked"
-          ],
-          "game": "Crystal Defenders",
-          "platform": "Xbox 360",
+          "embedded_sources": [],
+          "game": "Need for Speed III: Hot Pursuit",
+          "platform": "PC (Windows)",
           "type": "recomp",
-          "project": "Claudio5702/Cristalis",
-          "project_url": "https://github.com/Claudio5702/Cristalis",
-          "repo": "Claudio5702/Cristalis",
+          "project": "Need for Speed III: Hot Pursuit native port (NFS3)",
+          "project_url": "https://github.com/Buyukcaglar/NFS3",
+          "repo": "Buyukcaglar/NFS3",
           "status": "released",
-          "last_activity": "2026-12-02",
-          "release": "v1.11.3",
-          "made": "AI-flagged",
-          "stars": 13,
+          "last_activity": "2026-12-03",
+          "release": "v1.0",
           "targets": [
             "Windows",
-            "Linux"
+            "PS3",
+            "PS Vita"
           ],
           "conflicts": {}
+        },
+        {
+          "id": "sig-need-for-speed-iii-hot-pursuit-nfs3-recompiled-android-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/nfs3recompiled-android/",
+              "source_id": "p/nfs3recompiled-android",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-11-04"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Need for Speed III: Hot Pursuit",
+          "platform": "PC (Windows)",
+          "type": "recomp",
+          "project": "NFS3 Recompiled Android",
+          "project_url": "https://www.recompsoftware.com/p/nfs3recompiled-android/",
+          "status": "released",
+          "last_activity": "2026-11-04",
+          "release": "v0.78Nov",
+          "made": "Not stated",
+          "stars": 69,
+          "conflicts": {},
+          "targets": []
         }
       ],
-      "project_count": 1,
+      "project_count": 2,
       "types": [
         "recomp"
       ],
@@ -483,10 +497,10 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
+        "recomp-software-recomp",
         "recomp.fyi"
       ],
-      "last_activity": "2026-12-02",
+      "last_activity": "2026-12-03",
       "best_status": "released",
       "has_conflict": false
     },
@@ -98488,54 +98502,6 @@
       "has_conflict": false
     },
     {
-      "id": "need-for-speed-iii-hot-pursuit--pc-windows",
-      "title": "Need for Speed III: Hot Pursuit",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "sig-need-for-speed-iii-hot-pursuit-nfs3-recompiled-android-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/nfs3recompiled-android/",
-              "source_id": "p/nfs3recompiled-android",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-11-04"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Need for Speed III: Hot Pursuit",
-          "platform": "PC (Windows)",
-          "type": "recomp",
-          "project": "NFS3 Recompiled Android",
-          "project_url": "https://www.recompsoftware.com/p/nfs3recompiled-android/",
-          "status": "released",
-          "last_activity": "2026-11-04",
-          "release": "v0.78Nov",
-          "made": "Not stated",
-          "stars": 69,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-11-04",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "metal-gear-solid-portable-ops-mgs-portable-ops-static-recompilation--psp",
       "title": "Metal Gear Solid: Portable Ops (MGS Portable Ops static recompilation)",
       "platform": "PSP",
@@ -102059,6 +102025,58 @@
       "project_count": 1,
       "types": [
         "port"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games"
+      ],
+      "last_activity": "2026-11-02",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "crystal-defenders-cristalis--xbox-360",
+      "title": "Crystal Defenders (Cristalis)",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "repo-claudio5702-cristalis",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "claudio5702-cristalis",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-02"
+            }
+          ],
+          "embedded_sources": [
+            "quiver",
+            "unbaked"
+          ],
+          "game": "Crystal Defenders (Cristalis)",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "Cristalis",
+          "project_url": "https://github.com/Claudio5702/Cristalis",
+          "repo": "Claudio5702/Cristalis",
+          "status": "released",
+          "last_activity": "2026-11-02",
+          "release": "v1.11.2",
+          "made": "AI-flagged",
+          "stars": 13,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
       ],
       "statuses": [
         "released"
