@@ -1,10 +1,10 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-06T00:39:47.772308+00:00",
+  "generated_at": "2026-12-06T06:39:57.443648+00:00",
   "summary": {
-    "games": 3933,
-    "projects": 4398,
-    "source_records": 4456,
+    "games": 3931,
+    "projects": 4394,
+    "source_records": 4452,
     "platforms": 87,
     "sources": 4,
     "conflicted_projects": 17
@@ -23,19 +23,19 @@
     {
       "id": "recomp-software-recomp",
       "url": "https://www.recompsoftware.com/recompiled-games-list/",
-      "records": 503
+      "records": 500
     },
     {
       "id": "recomp-software-decomp",
       "url": "https://www.recompsoftware.com/decompiled-games-list/",
-      "records": 677
+      "records": 676
     }
   ],
   "facets": {
     "platforms": [
       [
         "PC (Windows)",
-        787
+        786
       ],
       [
         "Xbox 360",
@@ -91,7 +91,7 @@
       ],
       [
         "Arcade",
-        92
+        91
       ],
       [
         "Mobile",
@@ -99,7 +99,7 @@
       ],
       [
         "PS3",
-        70
+        69
       ],
       [
         "og xbox",
@@ -111,7 +111,7 @@
       ],
       [
         "Nintendo Switch",
-        56
+        55
       ],
       [
         "GBC",
@@ -385,11 +385,11 @@
     "types": [
       [
         "decomp",
-        1831
+        1830
       ],
       [
         "recomp",
-        1664
+        1661
       ],
       [
         "port",
@@ -403,7 +403,7 @@
     "statuses": [
       [
         "released",
-        2161
+        2157
       ],
       [
         "in-progress",
@@ -8388,53 +8388,6 @@
         }
       ],
       "project_count": 2,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-12-05",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "hyrule-warriors-age-of-calamity--nintendo-switch",
-      "title": "Hyrule Warriors: Age of Calamity",
-      "platform": "Nintendo Switch",
-      "projects": [
-        {
-          "id": "sig-hyrule-warriors-age-of-calamity-ageofcalamityrecomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/age-of-calamity-recomp/",
-              "source_id": "p/age-of-calamity-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Nintendo Switch",
-              "last_activity": "2026-12-05"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Hyrule Warriors: Age of Calamity",
-          "platform": "Nintendo Switch",
-          "type": "recomp",
-          "project": "AgeOfCalamityRecomp",
-          "project_url": "https://www.recompsoftware.com/p/age-of-calamity-recomp/",
-          "status": "released",
-          "last_activity": "2026-12-05",
-          "release": "v0.5.3-alphaDec",
-          "made": "Not stated",
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
       "types": [
         "recomp"
       ],
@@ -28057,53 +28010,6 @@
       "has_conflict": false
     },
     {
-      "id": "capcom-vs-snk-2--arcade",
-      "title": "Capcom vs. SNK 2",
-      "platform": "Arcade",
-      "projects": [
-        {
-          "id": "sig-capcom-vs-snk-2-capcom-vs-snk-2-decompilation-decomp",
-          "evidence": [
-            {
-              "source": "recomp-software-decomp",
-              "source_url": "https://www.recompsoftware.com/p/cvs2-decomp/",
-              "source_id": "p/cvs2-decomp",
-              "claimed": false,
-              "status": "released",
-              "type": "decomp",
-              "platform": "Arcade",
-              "last_activity": "2026-12-04"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Capcom vs. SNK 2",
-          "platform": "Arcade",
-          "type": "decomp",
-          "project": "Capcom vs. SNK 2 decompilation",
-          "project_url": "https://www.recompsoftware.com/p/cvs2-decomp/",
-          "status": "released",
-          "last_activity": "2026-12-04",
-          "release": "0.7.2Dec",
-          "made": "AI-assisted",
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-decomp"
-      ],
-      "last_activity": "2026-12-04",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "call-of-duty-modern-warfare-2-2009--xbox-360",
       "title": "Call of Duty: Modern Warfare 2 (2009)",
       "platform": "Xbox 360",
@@ -32892,81 +32798,6 @@
       "has_conflict": false
     },
     {
-      "id": "need-for-speed-iii-hot-pursuit--pc-windows",
-      "title": "Need for Speed III: Hot Pursuit",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "sig-need-for-speed-iii-hot-pursuit-nfs3-native-port-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/nfs3-native-port/",
-              "source_id": "p/nfs3-native-port",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-03"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Need for Speed III: Hot Pursuit",
-          "platform": "PC (Windows)",
-          "type": "recomp",
-          "project": "NFS3 native port",
-          "project_url": "https://www.recompsoftware.com/p/nfs3-native-port/",
-          "status": "released",
-          "last_activity": "2026-12-03",
-          "release": "v1.1Dec",
-          "made": "AI-assisted",
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-need-for-speed-iii-hot-pursuit-nfs3-recompiled-android-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/nfs3recompiled-android/",
-              "source_id": "p/nfs3recompiled-android",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-11-04"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Need for Speed III: Hot Pursuit",
-          "platform": "PC (Windows)",
-          "type": "recomp",
-          "project": "NFS3 Recompiled Android",
-          "project_url": "https://www.recompsoftware.com/p/nfs3recompiled-android/",
-          "status": "released",
-          "last_activity": "2026-11-04",
-          "release": "v0.78Nov",
-          "made": "Not stated",
-          "stars": 72,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 2,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-12-03",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "muppet-racemania-muppet-racemania-recompiled--ps1",
       "title": "Muppet RaceMania (Muppet RaceMania Recompiled)",
       "platform": "PS1",
@@ -35049,140 +34880,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-12-03",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "god-of-war-ascension--ps3",
-      "title": "God of War: Ascension",
-      "platform": "PS3",
-      "projects": [
-        {
-          "id": "sig-god-of-war-ascension-gow-ascension-recomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/gow-ascension-recomp/",
-              "source_id": "p/gow-ascension-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": "2026-12-03"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "God of War: Ascension",
-          "platform": "PS3",
-          "type": "recomp",
-          "project": "GoW-Ascension-Recomp",
-          "project_url": "https://www.recompsoftware.com/p/gow-ascension-recomp/",
-          "status": "released",
-          "last_activity": "2026-12-03",
-          "release": "v0.2.1Dec",
-          "made": "AI-assisted",
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-god-of-war-ascension-god-of-war-ascension-pc-port-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/gow-ascension-pc/",
-              "source_id": "p/gow-ascension-pc",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": "2026-11-25"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "God of War: Ascension",
-          "platform": "PS3",
-          "type": "recomp",
-          "project": "God of War: Ascension PC port",
-          "project_url": "https://www.recompsoftware.com/p/gow-ascension-pc/",
-          "status": "released",
-          "last_activity": "2026-11-25",
-          "release": "v2026.11.25Nov",
-          "made": "AI-assisted",
-          "stars": 118,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-god-of-war-ascension-ascension-r-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/ascension-r/",
-              "source_id": "p/ascension-r",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": "2026-11-25"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "God of War: Ascension",
-          "platform": "PS3",
-          "type": "recomp",
-          "project": "Ascension-R",
-          "project_url": "https://www.recompsoftware.com/p/ascension-r/",
-          "status": "released",
-          "last_activity": "2026-11-25",
-          "release": "v0.4.1Nov",
-          "made": "Not stated",
-          "stars": 228,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "repo-arnaldolima1-gow-ascension-pc",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "arnaldolima1-gow-ascension-pc",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": "2026-11-10"
-            }
-          ],
-          "embedded_sources": [
-            "unbaked"
-          ],
-          "game": "God of War: Ascension",
-          "platform": "PS3",
-          "type": "recomp",
-          "project": "gow-ascension-pc",
-          "project_url": "https://github.com/arnaldolima1/gow-ascension-pc",
-          "repo": "arnaldolima1/gow-ascension-pc",
-          "status": "in-progress",
-          "last_activity": "2026-11-10",
-          "stars": 450,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 4,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "in-progress",
-        "released"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-03",
       "best_status": "released",
@@ -64217,6 +63914,113 @@
       ],
       "sources": [
         "awesome-decomp-games"
+      ],
+      "last_activity": "2026-11-25",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "god-of-war-ascension--ps3",
+      "title": "God of War: Ascension",
+      "platform": "PS3",
+      "projects": [
+        {
+          "id": "sig-god-of-war-ascension-god-of-war-ascension-pc-port-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/gow-ascension-pc/",
+              "source_id": "p/gow-ascension-pc",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PS3",
+              "last_activity": "2026-11-25"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "God of War: Ascension",
+          "platform": "PS3",
+          "type": "recomp",
+          "project": "God of War: Ascension PC port",
+          "project_url": "https://www.recompsoftware.com/p/gow-ascension-pc/",
+          "status": "released",
+          "last_activity": "2026-11-25",
+          "release": "v2026.11.25Nov",
+          "made": "AI-assisted",
+          "stars": 118,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-god-of-war-ascension-ascension-r-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/ascension-r/",
+              "source_id": "p/ascension-r",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PS3",
+              "last_activity": "2026-11-25"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "God of War: Ascension",
+          "platform": "PS3",
+          "type": "recomp",
+          "project": "Ascension-R",
+          "project_url": "https://www.recompsoftware.com/p/ascension-r/",
+          "status": "released",
+          "last_activity": "2026-11-25",
+          "release": "v0.4.1Nov",
+          "made": "Not stated",
+          "stars": 228,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "repo-arnaldolima1-gow-ascension-pc",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "arnaldolima1-gow-ascension-pc",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "recomp",
+              "platform": "PS3",
+              "last_activity": "2026-11-10"
+            }
+          ],
+          "embedded_sources": [
+            "unbaked"
+          ],
+          "game": "God of War: Ascension",
+          "platform": "PS3",
+          "type": "recomp",
+          "project": "gow-ascension-pc",
+          "project_url": "https://github.com/arnaldolima1/gow-ascension-pc",
+          "repo": "arnaldolima1/gow-ascension-pc",
+          "status": "in-progress",
+          "last_activity": "2026-11-10",
+          "stars": 450,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 3,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "in-progress",
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games",
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-25",
       "best_status": "released",
@@ -102086,6 +101890,54 @@
       ],
       "sources": [
         "awesome-decomp-games"
+      ],
+      "last_activity": "2026-11-04",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "need-for-speed-iii-hot-pursuit--pc-windows",
+      "title": "Need for Speed III: Hot Pursuit",
+      "platform": "PC (Windows)",
+      "projects": [
+        {
+          "id": "sig-need-for-speed-iii-hot-pursuit-nfs3-recompiled-android-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/nfs3recompiled-android/",
+              "source_id": "p/nfs3recompiled-android",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-11-04"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Need for Speed III: Hot Pursuit",
+          "platform": "PC (Windows)",
+          "type": "recomp",
+          "project": "NFS3 Recompiled Android",
+          "project_url": "https://www.recompsoftware.com/p/nfs3recompiled-android/",
+          "status": "released",
+          "last_activity": "2026-11-04",
+          "release": "v0.78Nov",
+          "made": "Not stated",
+          "stars": 72,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-04",
       "best_status": "released",
