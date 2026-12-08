@@ -1,9 +1,9 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-08T03:42:14.827650+00:00",
+  "generated_at": "2026-12-08T09:42:23.966620+00:00",
   "summary": {
-    "games": 3936,
-    "projects": 4400,
+    "games": 3941,
+    "projects": 4406,
     "source_records": 4453,
     "platforms": 87,
     "sources": 4,
@@ -39,7 +39,7 @@
       ],
       [
         "Xbox 360",
-        443
+        444
       ],
       [
         "N64",
@@ -47,7 +47,7 @@
       ],
       [
         "PS1",
-        314
+        317
       ],
       [
         "PS2",
@@ -99,7 +99,7 @@
       ],
       [
         "PS3",
-        68
+        69
       ],
       [
         "og xbox",
@@ -166,15 +166,15 @@
         15
       ],
       [
+        "PC (DOS)",
+        14
+      ],
+      [
         "PlayStation Portable",
         14
       ],
       [
         "Amiga",
-        13
-      ],
-      [
-        "PC (DOS)",
         13
       ],
       [
@@ -385,15 +385,15 @@
     "types": [
       [
         "decomp",
-        1843
+        1846
       ],
       [
         "recomp",
-        1666
+        1668
       ],
       [
         "port",
-        872
+        873
       ],
       [
         "tool",
@@ -419,7 +419,7 @@
       ],
       [
         "unknown",
-        84
+        90
       ],
       [
         "playable",
@@ -859,6 +859,98 @@
       "has_conflict": false
     },
     {
+      "id": "star-trek-invasion--ps1",
+      "title": "Star Trek: Invasion",
+      "platform": "PS1",
+      "projects": [
+        {
+          "id": "repo-vega117-6-star-trek-invasion-decomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/star-trek-invasion-ps1",
+              "source_id": "star-trek-invasion-vega117-6",
+              "claimed": false,
+              "status": "unknown",
+              "type": "decomp",
+              "platform": "PS1",
+              "last_activity": "2026-12-08"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Star Trek: Invasion",
+          "platform": "PS1",
+          "type": "decomp",
+          "project": "Vega117-6/star-trek-invasion-decomp",
+          "project_url": "https://github.com/Vega117-6/star-trek-invasion-decomp",
+          "repo": "Vega117-6/star-trek-invasion-decomp",
+          "last_activity": "2026-12-08",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-08",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "shadow-tower-abyss--ps2",
+      "title": "Shadow Tower Abyss",
+      "platform": "PS2",
+      "projects": [
+        {
+          "id": "repo-verdite-project-citadel",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/shadow-tower-abyss-ps2",
+              "source_id": "shadow-tower-abyss-verdite-project",
+              "claimed": false,
+              "status": "unknown",
+              "type": "port",
+              "platform": "PS2",
+              "last_activity": "2026-12-08"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Shadow Tower Abyss",
+          "platform": "PS2",
+          "type": "port",
+          "project": "verdite-project/citadel",
+          "project_url": "https://github.com/verdite-project/citadel",
+          "repo": "verdite-project/citadel",
+          "last_activity": "2026-12-08",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "port"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-08",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
       "id": "mario-party-2--n64",
       "title": "Mario Party 2",
       "platform": "N64",
@@ -1139,6 +1231,136 @@
       "has_conflict": false
     },
     {
+      "id": "infamous-2--ps3",
+      "title": "InFamous 2",
+      "platform": "PS3",
+      "projects": [
+        {
+          "id": "repo-muhammadalp519191-arch-infamous-2-port",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/infamous-2-ps3",
+              "source_id": "infamous-2-muhammadalp519191-arch",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "PS3",
+              "last_activity": "2026-12-08"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "InFamous 2",
+          "platform": "PS3",
+          "type": "recomp",
+          "project": "muhammadalp519191-arch/infamous-2-port",
+          "project_url": "https://github.com/muhammadalp519191-arch/infamous-2-port",
+          "repo": "muhammadalp519191-arch/infamous-2-port",
+          "last_activity": "2026-12-08",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        },
+        {
+          "id": "sig-infamous-2-infamous-2-static-recompilation-for-macos-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/infamous2-recomp-macos/",
+              "source_id": "p/infamous2-recomp-macos",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PS3",
+              "last_activity": "2026-12-01"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "inFAMOUS 2",
+          "platform": "PS3",
+          "type": "recomp",
+          "project": "inFAMOUS 2 static recompilation for macOS",
+          "project_url": "https://www.recompsoftware.com/p/infamous2-recomp-macos/",
+          "status": "released",
+          "last_activity": "2026-12-01",
+          "release": "v0.2.24Dec",
+          "made": "Not stated",
+          "stars": 23,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-infamous-2-infamous2recomp-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/infamous2-recomp-bhuiyah/",
+              "source_id": "p/infamous2-recomp-bhuiyah",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PS3",
+              "last_activity": "2026-11-27"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "inFAMOUS 2",
+          "platform": "PS3",
+          "type": "recomp",
+          "project": "inFamous2Recomp",
+          "project_url": "https://www.recompsoftware.com/p/infamous2-recomp-bhuiyah/",
+          "status": "released",
+          "last_activity": "2026-11-27",
+          "release": "v0.1.48Nov",
+          "made": "AI-assisted",
+          "stars": 99,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-infamous-2-infamous-2-recomp-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/infamous-2-recomp/",
+              "source_id": "p/infamous-2-recomp",
+              "claimed": false,
+              "status": "paused",
+              "type": "recomp",
+              "platform": "PS3",
+              "last_activity": null
+            }
+          ],
+          "embedded_sources": [],
+          "game": "inFAMOUS 2",
+          "platform": "PS3",
+          "type": "recomp",
+          "project": "inFAMOUS 2 Recomp",
+          "project_url": "https://www.recompsoftware.com/p/infamous-2-recomp/",
+          "status": "paused",
+          "made": "Not stated",
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 4,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "paused",
+        "released",
+        "unknown"
+      ],
+      "sources": [
+        "recomp-software-recomp",
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-08",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
       "id": "final-fantasy-vii--pc-windows",
       "title": "Final Fantasy VII",
       "platform": "PC (Windows)",
@@ -1184,6 +1406,193 @@
       ],
       "last_activity": "2026-12-08",
       "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "final-fantasy-mystic-quest--snes",
+      "title": "Final Fantasy Mystic Quest",
+      "platform": "SNES",
+      "projects": [
+        {
+          "id": "repo-rages4calm-finalfantasymysticquestsnesrecomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/final-fantasy-mystic-quest-snes",
+              "source_id": "final-fantasy-mystic-quest-rages4calm",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "SNES",
+              "last_activity": "2026-12-08"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Final Fantasy Mystic Quest",
+          "platform": "SNES",
+          "type": "recomp",
+          "project": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
+          "project_url": "https://github.com/rages4calm/FinalFantasyMysticQuestSNESRecomp",
+          "repo": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
+          "last_activity": "2026-12-08",
+          "toolchain": "Snesrecomp",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-08",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "eat-lead-the-return-of-matt-hazard--xbox-360",
+      "title": "Eat Lead: The Return of Matt Hazard",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "repo-handsomestrife-eatleadrecomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/eat-lead-the-return-of-matt-hazard-xbox-360",
+              "source_id": "eat-lead-the-return-of-matt-hazard-hands",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-12-08"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Eat Lead: The Return of Matt Hazard",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "HandsomeStrife/EatLeadRecomp",
+          "project_url": "https://github.com/HandsomeStrife/EatLeadRecomp",
+          "repo": "HandsomeStrife/EatLeadRecomp",
+          "last_activity": "2026-12-08",
+          "toolchain": "Rexglue",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-08",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "disney-s-donald-duck-quack-attack--ps1",
+      "title": "Disney's Donald Duck: Quack Attack",
+      "platform": "PS1",
+      "projects": [
+        {
+          "id": "repo-wasongas-quackattack",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/donald-duck-goin-quackers-ps1",
+              "source_id": "disney-s-donald-duck-quack-attack-wasong",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "PS1",
+              "last_activity": "2026-12-08"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Disney's Donald Duck: Quack Attack",
+          "platform": "PS1",
+          "type": "recomp",
+          "project": "Wasongas/QuackAttack",
+          "project_url": "https://github.com/Wasongas/QuackAttack",
+          "repo": "Wasongas/QuackAttack",
+          "last_activity": "2026-12-08",
+          "toolchain": "Psxrecomp",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-08",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "armored-core-master-of-arena--ps1",
+      "title": "Armored Core: Master of Arena",
+      "platform": "PS1",
+      "projects": [
+        {
+          "id": "repo-schultheiscj-armored-core-moa-decomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/armored-core-master-of-arena-ps1",
+              "source_id": "armored-core-master-of-arena-schultheisc",
+              "claimed": false,
+              "status": "unknown",
+              "type": "decomp",
+              "platform": "PS1",
+              "last_activity": "2026-12-08"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Armored Core: Master of Arena",
+          "platform": "PS1",
+          "type": "decomp",
+          "project": "schultheiscj/Armored-Core-MoA-Decomp",
+          "project_url": "https://github.com/schultheiscj/Armored-Core-MoA-Decomp",
+          "repo": "schultheiscj/Armored-Core-MoA-Decomp",
+          "last_activity": "2026-12-08",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-08",
+      "best_status": "unknown",
       "has_conflict": false
     },
     {
@@ -12746,53 +13155,6 @@
       "has_conflict": false
     },
     {
-      "id": "demon-s-crest--snes",
-      "title": "Demon's Crest",
-      "platform": "SNES",
-      "projects": [
-        {
-          "id": "repo-magnopaz-demonscrestsnesrecomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/demons-crest-snes",
-              "source_id": "demon-s-crest-magnopaz",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "SNES",
-              "last_activity": "2026-12-07"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Demon's Crest",
-          "platform": "SNES",
-          "type": "recomp",
-          "project": "magnopaz/DemonsCrestSNESRecomp",
-          "project_url": "https://github.com/magnopaz/DemonsCrestSNESRecomp",
-          "repo": "magnopaz/DemonsCrestSNESRecomp",
-          "last_activity": "2026-12-07",
-          "toolchain": "Snesrecomp",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-07",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
       "id": "dead-or-alive-4-online--xbox-360",
       "title": "Dead or Alive 4 Online",
       "platform": "Xbox 360",
@@ -12858,16 +13220,6 @@
               "type": "recomp",
               "platform": "Xbox 360",
               "last_activity": "2026-12-07"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/daytona-usa-xbox-360",
-              "source_id": "daytona-usa-springah",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-07"
             }
           ],
           "embedded_sources": [
@@ -12878,19 +13230,16 @@
           "game": "Daytona USA",
           "platform": "Xbox 360",
           "type": "recomp",
-          "project": "springah/daytona_recomp",
+          "project": "daytona_recomp",
           "project_url": "https://github.com/springah/daytona_recomp",
           "repo": "springah/daytona_recomp",
           "status": "released",
           "last_activity": "2026-12-07",
-          "release": "v1.1.11",
+          "release": "v1.1.10",
           "made": "AI-flagged",
           "stars": 37,
-          "toolchain": "Rexglue",
-          "targets": [
-            "Windows"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -12901,8 +13250,7 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-07",
       "best_status": "released",
@@ -12925,16 +13273,6 @@
               "type": "recomp",
               "platform": "Xbox 360",
               "last_activity": "2026-12-07"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/dark-souls-ii-scholar-of-the-first-sin-xbox-360",
-              "source_id": "dark-souls-ii-scholar-of-the-first-sin-lazaer-yzy",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-07"
             }
           ],
           "embedded_sources": [
@@ -12944,17 +13282,15 @@
           "game": "Dark Souls II: Scholar of the First Sin",
           "platform": "Xbox 360",
           "type": "recomp",
-          "project": "Lazaer-YZY/ds2-sotfs-recomp",
+          "project": "ds2-sotfs-recomp",
           "project_url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp",
           "repo": "Lazaer-YZY/ds2-sotfs-recomp",
           "status": "released",
           "last_activity": "2026-12-07",
           "release": "v0.6.1",
           "stars": 72,
-          "targets": [
-            "Android"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -12965,8 +13301,7 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-07",
       "best_status": "released",
@@ -12989,16 +13324,6 @@
               "type": "recomp",
               "platform": "PS3",
               "last_activity": "2026-12-07"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/dark-souls-ps3",
-              "source_id": "dark-souls-timboat",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": "2026-12-07"
             }
           ],
           "embedded_sources": [
@@ -13007,17 +13332,15 @@
           "game": "Dark Souls",
           "platform": "PS3",
           "type": "recomp",
-          "project": "timboat/dark-souls-ps3-recomp",
+          "project": "dark-souls-ps3-recomp",
           "project_url": "https://github.com/timboat/dark-souls-ps3-recomp",
           "repo": "timboat/dark-souls-ps3-recomp",
           "status": "released",
           "last_activity": "2026-12-07",
           "release": "v0.1.0",
           "stars": 11,
-          "targets": [
-            "macOS"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -13028,8 +13351,7 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-07",
       "best_status": "released",
@@ -13152,16 +13474,6 @@
               "type": "decomp",
               "platform": "Xbox 360",
               "last_activity": "2026-12-07"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/dance-central-3-xbox-360",
-              "source_id": "dance-central-3-rjkiv",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-07"
             }
           ],
           "embedded_sources": [
@@ -13173,7 +13485,7 @@
           "game": "Dance Central 3",
           "platform": "Xbox 360",
           "type": "decomp",
-          "project": "rjkiv/dc3-decomp",
+          "project": "dc3-decomp",
           "project_url": "https://github.com/rjkiv/dc3-decomp",
           "repo": "rjkiv/dc3-decomp",
           "status": "in-progress",
@@ -13219,8 +13531,7 @@
       ],
       "sources": [
         "awesome-decomp-games",
-        "recomp-software-decomp",
-        "recomp.fyi"
+        "recomp-software-decomp"
       ],
       "last_activity": "2026-12-07",
       "best_status": "in-progress",
@@ -13380,55 +13691,6 @@
       "has_conflict": false
     },
     {
-      "id": "crash-nitro-kart--ps2",
-      "title": "Crash Nitro Kart",
-      "platform": "PS2",
-      "projects": [
-        {
-          "id": "repo-paralhama-crash-nitro-kart-pc",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/crash-nitro-kart-ps2",
-              "source_id": "crash-nitro-kart-paralhama",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "PS2",
-              "last_activity": "2026-12-07"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Crash Nitro Kart",
-          "platform": "PS2",
-          "type": "recomp",
-          "project": "paralhama/crash-nitro-kart-pc",
-          "project_url": "https://github.com/paralhama/crash-nitro-kart-pc",
-          "repo": "paralhama/crash-nitro-kart-pc",
-          "last_activity": "2026-12-07",
-          "release": "v1.3",
-          "targets": [
-            "Windows"
-          ],
-          "conflicts": {},
-          "status": "unknown"
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-07",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
       "id": "conker-s-bad-fur-day--n64",
       "title": "Conker's Bad Fur Day",
       "platform": "N64",
@@ -13445,16 +13707,6 @@
               "type": "decomp",
               "platform": "N64",
               "last_activity": "2026-12-07"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/conkers-bad-fur-day-n64",
-              "source_id": "conker-s-bad-fur-day-decomp-gipson-dev",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": "2026-12-07"
             }
           ],
           "embedded_sources": [
@@ -13464,7 +13716,7 @@
           "game": "Conker's Bad Fur Day",
           "platform": "N64",
           "type": "decomp",
-          "project": "gipson-dev/64CBFD",
+          "project": "64CBFD",
           "project_url": "https://github.com/gipson-dev/64CBFD",
           "repo": "gipson-dev/64CBFD",
           "status": "in-progress",
@@ -13600,8 +13852,7 @@
       "sources": [
         "awesome-decomp-games",
         "recomp-software-decomp",
-        "recomp-software-recomp",
-        "recomp.fyi"
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-07",
       "best_status": "released",
@@ -13720,16 +13971,6 @@
               "type": "decomp",
               "platform": "PC (Windows)",
               "last_activity": "2026-12-07"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/command-and-conquer-yuris-revenge-pc-windows",
-              "source_id": "command-conquer-red-alert-2-yuri-s-reven",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-07"
             }
           ],
           "embedded_sources": [
@@ -13738,7 +13979,7 @@
           "game": "Command & Conquer: Red Alert 2 – Yuri's Revenge",
           "platform": "PC (Windows)",
           "type": "decomp",
-          "project": "gibbo101/ra2-decomp",
+          "project": "ra2-decomp",
           "project_url": "https://github.com/gibbo101/ra2-decomp",
           "repo": "gibbo101/ra2-decomp",
           "status": "released",
@@ -16806,6 +17047,52 @@
       ],
       "last_activity": "2026-12-07",
       "best_status": "in-progress",
+      "has_conflict": false
+    },
+    {
+      "id": "alpha-waves--pc-dos",
+      "title": "Alpha Waves",
+      "platform": "PC (DOS)",
+      "projects": [
+        {
+          "id": "repo-jnmartin84-alphawaves",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/alpha-waves-pc-dos",
+              "source_id": "alpha-waves-jnmartin84",
+              "claimed": false,
+              "status": "unknown",
+              "type": "decomp",
+              "platform": "PC (DOS)",
+              "last_activity": "2026-12-07"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Alpha Waves",
+          "platform": "PC (DOS)",
+          "type": "decomp",
+          "project": "jnmartin84/alphawaves",
+          "project_url": "https://github.com/jnmartin84/alphawaves",
+          "repo": "jnmartin84/alphawaves",
+          "last_activity": "2026-12-07",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-07",
+      "best_status": "unknown",
       "has_conflict": false
     },
     {
@@ -53471,108 +53758,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-12-01",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "infamous-2--ps3",
-      "title": "inFAMOUS 2",
-      "platform": "PS3",
-      "projects": [
-        {
-          "id": "sig-infamous-2-infamous-2-static-recompilation-for-macos-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/infamous2-recomp-macos/",
-              "source_id": "p/infamous2-recomp-macos",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": "2026-12-01"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "inFAMOUS 2",
-          "platform": "PS3",
-          "type": "recomp",
-          "project": "inFAMOUS 2 static recompilation for macOS",
-          "project_url": "https://www.recompsoftware.com/p/infamous2-recomp-macos/",
-          "status": "released",
-          "last_activity": "2026-12-01",
-          "release": "v0.2.24Dec",
-          "made": "Not stated",
-          "stars": 23,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-infamous-2-infamous2recomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/infamous2-recomp-bhuiyah/",
-              "source_id": "p/infamous2-recomp-bhuiyah",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": "2026-11-27"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "inFAMOUS 2",
-          "platform": "PS3",
-          "type": "recomp",
-          "project": "inFamous2Recomp",
-          "project_url": "https://www.recompsoftware.com/p/infamous2-recomp-bhuiyah/",
-          "status": "released",
-          "last_activity": "2026-11-27",
-          "release": "v0.1.48Nov",
-          "made": "AI-assisted",
-          "stars": 99,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-infamous-2-infamous-2-recomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/infamous-2-recomp/",
-              "source_id": "p/infamous-2-recomp",
-              "claimed": false,
-              "status": "paused",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": null
-            }
-          ],
-          "embedded_sources": [],
-          "game": "inFAMOUS 2",
-          "platform": "PS3",
-          "type": "recomp",
-          "project": "inFAMOUS 2 Recomp",
-          "project_url": "https://www.recompsoftware.com/p/infamous-2-recomp/",
-          "status": "paused",
-          "made": "Not stated",
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 3,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "paused",
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-01",
       "best_status": "released",
