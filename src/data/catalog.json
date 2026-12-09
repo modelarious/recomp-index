@@ -1,9 +1,9 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-08T21:42:42.560926+00:00",
+  "generated_at": "2026-12-09T06:42:58.341908+00:00",
   "summary": {
-    "games": 4183,
-    "projects": 4657,
+    "games": 4184,
+    "projects": 4658,
     "source_records": 4717,
     "platforms": 89,
     "sources": 4,
@@ -166,11 +166,11 @@
         19
       ],
       [
-        "BBC Micro/Acorn",
-        15
+        "PC (DOS)",
+        16
       ],
       [
-        "PC (DOS)",
+        "BBC Micro/Acorn",
         15
       ],
       [
@@ -401,7 +401,7 @@
       ],
       [
         "port",
-        903
+        904
       ],
       [
         "tool",
@@ -411,7 +411,7 @@
     "statuses": [
       [
         "released",
-        2353
+        2354
       ],
       [
         "in-progress",
@@ -440,6 +440,56 @@
     ]
   },
   "games": [
+    {
+      "id": "star-wars-dark-forces--pc-dos",
+      "title": "Star Wars: Dark Forces",
+      "platform": "PC (DOS)",
+      "projects": [
+        {
+          "id": "repo-sithewok13-dev-theforceengine",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/star-wars-dark-forces-pc-dos-2",
+              "source_id": "star-wars-dark-forces-sithewok13-dev",
+              "claimed": false,
+              "status": "released",
+              "type": "port",
+              "platform": "PC (DOS)",
+              "last_activity": "2026-12-09"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Star Wars: Dark Forces",
+          "platform": "PC (DOS)",
+          "type": "port",
+          "project": "Dark Forces for iOS",
+          "project_url": "https://github.com/sithewok13-dev/TheForceEngine",
+          "repo": "sithewok13-dev/TheForceEngine",
+          "status": "released",
+          "last_activity": "2026-12-09",
+          "release": "ios-v0.1",
+          "toolchain": "The force engine",
+          "targets": [
+            "iOS"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "port"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-09",
+      "best_status": "released",
+      "has_conflict": false
+    },
     {
       "id": "zelda-wind-waker-hd-recomp--wii-u",
       "title": "Zelda Wind Waker HD Recomp",
@@ -14265,16 +14315,6 @@
               "type": "decomp",
               "platform": "N64",
               "last_activity": "2026-12-08"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/conkers-bad-fur-day-n64",
-              "source_id": "conker-s-bad-fur-day-decomp-gipson-dev",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": "2026-12-08"
             }
           ],
           "embedded_sources": [
@@ -14284,7 +14324,7 @@
           "game": "Conker's Bad Fur Day",
           "platform": "N64",
           "type": "decomp",
-          "project": "gipson-dev/64CBFD",
+          "project": "64CBFD",
           "project_url": "https://github.com/gipson-dev/64CBFD",
           "repo": "gipson-dev/64CBFD",
           "status": "in-progress",
@@ -14420,8 +14460,7 @@
       "sources": [
         "awesome-decomp-games",
         "recomp-software-decomp",
-        "recomp-software-recomp",
-        "recomp.fyi"
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-08",
       "best_status": "released",
