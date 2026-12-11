@@ -1,13 +1,13 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-10T21:44:22.121517+00:00",
+  "generated_at": "2026-12-11T09:44:43.708493+00:00",
   "summary": {
-    "games": 4182,
-    "projects": 4662,
+    "games": 4187,
+    "projects": 4668,
     "source_records": 4718,
     "platforms": 90,
     "sources": 4,
-    "conflicted_projects": 18
+    "conflicted_projects": 17
   },
   "sources": [
     {
@@ -43,15 +43,15 @@
       ],
       [
         "N64",
-        351
+        352
       ],
       [
         "PS1",
-        333
+        334
       ],
       [
         "PS2",
-        303
+        304
       ],
       [
         "GameCube",
@@ -71,7 +71,7 @@
       ],
       [
         "Xbox",
-        128
+        130
       ],
       [
         "Switch",
@@ -139,15 +139,15 @@
       ],
       [
         "Wii U",
-        30
+        31
       ],
       [
         "3DS",
-        28
+        29
       ],
       [
         "Genesis",
-        28
+        27
       ],
       [
         "switch2",
@@ -397,7 +397,7 @@
     "types": [
       [
         "recomp",
-        1873
+        1878
       ],
       [
         "decomp",
@@ -405,7 +405,7 @@
       ],
       [
         "port",
-        907
+        908
       ],
       [
         "tool",
@@ -415,7 +415,7 @@
     "statuses": [
       [
         "released",
-        2367
+        2366
       ],
       [
         "in-progress",
@@ -431,11 +431,11 @@
       ],
       [
         "unknown",
-        74
+        82
       ],
       [
         "playable",
-        3
+        2
       ],
       [
         "exploring",
@@ -444,6 +444,412 @@
     ]
   },
   "games": [
+    {
+      "id": "tony-hawk-s-underground-2--xbox",
+      "title": "Tony Hawk's Underground 2",
+      "platform": "Xbox",
+      "projects": [
+        {
+          "id": "repo-jeremybris-thug2-recompiled",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/tony-hawks-underground-2-xbox",
+              "source_id": "tony-hawk-s-underground-2-jeremybris",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Xbox",
+              "last_activity": "2026-12-11"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Tony Hawk's Underground 2",
+          "platform": "Xbox",
+          "type": "recomp",
+          "project": "jeremybris/THUG2-Recompiled",
+          "project_url": "https://github.com/jeremybris/THUG2-Recompiled",
+          "repo": "jeremybris/THUG2-Recompiled",
+          "last_activity": "2026-12-11",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-11",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "splatoon--wii-u",
+      "title": "Splatoon",
+      "platform": "Wii U",
+      "projects": [
+        {
+          "id": "repo-cpstest-tech-splatquest",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/splatoon-wii-u",
+              "source_id": "splatoon-cpstest-tech",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Wii U",
+              "last_activity": "2026-12-11"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Splatoon",
+          "platform": "Wii U",
+          "type": "recomp",
+          "project": "cpstest-tech/SplatQuest",
+          "project_url": "https://github.com/cpstest-tech/SplatQuest",
+          "repo": "cpstest-tech/SplatQuest",
+          "last_activity": "2026-12-11",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        },
+        {
+          "id": "repo-dexx-io-splatoon-decomp",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "dexx-io-splatoon-decomp",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "decomp",
+              "platform": "Wii U",
+              "last_activity": "2024-12-18"
+            }
+          ],
+          "embedded_sources": [
+            "charlotte",
+            "samidy",
+            "unbaked"
+          ],
+          "game": "Splatoon",
+          "platform": "Wii U",
+          "type": "decomp",
+          "project": "Splatoon-Decomp",
+          "project_url": "https://github.com/Dexx-io/Splatoon-Decomp",
+          "repo": "Dexx-io/Splatoon-Decomp",
+          "status": "in-progress",
+          "last_activity": "2024-12-18",
+          "stars": 21,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 2,
+      "types": [
+        "decomp",
+        "recomp"
+      ],
+      "statuses": [
+        "in-progress",
+        "unknown"
+      ],
+      "sources": [
+        "awesome-decomp-games",
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-11",
+      "best_status": "in-progress",
+      "has_conflict": false
+    },
+    {
+      "id": "splashdown--xbox",
+      "title": "Splashdown",
+      "platform": "Xbox",
+      "projects": [
+        {
+          "id": "repo-jeremybris-splashdown-recompiled",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/splashdown-xbox",
+              "source_id": "splashdown-jeremybris",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Xbox",
+              "last_activity": "2026-12-11"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Splashdown",
+          "platform": "Xbox",
+          "type": "recomp",
+          "project": "jeremybris/Splashdown-Recompiled",
+          "project_url": "https://github.com/jeremybris/Splashdown-Recompiled",
+          "repo": "jeremybris/Splashdown-Recompiled",
+          "last_activity": "2026-12-11",
+          "toolchain": "Xboxxberecomp",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-11",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "onechanbara-bikini-samurai-squad--xbox-360",
+      "title": "Onechanbara: Bikini Samurai Squad",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "repo-d4rksp4rt4n-oneevortex",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/onechanbara-bikini-samurai-squad-xbox-360",
+              "source_id": "onechanbara-bikini-samurai-squad-d4rksp4",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-12-11"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Onechanbara: Bikini Samurai Squad",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "d4rksp4rt4n/OneeVorteX",
+          "project_url": "https://github.com/d4rksp4rt4n/OneeVorteX",
+          "repo": "d4rksp4rt4n/OneeVorteX",
+          "last_activity": "2026-12-11",
+          "toolchain": "Rexglue",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-11",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "mortal-kombat-trilogy--n64",
+      "title": "Mortal Kombat Trilogy",
+      "platform": "N64",
+      "projects": [
+        {
+          "id": "repo-kingzmanh-mortal-kombat-trilogy-n64-pc-native",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/mortal-kombat-trilogy-n64",
+              "source_id": "mortal-kombat-trilogy-kingzmanh",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "N64",
+              "last_activity": "2026-12-11"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Mortal Kombat Trilogy",
+          "platform": "N64",
+          "type": "recomp",
+          "project": "kingzmanh/mortal-kombat-trilogy-n64-pc-native",
+          "project_url": "https://github.com/kingzmanh/mortal-kombat-trilogy-n64-pc-native",
+          "repo": "kingzmanh/mortal-kombat-trilogy-n64-pc-native",
+          "last_activity": "2026-12-11",
+          "toolchain": "N64recomp",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-11",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "mario-luigi-dream-team--3ds",
+      "title": "Mario & Luigi: Dream Team",
+      "platform": "3DS",
+      "projects": [
+        {
+          "id": "repo-meandmydawgcoco-collab-dream-team-pc",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/mario-and-luigi-dream-team-3ds",
+              "source_id": "mario-luigi-dream-team-meandmydawgcoco-c",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "3DS",
+              "last_activity": "2026-12-11"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Mario & Luigi: Dream Team",
+          "platform": "3DS",
+          "type": "recomp",
+          "project": "meandmydawgcoco-collab/dream-team-pc",
+          "project_url": "https://github.com/meandmydawgcoco-collab/dream-team-pc",
+          "repo": "meandmydawgcoco-collab/dream-team-pc",
+          "last_activity": "2026-12-11",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-11",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "dirge-of-cerberus-final-fantasy-vii--ps2",
+      "title": "Dirge of Cerberus: Final Fantasy VII",
+      "platform": "PS2",
+      "projects": [
+        {
+          "id": "repo-steviebunn08-sudo-doc-recomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/dirge-of-cerberus-final-fantasy-vii-ps2",
+              "source_id": "dirge-of-cerberus-final-fantasy-vii-stev",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "PS2",
+              "last_activity": "2026-12-11"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Dirge of Cerberus: Final Fantasy VII",
+          "platform": "PS2",
+          "type": "recomp",
+          "project": "steviebunn08-sudo/doc-recomp",
+          "project_url": "https://github.com/steviebunn08-sudo/doc-recomp",
+          "repo": "steviebunn08-sudo/doc-recomp",
+          "last_activity": "2026-12-11",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-11",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "dead-ball-zone--ps1",
+      "title": "Dead Ball Zone",
+      "platform": "PS1",
+      "projects": [
+        {
+          "id": "repo-gowzers-deadballzonerecomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/dead-ball-zone-ps1",
+              "source_id": "dead-ball-zone-gowzers",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "PS1",
+              "last_activity": "2026-12-11"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Dead Ball Zone",
+          "platform": "PS1",
+          "type": "recomp",
+          "project": "Gowzers/DeadBallZoneRecomp",
+          "project_url": "https://github.com/Gowzers/DeadBallZoneRecomp",
+          "repo": "Gowzers/DeadBallZoneRecomp",
+          "last_activity": "2026-12-11",
+          "toolchain": "Psxrecomp",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-11",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
     {
       "id": "zero-k--unknown",
       "title": "Zero-K",
@@ -15885,16 +16291,6 @@
               "type": "recomp",
               "platform": "Xbox",
               "last_activity": "2026-12-10"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/darkwatch-xbox",
-              "source_id": "darkwatch-linkssy2",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "Xbox",
-              "last_activity": "2026-12-10"
             }
           ],
           "embedded_sources": [
@@ -15904,19 +16300,15 @@
           "game": "Darkwatch",
           "platform": "Xbox",
           "type": "recomp",
-          "project": "linkssy2/DarkwatchDarkerEdition",
+          "project": "DarkwatchDarkerEdition",
           "project_url": "https://github.com/linkssy2/DarkwatchDarkerEdition",
           "repo": "linkssy2/DarkwatchDarkerEdition",
           "status": "released",
           "last_activity": "2026-12-10",
           "release": "v0.8.4",
           "stars": 264,
-          "toolchain": "Xboxxberecomp",
-          "targets": [
-            "Windows",
-            "Linux"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         },
         {
           "id": "sig-darkwatch-arizona-vamp-recomp-recomp",
@@ -15957,8 +16349,7 @@
       ],
       "sources": [
         "awesome-decomp-games",
-        "recomp-software-recomp",
-        "recomp.fyi"
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-10",
       "best_status": "released",
@@ -16220,55 +16611,6 @@
       "has_conflict": false
     },
     {
-      "id": "crusader-of-centy--genesis",
-      "title": "Crusader of Centy",
-      "platform": "Genesis",
-      "projects": [
-        {
-          "id": "repo-originalswayze-crusader-of-centy-recomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/crusader-of-centy-genesis",
-              "source_id": "crusader-of-centy-originalswayze",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Genesis",
-              "last_activity": "2026-12-10"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Crusader of Centy",
-          "platform": "Genesis",
-          "type": "recomp",
-          "project": "OriginalSwayze/crusader-of-centy-recomp",
-          "project_url": "https://github.com/OriginalSwayze/crusader-of-centy-recomp",
-          "repo": "OriginalSwayze/crusader-of-centy-recomp",
-          "status": "released",
-          "last_activity": "2026-12-10",
-          "release": "v1.1",
-          "targets": [
-            "Windows"
-          ],
-          "conflicts": {}
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-10",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "crash-team-racing-nitro-fueled--ps4",
       "title": "Crash Team Racing Nitro-Fueled",
       "platform": "PS4",
@@ -16285,16 +16627,6 @@
               "type": "port",
               "platform": "PS4",
               "last_activity": "2026-12-10"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/crash-team-racing-nitro-fueled-ps4",
-              "source_id": "crash-team-racing-nitro-fueled-redtreerat",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "PS4",
-              "last_activity": "2026-12-10"
             }
           ],
           "embedded_sources": [
@@ -16303,39 +16635,31 @@
           ],
           "game": "Crash Team Racing Nitro-Fueled",
           "platform": "PS4",
-          "type": "recomp",
-          "project": "redtreerat/Crash-Team-Racing-Nitro-Fueled-MacOS",
+          "type": "port",
+          "project": "Crash-Team-Racing-Nitro-Fueled-MacOS",
           "project_url": "https://github.com/redtreerat/Crash-Team-Racing-Nitro-Fueled-MacOS",
           "repo": "redtreerat/Crash-Team-Racing-Nitro-Fueled-MacOS",
           "status": "released",
           "last_activity": "2026-12-10",
           "release": "Beta2",
           "stars": 4,
-          "targets": [
-            "macOS"
-          ],
-          "conflicts": {
-            "type": [
-              "port",
-              "recomp"
-            ]
-          }
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
       "types": [
-        "recomp"
+        "port"
       ],
       "statuses": [
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-10",
       "best_status": "released",
-      "has_conflict": true
+      "has_conflict": false
     },
     {
       "id": "crash-bandicoot-the-wrath-of-cortex--ps2",
@@ -16354,16 +16678,6 @@
               "type": "port",
               "platform": "PS2",
               "last_activity": "2026-12-10"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/crash-bandicoot-the-wrath-of-cortex-ps2",
-              "source_id": "crash-bandicoot-the-wrath-of-cortex-denz",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "PS2",
-              "last_activity": "2026-12-10"
             }
           ],
           "embedded_sources": [
@@ -16373,7 +16687,7 @@
           "game": "Crash Bandicoot: The Wrath of Cortex",
           "platform": "PS2",
           "type": "port",
-          "project": "denzi-gh/crashwoc-nuworld",
+          "project": "crashwoc-nuworld",
           "project_url": "https://github.com/denzi-gh/crashwoc-nuworld",
           "repo": "denzi-gh/crashwoc-nuworld",
           "status": "released",
@@ -16381,11 +16695,8 @@
           "release": "v0.11.2",
           "made": "AI-flagged",
           "stars": 119,
-          "targets": [
-            "Windows",
-            "Linux"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         },
         {
           "id": "repo-calmsacibis995-crash-ps2",
@@ -16484,8 +16795,7 @@
       ],
       "sources": [
         "awesome-decomp-games",
-        "recomp-software-decomp",
-        "recomp.fyi"
+        "recomp-software-decomp"
       ],
       "last_activity": "2026-12-10",
       "best_status": "complete",
@@ -16609,16 +16919,6 @@
               "type": "port",
               "platform": "PC (Windows)",
               "last_activity": "2026-12-10"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/command-and-conquer-yuris-revenge-pc-windows",
-              "source_id": "command-conquer-red-alert-2-yuri-s-reven-yuriplanet",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-10"
             }
           ],
           "embedded_sources": [
@@ -16628,19 +16928,15 @@
           "game": "Command & Conquer: Red Alert 2 – Yuri's Revenge",
           "platform": "PC (Windows)",
           "type": "port",
-          "project": "YuriPlanet/vera20k",
+          "project": "vera20k",
           "project_url": "https://github.com/YuriPlanet/vera20k",
           "repo": "YuriPlanet/vera20k",
           "status": "released",
           "last_activity": "2026-12-10",
           "release": "v0.4.8",
           "stars": 1185,
-          "targets": [
-            "Windows",
-            "Linux",
-            "macOS"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         },
         {
           "id": "sig-command-conquer-red-alert-2-yuri-s-revenge-red-alert-2-recompiled-recomp",
@@ -16711,8 +17007,7 @@
       "sources": [
         "awesome-decomp-games",
         "recomp-software-decomp",
-        "recomp-software-recomp",
-        "recomp.fyi"
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-10",
       "best_status": "released",
@@ -16766,56 +17061,6 @@
       ],
       "last_activity": "2026-12-10",
       "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "comic-jumper-the-adventures-of-captain-smiley--xbox-360",
-      "title": "Comic Jumper: The Adventures of Captain Smiley",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "repo-thefixinhixon-comicjumperrecomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/comic-jumper-the-adventures-of-captain-smiley-xbox-360",
-              "source_id": "comic-jumper-the-adventures-of-captain-s-thefixinhixon",
-              "claimed": false,
-              "status": "playable",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-10"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Comic Jumper: The Adventures of Captain Smiley",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "Comic Jumper Recomp",
-          "project_url": "https://github.com/thefixinhixon/ComicJumperRecomp",
-          "repo": "thefixinhixon/ComicJumperRecomp",
-          "status": "playable",
-          "last_activity": "2026-12-10",
-          "release": "v1.0.1",
-          "toolchain": "Rexglue",
-          "targets": [
-            "Linux"
-          ],
-          "conflicts": {}
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "playable"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-10",
-      "best_status": "playable",
       "has_conflict": false
     },
     {
@@ -16885,16 +17130,6 @@
               "type": "port",
               "platform": "Dreamcast / GBA / iOS / Android",
               "last_activity": "2026-12-10"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/chuchu-rocket-android",
-              "source_id": "chuchu-rocket-tidegear",
-              "claimed": false,
-              "status": "released",
-              "type": "port",
-              "platform": "Dreamcast / GBA / iOS / Android",
-              "last_activity": "2026-12-10"
             }
           ],
           "embedded_sources": [
@@ -16904,7 +17139,7 @@
           "game": "ChuChu Rocket!",
           "platform": "Dreamcast / GBA / iOS / Android",
           "type": "port",
-          "project": "ChuChu Rocket! Re-Nyastered",
+          "project": "ChuChu-Rocket-Re-Nyastered",
           "project_url": "https://github.com/TideGear/ChuChu-Rocket-Re-Nyastered",
           "repo": "TideGear/ChuChu-Rocket-Re-Nyastered",
           "status": "released",
@@ -16912,11 +17147,8 @@
           "release": "v2026.12.02",
           "made": "AI-flagged",
           "stars": 6,
-          "toolchain": "Sdl2",
-          "targets": [
-            "Windows"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -16927,8 +17159,7 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-10",
       "best_status": "released",
@@ -17072,16 +17303,6 @@
               "type": "port",
               "platform": "SNES",
               "last_activity": "2026-12-10"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/chrono-trigger-snes",
-              "source_id": "chrono-trigger-templarservant",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "SNES",
-              "last_activity": "2026-12-10"
             }
           ],
           "embedded_sources": [
@@ -17091,20 +17312,15 @@
           "game": "Chrono Trigger",
           "platform": "SNES",
           "type": "port",
-          "project": "TemplarServant/BelthasarProject",
+          "project": "BelthasarProject",
           "project_url": "https://github.com/TemplarServant/BelthasarProject",
           "repo": "TemplarServant/BelthasarProject",
           "status": "in-progress",
           "last_activity": "2026-12-10",
           "made": "AI-flagged",
           "stars": 72,
-          "release": "v0.34.0-preview",
-          "targets": [
-            "Windows",
-            "Linux",
-            "Android"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -17115,8 +17331,7 @@
         "in-progress"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-10",
       "best_status": "in-progress",
@@ -184508,57 +184723,6 @@
         "recomp-software-decomp"
       ],
       "last_activity": "2024-12-24",
-      "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "splatoon--wii-u",
-      "title": "Splatoon",
-      "platform": "Wii U",
-      "projects": [
-        {
-          "id": "repo-dexx-io-splatoon-decomp",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "dexx-io-splatoon-decomp",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "Wii U",
-              "last_activity": "2024-12-18"
-            }
-          ],
-          "embedded_sources": [
-            "charlotte",
-            "samidy",
-            "unbaked"
-          ],
-          "game": "Splatoon",
-          "platform": "Wii U",
-          "type": "decomp",
-          "project": "Splatoon-Decomp",
-          "project_url": "https://github.com/Dexx-io/Splatoon-Decomp",
-          "repo": "Dexx-io/Splatoon-Decomp",
-          "status": "in-progress",
-          "last_activity": "2024-12-18",
-          "stars": 21,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "in-progress"
-      ],
-      "sources": [
-        "awesome-decomp-games"
-      ],
-      "last_activity": "2024-12-18",
       "best_status": "in-progress",
       "has_conflict": false
     },
