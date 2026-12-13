@@ -1,6 +1,6 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-12T21:46:55.199059+00:00",
+  "generated_at": "2026-12-13T03:47:20.144981+00:00",
   "summary": {
     "games": 4162,
     "projects": 4640,
@@ -39,7 +39,7 @@
       ],
       [
         "Xbox 360",
-        484
+        485
       ],
       [
         "N64",
@@ -99,7 +99,7 @@
       ],
       [
         "PS3",
-        75
+        74
       ],
       [
         "DS",
@@ -411,7 +411,7 @@
     "statuses": [
       [
         "released",
-        2349
+        2350
       ],
       [
         "in-progress",
@@ -427,7 +427,7 @@
       ],
       [
         "unknown",
-        79
+        78
       ],
       [
         "playable",
@@ -436,6 +436,58 @@
     ]
   },
   "games": [
+    {
+      "id": "iron-man-2--xbox-360",
+      "title": "Iron Man 2",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "repo-saulob-iron-man-2-recompiled",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/iron-man-2-xbox-360-2",
+              "source_id": "iron-man-2-saulob",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-12-13"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Iron Man 2",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "Iron Man 2 Recompiled",
+          "project_url": "https://github.com/saulob/iron-man-2-recompiled",
+          "repo": "saulob/iron-man-2-recompiled",
+          "status": "released",
+          "last_activity": "2026-12-13",
+          "release": "v0.1.0",
+          "toolchain": "Rexglue sdk 0.13.1",
+          "targets": [
+            "Windows",
+            "Linux",
+            "Steam Deck"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-13",
+      "best_status": "released",
+      "has_conflict": false
+    },
     {
       "id": "yu-gi-oh-forbidden-memories-yu-gi-oh-forbidden-memories-recompiled--ps1",
       "title": "Yu-Gi-Oh! Forbidden Memories (Yu-Gi-Oh-Forbidden-Memories-Recompiled)",
@@ -14703,55 +14755,6 @@
       ],
       "last_activity": "2026-12-12",
       "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "dragon-ball-z-battle-of-z--ps3",
-      "title": "Dragon Ball Z: Battle of Z",
-      "platform": "PS3",
-      "projects": [
-        {
-          "id": "repo-sayamodding-battle-of-z-pc",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/dragon-ball-z-battle-of-z-ps3",
-              "source_id": "dragon-ball-z-battle-of-z-sayamodding",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "PS3",
-              "last_activity": "2026-12-12"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Dragon Ball Z: Battle of Z",
-          "platform": "PS3",
-          "type": "recomp",
-          "project": "SayaModding/battle-of-z-pc",
-          "project_url": "https://github.com/SayaModding/battle-of-z-pc",
-          "repo": "SayaModding/battle-of-z-pc",
-          "last_activity": "2026-12-12",
-          "release": "v0.1.8",
-          "targets": [
-            "Windows"
-          ],
-          "conflicts": {},
-          "status": "unknown"
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-12",
-      "best_status": "unknown",
       "has_conflict": false
     },
     {
