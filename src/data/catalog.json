@@ -1,9 +1,9 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-14T00:52:03.186361+00:00",
+  "generated_at": "2026-12-14T06:54:37.045684+00:00",
   "summary": {
     "games": 4185,
-    "projects": 4652,
+    "projects": 4653,
     "source_records": 4696,
     "platforms": 90,
     "sources": 4,
@@ -35,7 +35,7 @@
     "platforms": [
       [
         "PC (Windows)",
-        799
+        800
       ],
       [
         "Xbox 360",
@@ -397,7 +397,7 @@
     "types": [
       [
         "recomp",
-        1876
+        1877
       ],
       [
         "decomp",
@@ -415,7 +415,7 @@
     "statuses": [
       [
         "released",
-        2351
+        2352
       ],
       [
         "in-progress",
@@ -440,6 +440,85 @@
     ]
   },
   "games": [
+    {
+      "id": "warcraft-iii-the-frozen-throne--pc-windows",
+      "title": "Warcraft III: The Frozen Throne",
+      "platform": "PC (Windows)",
+      "projects": [
+        {
+          "id": "repo-kero990-refrozen-linux",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/warcraft-iii-the-frozen-throne-pc-windows",
+              "source_id": "warcraft-iii-the-frozen-throne-kero990",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-12-14"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Warcraft III: The Frozen Throne",
+          "platform": "PC (Windows)",
+          "type": "recomp",
+          "project": "reFrozen-Linux",
+          "project_url": "https://github.com/kero990/refrozen-linux",
+          "repo": "kero990/refrozen-linux",
+          "status": "released",
+          "last_activity": "2026-12-14",
+          "release": "crt-8.0.50727.762",
+          "toolchain": "X86recomp",
+          "targets": [
+            "Linux"
+          ],
+          "conflicts": {}
+        },
+        {
+          "id": "sig-warcraft-iii-the-frozen-throne-refrozen-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/refrozen/",
+              "source_id": "p/refrozen",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-10-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Warcraft III: The Frozen Throne",
+          "platform": "PC (Windows)",
+          "type": "recomp",
+          "project": "reFrozen",
+          "project_url": "https://www.recompsoftware.com/p/refrozen/",
+          "status": "released",
+          "last_activity": "2026-10-30",
+          "release": "v0.2.1Oct",
+          "made": "AI-assisted",
+          "stars": 8,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 2,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp",
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-14",
+      "best_status": "released",
+      "has_conflict": false
+    },
     {
       "id": "zoo-tycoon-1-engine-zt1-engine--pc-windows",
       "title": "Zoo Tycoon 1 engine (zt1-engine)",
@@ -18510,16 +18589,6 @@
               "type": "port",
               "platform": "SNES",
               "last_activity": "2026-12-13"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/chrono-trigger-snes",
-              "source_id": "chrono-trigger-templarservant",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "SNES",
-              "last_activity": "2026-12-13"
             }
           ],
           "embedded_sources": [
@@ -18529,20 +18598,15 @@
           "game": "Chrono Trigger",
           "platform": "SNES",
           "type": "port",
-          "project": "TemplarServant/BelthasarProject",
+          "project": "BelthasarProject",
           "project_url": "https://github.com/TemplarServant/BelthasarProject",
           "repo": "TemplarServant/BelthasarProject",
           "status": "in-progress",
           "last_activity": "2026-12-13",
           "made": "AI-flagged",
           "stars": 74,
-          "release": "v0.34.0-preview",
-          "targets": [
-            "Windows",
-            "Linux",
-            "Android"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -18553,8 +18617,7 @@
         "in-progress"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-13",
       "best_status": "in-progress",
@@ -124973,54 +125036,6 @@
       ],
       "last_activity": "2026-10-30",
       "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "warcraft-iii-the-frozen-throne--pc-windows",
-      "title": "Warcraft III: The Frozen Throne",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "sig-warcraft-iii-the-frozen-throne-refrozen-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/refrozen/",
-              "source_id": "p/refrozen",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-10-30"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Warcraft III: The Frozen Throne",
-          "platform": "PC (Windows)",
-          "type": "recomp",
-          "project": "reFrozen",
-          "project_url": "https://www.recompsoftware.com/p/refrozen/",
-          "status": "released",
-          "last_activity": "2026-10-30",
-          "release": "v0.2.1Oct",
-          "made": "AI-assisted",
-          "stars": 8,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-10-30",
-      "best_status": "released",
       "has_conflict": false
     },
     {
