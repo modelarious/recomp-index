@@ -1,13 +1,13 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-15T00:57:10.891859+00:00",
+  "generated_at": "2026-12-15T06:57:36.104779+00:00",
   "summary": {
-    "games": 4178,
-    "projects": 4639,
+    "games": 4181,
+    "projects": 4643,
     "source_records": 4693,
-    "platforms": 89,
+    "platforms": 90,
     "sources": 4,
-    "conflicted_projects": 14
+    "conflicted_projects": 13
   },
   "sources": [
     {
@@ -39,11 +39,11 @@
       ],
       [
         "Xbox 360",
-        487
+        486
       ],
       [
         "N64",
-        351
+        352
       ],
       [
         "PS1",
@@ -147,7 +147,7 @@
       ],
       [
         "Genesis",
-        27
+        28
       ],
       [
         "Nintendo Switch 2",
@@ -250,6 +250,10 @@
         3
       ],
       [
+        "Game Gear",
+        3
+      ],
+      [
         "J2ME phones",
         3
       ],
@@ -330,7 +334,7 @@
         1
       ],
       [
-        "Game Gear",
+        "Game Gear, Master System",
         1
       ],
       [
@@ -393,11 +397,11 @@
     "types": [
       [
         "recomp",
-        1874
+        1877
       ],
       [
         "decomp",
-        1860
+        1861
       ],
       [
         "port",
@@ -411,7 +415,7 @@
     "statuses": [
       [
         "released",
-        2348
+        2347
       ],
       [
         "in-progress",
@@ -423,7 +427,7 @@
       ],
       [
         "complete",
-        132
+        133
       ],
       [
         "unknown",
@@ -431,11 +435,322 @@
       ],
       [
         "playable",
-        1
+        5
       ]
     ]
   },
   "games": [
+    {
+      "id": "tails-skypatrol--game-gear",
+      "title": "Tails' Skypatrol",
+      "platform": "Game Gear",
+      "projects": [
+        {
+          "id": "repo-sanicslopball-skypatrolwide",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/tails-skypatrol-game-gear",
+              "source_id": "tails-skypatrol-sanicslopball",
+              "claimed": false,
+              "status": "playable",
+              "type": "recomp",
+              "platform": "Game Gear",
+              "last_activity": "2026-12-15"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Tails' Skypatrol",
+          "platform": "Game Gear",
+          "type": "recomp",
+          "project": "SanicSlopball/SkyPatrolWide",
+          "project_url": "https://github.com/SanicSlopball/SkyPatrolWide",
+          "repo": "SanicSlopball/SkyPatrolWide",
+          "status": "playable",
+          "last_activity": "2026-12-15",
+          "release": "v1.0.0",
+          "targets": [
+            "Windows"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "playable"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-15",
+      "best_status": "playable",
+      "has_conflict": false
+    },
+    {
+      "id": "sonic-spinball--genesis",
+      "title": "Sonic Spinball",
+      "platform": "Genesis",
+      "projects": [
+        {
+          "id": "repo-sanicslopball-sonicslopball-genesis",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/sonic-spinball-genesis",
+              "source_id": "sonic-spinball-sanicslopball",
+              "claimed": false,
+              "status": "playable",
+              "type": "recomp",
+              "platform": "Genesis",
+              "last_activity": "2026-12-15"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Sonic Spinball",
+          "platform": "Genesis",
+          "type": "recomp",
+          "project": "SanicSlopball/SonicSlopball-Genesis-",
+          "project_url": "https://github.com/SanicSlopball/SonicSlopball-Genesis-",
+          "repo": "SanicSlopball/SonicSlopball-Genesis-",
+          "status": "playable",
+          "last_activity": "2026-12-15",
+          "release": "v1.0.0",
+          "targets": [
+            "Windows",
+            "Linux"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "playable"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-15",
+      "best_status": "playable",
+      "has_conflict": false
+    },
+    {
+      "id": "sonic-spinball--game-gear-master-system",
+      "title": "Sonic Spinball",
+      "platform": "Game Gear, Master System",
+      "projects": [
+        {
+          "id": "repo-sanicslopball-sonicslopball-ms-gg",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/sonic-spinball-game-gear-master-system",
+              "source_id": "sonic-spinball-sanicslopball-2",
+              "claimed": false,
+              "status": "playable",
+              "type": "recomp",
+              "platform": "Game Gear, Master System",
+              "last_activity": "2026-12-15"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Sonic Spinball",
+          "platform": "Game Gear, Master System",
+          "type": "recomp",
+          "project": "SanicSlopball/SonicSlopball-MS-GG-",
+          "project_url": "https://github.com/SanicSlopball/SonicSlopball-MS-GG-",
+          "repo": "SanicSlopball/SonicSlopball-MS-GG-",
+          "status": "playable",
+          "last_activity": "2026-12-15",
+          "release": "v1.0.0",
+          "targets": [
+            "Windows"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "playable"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-15",
+      "best_status": "playable",
+      "has_conflict": false
+    },
+    {
+      "id": "sonic-blast--game-gear",
+      "title": "Sonic Blast",
+      "platform": "Game Gear",
+      "projects": [
+        {
+          "id": "repo-sanicslopball-sonicblastwide",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/sonic-blast-game-gear-2",
+              "source_id": "sonic-blast-sanicslopball",
+              "claimed": false,
+              "status": "playable",
+              "type": "recomp",
+              "platform": "Game Gear",
+              "last_activity": "2026-12-15"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Sonic Blast",
+          "platform": "Game Gear",
+          "type": "recomp",
+          "project": "SanicSlopball/SonicBlastWide",
+          "project_url": "https://github.com/SanicSlopball/SonicBlastWide",
+          "repo": "SanicSlopball/SonicBlastWide",
+          "status": "playable",
+          "last_activity": "2026-12-15",
+          "release": "v1.0.0",
+          "targets": [
+            "Windows",
+            "Linux"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "playable"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-15",
+      "best_status": "playable",
+      "has_conflict": false
+    },
+    {
+      "id": "glover--n64",
+      "title": "Glover",
+      "platform": "N64",
+      "projects": [
+        {
+          "id": "repo-0perand9-glover-decomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/glover-n64-2",
+              "source_id": "glover-0perand9",
+              "claimed": false,
+              "status": "complete",
+              "type": "decomp",
+              "platform": "N64",
+              "last_activity": "2026-12-15"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Glover",
+          "platform": "N64",
+          "type": "decomp",
+          "project": "Glover (USA) — matching decompilation",
+          "project_url": "https://github.com/0perand9/glover-decomp",
+          "repo": "0perand9/glover-decomp",
+          "status": "complete",
+          "last_activity": "2026-12-15",
+          "toolchain": "Splat, Asm-processor",
+          "targets": [
+            "N64"
+          ],
+          "conflicts": {}
+        },
+        {
+          "id": "sig-glover-glover-r-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/glover-r/",
+              "source_id": "p/glover-r",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "N64",
+              "last_activity": "2026-10-06"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Glover",
+          "platform": "N64",
+          "type": "recomp",
+          "project": "Glover-R",
+          "project_url": "https://www.recompsoftware.com/p/glover-r/",
+          "status": "released",
+          "last_activity": "2026-10-06",
+          "release": "v1.0.1Oct",
+          "made": "Not stated",
+          "stars": 29,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "repo-rainchus-glover",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "rainchus-glover",
+              "claimed": false,
+              "status": "paused",
+              "type": "decomp",
+              "platform": "N64",
+              "last_activity": "2024-07-28"
+            }
+          ],
+          "embedded_sources": [
+            "charlotte",
+            "samidy",
+            "unbaked"
+          ],
+          "game": "Glover",
+          "platform": "N64",
+          "type": "decomp",
+          "project": "Glover",
+          "project_url": "https://github.com/Rainchus/Glover",
+          "repo": "Rainchus/Glover",
+          "status": "paused",
+          "last_activity": "2024-07-28",
+          "stars": 12,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 3,
+      "types": [
+        "decomp",
+        "recomp"
+      ],
+      "statuses": [
+        "complete",
+        "paused",
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games",
+        "recomp-software-recomp",
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-15",
+      "best_status": "complete",
+      "has_conflict": false
+    },
     {
       "id": "zero-k--unknown",
       "title": "Zero-K",
@@ -8961,6 +9276,58 @@
       "has_conflict": false
     },
     {
+      "id": "open-fodder--amiga",
+      "title": "Open Fodder",
+      "platform": "Amiga",
+      "projects": [
+        {
+          "id": "repo-openfodder-openfodder",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "openfodder-openfodder",
+              "claimed": false,
+              "status": "released",
+              "type": "port",
+              "platform": "Amiga",
+              "last_activity": "2026-12-14"
+            }
+          ],
+          "embedded_sources": [
+            "awesome-game-remakes",
+            "quiver",
+            "recomp.fyi"
+          ],
+          "game": "Open Fodder",
+          "platform": "Amiga",
+          "type": "port",
+          "project": "openfodder",
+          "project_url": "https://github.com/OpenFodder/openfodder",
+          "repo": "OpenFodder/openfodder",
+          "status": "released",
+          "last_activity": "2026-12-14",
+          "release": "2.0.0",
+          "stars": 630,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "port"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games"
+      ],
+      "last_activity": "2026-12-14",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
       "id": "open-annihilation--pc-windows",
       "title": "Open Annihilation",
       "platform": "PC (Windows)",
@@ -17314,148 +17681,8 @@
       "has_conflict": false
     },
     {
-      "id": "captain-america-super-soldier-2011--xbox-360",
-      "title": "Captain America: Super Soldier (2011)",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "repo-dcmpbass-captam-remix",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/captain-america-super-soldier-xbox-360",
-              "source_id": "captain-america-super-soldier-dcmpbass",
-              "claimed": false,
-              "status": "released",
-              "type": "decomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-14"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/captain-america-super-soldier-xbox-360",
-              "source_id": "captain-america-super-soldier-recomp-dcmpbass",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-14"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Captain America: Super Soldier (2011)",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "captam_remix",
-          "project_url": "https://github.com/dcmpbass/captam_remix",
-          "repo": "dcmpbass/captam_remix",
-          "status": "released",
-          "last_activity": "2026-12-14",
-          "release": "v0.3.0",
-          "toolchain": "Rexglue",
-          "targets": [
-            "Linux"
-          ],
-          "conflicts": {
-            "type": [
-              "decomp",
-              "recomp"
-            ]
-          }
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-14",
-      "best_status": "released",
-      "has_conflict": true
-    },
-    {
-      "id": "cannon-fodder-2-1994--amiga",
-      "title": "Cannon Fodder 2 (1994)",
-      "platform": "Amiga",
-      "projects": [
-        {
-          "id": "repo-openfodder-openfodder",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "openfodder-openfodder",
-              "claimed": false,
-              "status": "released",
-              "type": "port",
-              "platform": "Amiga",
-              "last_activity": "2026-12-14"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/cannon-fodder-amiga",
-              "source_id": "cannon-fodder-1-and-2-openfodder",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "Amiga",
-              "last_activity": "2026-12-14"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/cannon-fodder-2-amiga",
-              "source_id": "cannon-fodder-2-openfodder",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "Amiga",
-              "last_activity": "2026-12-14"
-            }
-          ],
-          "embedded_sources": [
-            "awesome-game-remakes",
-            "quiver",
-            "recomp.fyi"
-          ],
-          "game": "Cannon Fodder 2 (1994)",
-          "platform": "Amiga",
-          "type": "port",
-          "project": "OpenFodder",
-          "project_url": "https://github.com/OpenFodder/openfodder",
-          "repo": "OpenFodder/openfodder",
-          "status": "released",
-          "last_activity": "2026-12-14",
-          "release": "2.0.0",
-          "stars": 630,
-          "targets": [
-            "Windows"
-          ],
-          "conflicts": {}
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "port"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-14",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "call-to-power-ii-2000--pc-windows",
-      "title": "Call to Power II (2000)",
+      "id": "call-to-power-ii--pc-windows",
+      "title": "Call to Power II",
       "platform": "PC (Windows)",
       "projects": [
         {
@@ -17470,26 +17697,16 @@
               "type": "port",
               "platform": "PC (Windows)",
               "last_activity": "2026-12-14"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/call-to-power-ii-pc-windows",
-              "source_id": "call-to-power-ii-civctp2",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-14"
             }
           ],
           "embedded_sources": [
             "quiver",
             "recomp.fyi"
           ],
-          "game": "Call to Power II (2000)",
+          "game": "Call to Power II",
           "platform": "PC (Windows)",
           "type": "port",
-          "project": "civctp2/civctp2",
+          "project": "civctp2",
           "project_url": "https://github.com/civctp2/civctp2",
           "repo": "civctp2/civctp2",
           "status": "released",
@@ -17497,10 +17714,8 @@
           "release": "Apolyton-Edition-2025-01-20",
           "made": "AI-flagged",
           "stars": 120,
-          "targets": [
-            "Linux"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -17511,8 +17726,7 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-14",
       "best_status": "released",
@@ -149022,88 +149236,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-10-06",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "glover--n64",
-      "title": "Glover",
-      "platform": "N64",
-      "projects": [
-        {
-          "id": "sig-glover-glover-r-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/glover-r/",
-              "source_id": "p/glover-r",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "N64",
-              "last_activity": "2026-10-06"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Glover",
-          "platform": "N64",
-          "type": "recomp",
-          "project": "Glover-R",
-          "project_url": "https://www.recompsoftware.com/p/glover-r/",
-          "status": "released",
-          "last_activity": "2026-10-06",
-          "release": "v1.0.1Oct",
-          "made": "Not stated",
-          "stars": 29,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "repo-rainchus-glover",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "rainchus-glover",
-              "claimed": false,
-              "status": "paused",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": "2024-07-28"
-            }
-          ],
-          "embedded_sources": [
-            "charlotte",
-            "samidy",
-            "unbaked"
-          ],
-          "game": "Glover",
-          "platform": "N64",
-          "type": "decomp",
-          "project": "Glover",
-          "project_url": "https://github.com/Rainchus/Glover",
-          "repo": "Rainchus/Glover",
-          "status": "paused",
-          "last_activity": "2024-07-28",
-          "stars": 12,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 2,
-      "types": [
-        "decomp",
-        "recomp"
-      ],
-      "statuses": [
-        "paused",
-        "released"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-10-06",
       "best_status": "released",
