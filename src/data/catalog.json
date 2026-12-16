@@ -1,9 +1,9 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-16T03:59:22.458740+00:00",
+  "generated_at": "2026-12-16T09:59:30.857974+00:00",
   "summary": {
-    "games": 4344,
-    "projects": 4822,
+    "games": 4347,
+    "projects": 4826,
     "source_records": 4868,
     "platforms": 90,
     "sources": 4,
@@ -47,11 +47,11 @@
       ],
       [
         "PS1",
-        338
+        337
       ],
       [
         "PS2",
-        323
+        324
       ],
       [
         "GameCube",
@@ -87,7 +87,7 @@
       ],
       [
         "SNES",
-        104
+        105
       ],
       [
         "NES",
@@ -122,12 +122,12 @@
         49
       ],
       [
-        "PS4",
+        "NDS",
         49
       ],
       [
-        "NDS",
-        47
+        "PS4",
+        49
       ],
       [
         "PSP",
@@ -290,6 +290,10 @@
         2
       ],
       [
+        "PS Vita",
+        2
+      ],
+      [
         "Sega 32X",
         2
       ],
@@ -339,10 +343,6 @@
       ],
       [
         "Master System",
-        1
-      ],
-      [
-        "PS Vita",
         1
       ],
       [
@@ -397,7 +397,7 @@
     "types": [
       [
         "recomp",
-        2011
+        2016
       ],
       [
         "decomp",
@@ -405,7 +405,7 @@
       ],
       [
         "port",
-        896
+        895
       ],
       [
         "tool",
@@ -431,7 +431,7 @@
       ],
       [
         "unknown",
-        86
+        91
       ],
       [
         "playable",
@@ -439,7 +439,7 @@
       ],
       [
         "exploring",
-        2
+        1
       ]
     ]
   },
@@ -627,6 +627,52 @@
       "has_conflict": false
     },
     {
+      "id": "the-bouncer-2000--ps2",
+      "title": "The Bouncer (2000)",
+      "platform": "PS2",
+      "projects": [
+        {
+          "id": "repo-zacheerkour-thebouncerrecomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/the-bouncer-ps2",
+              "source_id": "the-bouncer-zacheerkour",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "PS2",
+              "last_activity": "2026-12-16"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "The Bouncer (2000)",
+          "platform": "PS2",
+          "type": "recomp",
+          "project": "ZacheerKour/TheBouncerRecomp",
+          "project_url": "https://github.com/ZacheerKour/TheBouncerRecomp",
+          "repo": "ZacheerKour/TheBouncerRecomp",
+          "last_activity": "2026-12-16",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-16",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
       "id": "rogue-galaxy--ps2",
       "title": "Rogue Galaxy",
       "platform": "PS2",
@@ -703,6 +749,98 @@
       "has_conflict": false
     },
     {
+      "id": "pro-evolution-soccer-2017-2016--xbox-360",
+      "title": "Pro Evolution Soccer 2017 (2016)",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "repo-imnotsharingmyname-pes2017nx",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/pro-evolution-soccer-2017-xbox-360",
+              "source_id": "pro-evolution-soccer-2017-imnotsharingmy",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-12-16"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Pro Evolution Soccer 2017 (2016)",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "imnotsharingmyname/PES2017NX",
+          "project_url": "https://github.com/imnotsharingmyname/PES2017NX",
+          "repo": "imnotsharingmyname/PES2017NX",
+          "last_activity": "2026-12-16",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-16",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "new-super-mario-bros-2006--nds",
+      "title": "New Super Mario Bros. (2006)",
+      "platform": "NDS",
+      "projects": [
+        {
+          "id": "repo-tylzars-nsmbds",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/new-super-mario-bros-nds",
+              "source_id": "new-super-mario-bros-tylzars",
+              "claimed": false,
+              "status": "unknown",
+              "type": "decomp",
+              "platform": "NDS",
+              "last_activity": "2026-12-16"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "New Super Mario Bros. (2006)",
+          "platform": "NDS",
+          "type": "decomp",
+          "project": "tylzars/nsmbds",
+          "project_url": "https://github.com/tylzars/nsmbds",
+          "repo": "tylzars/nsmbds",
+          "last_activity": "2026-12-16",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-16",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
       "id": "mario-party--n64",
       "title": "Mario Party",
       "platform": "N64",
@@ -748,6 +886,145 @@
       ],
       "last_activity": "2026-12-16",
       "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "illusion-of-gaia-1993--snes",
+      "title": "Illusion of Gaia (1993)",
+      "platform": "SNES",
+      "projects": [
+        {
+          "id": "repo-freedan-reborn-freedan-reborn",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/illusion-of-gaia-snes",
+              "source_id": "illusion-of-gaia-freedan-reborn",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "SNES",
+              "last_activity": "2026-12-16"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Illusion of Gaia (1993)",
+          "platform": "SNES",
+          "type": "recomp",
+          "project": "freedan-reborn/freedan-reborn",
+          "project_url": "https://github.com/freedan-reborn/freedan-reborn",
+          "repo": "freedan-reborn/freedan-reborn",
+          "last_activity": "2026-12-16",
+          "toolchain": "Snesrecomp",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-16",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "four-swords-anniversary-edition-2011--nds",
+      "title": "Four Swords Anniversary Edition (2011)",
+      "platform": "NDS",
+      "projects": [
+        {
+          "id": "repo-shabbypenguin-fsae-recomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/the-legend-of-zelda-four-swords-anniversary-edition-nds",
+              "source_id": "four-swords-anniversary-edition-shabbype",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "NDS",
+              "last_activity": "2026-12-16"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Four Swords Anniversary Edition (2011)",
+          "platform": "NDS",
+          "type": "recomp",
+          "project": "Shabbypenguin/FSAE-Recomp",
+          "project_url": "https://github.com/Shabbypenguin/FSAE-Recomp",
+          "repo": "Shabbypenguin/FSAE-Recomp",
+          "last_activity": "2026-12-16",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-16",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "fifa-14-2013--ps-vita",
+      "title": "FIFA 14 (2013)",
+      "platform": "PS Vita",
+      "projects": [
+        {
+          "id": "repo-jhonllz-fifa14recomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/fifa-14-ps-vita",
+              "source_id": "fifa-14-jhonllz",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "PS Vita",
+              "last_activity": "2026-12-16"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "FIFA 14 (2013)",
+          "platform": "PS Vita",
+          "type": "recomp",
+          "project": "Jhonllz/FIFA14Recomp",
+          "project_url": "https://github.com/Jhonllz/FIFA14Recomp",
+          "repo": "Jhonllz/FIFA14Recomp",
+          "last_activity": "2026-12-16",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-16",
+      "best_status": "unknown",
       "has_conflict": false
     },
     {
@@ -21394,8 +21671,8 @@
       "has_conflict": false
     },
     {
-      "id": "call-to-power-ii-2000--pc-windows",
-      "title": "Call to Power II (2000)",
+      "id": "call-to-power-ii--pc-windows",
+      "title": "Call to Power II",
       "platform": "PC (Windows)",
       "projects": [
         {
@@ -21410,26 +21687,16 @@
               "type": "port",
               "platform": "PC (Windows)",
               "last_activity": "2026-12-15"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/call-to-power-ii-pc-windows",
-              "source_id": "call-to-power-ii-civctp2",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-15"
             }
           ],
           "embedded_sources": [
             "quiver",
             "recomp.fyi"
           ],
-          "game": "Call to Power II (2000)",
+          "game": "Call to Power II",
           "platform": "PC (Windows)",
           "type": "port",
-          "project": "civctp2/civctp2",
+          "project": "civctp2",
           "project_url": "https://github.com/civctp2/civctp2",
           "repo": "civctp2/civctp2",
           "status": "released",
@@ -21437,10 +21704,8 @@
           "release": "Apolyton-Edition-2025-01-20",
           "made": "AI-flagged",
           "stars": 120,
-          "targets": [
-            "Linux"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -21451,16 +21716,15 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-15",
       "best_status": "released",
       "has_conflict": false
     },
     {
-      "id": "call-of-duty-advanced-warfare-2014--xbox-360",
-      "title": "Call of Duty: Advanced Warfare (2014)",
+      "id": "call-of-duty-advanced-warfare--xbox-360",
+      "title": "Call of Duty: Advanced Warfare",
       "platform": "Xbox 360",
       "projects": [
         {
@@ -21475,39 +21739,55 @@
               "type": "recomp",
               "platform": "Xbox 360",
               "last_activity": "2026-12-15"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/call-of-duty-advanced-warfare-xbox-360",
-              "source_id": "call-of-duty-advanced-warfare-yassinsolim",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-15"
             }
           ],
           "embedded_sources": [
             "recomp.fyi",
             "unbaked"
           ],
-          "game": "Call of Duty: Advanced Warfare (2014)",
+          "game": "Call of Duty: Advanced Warfare",
           "platform": "Xbox 360",
           "type": "recomp",
-          "project": "yassinsolim/aw-nx",
+          "project": "aw-nx",
           "project_url": "https://github.com/yassinsolim/aw-nx",
           "repo": "yassinsolim/aw-nx",
           "status": "released",
           "last_activity": "2026-12-15",
-          "release": "v0.3.4",
+          "release": "v0.3.3",
           "stars": 17,
-          "targets": [
-            "Switch"
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-call-of-duty-advanced-warfare-aw-nx-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/aw-nx/",
+              "source_id": "p/aw-nx",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-12-11"
+            }
           ],
-          "conflicts": {}
+          "embedded_sources": [],
+          "game": "Call of Duty: Advanced Warfare",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "aw-nx",
+          "project_url": "https://www.recompsoftware.com/p/aw-nx/",
+          "status": "released",
+          "last_activity": "2026-12-11",
+          "release": "v0.3.3Dec",
+          "made": "AI-assisted",
+          "stars": 17,
+          "conflicts": {},
+          "targets": []
         }
       ],
-      "project_count": 1,
+      "project_count": 2,
       "types": [
         "recomp"
       ],
@@ -21516,56 +21796,10 @@
       ],
       "sources": [
         "awesome-decomp-games",
-        "recomp.fyi"
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-15",
       "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "caladrius-2015--xbox-360",
-      "title": "Caladrius (2015)",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "repo-dcmpbass-caladrius-x360-remix",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/caladrius-xbox-360",
-              "source_id": "caladrius-dcmpbass",
-              "claimed": false,
-              "status": "exploring",
-              "type": "decomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-15"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Caladrius (2015)",
-          "platform": "Xbox 360",
-          "type": "decomp",
-          "project": "caladrius_x360_remix",
-          "project_url": "https://github.com/dcmpbass/caladrius_x360_remix",
-          "repo": "dcmpbass/caladrius_x360_remix",
-          "status": "exploring",
-          "last_activity": "2026-12-15",
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "exploring"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-15",
-      "best_status": "exploring",
       "has_conflict": false
     },
     {
@@ -21620,61 +21854,8 @@
       "has_conflict": false
     },
     {
-      "id": "bust-a-groove-1998--ps1",
-      "title": "Bust a Groove (1998)",
-      "platform": "PS1",
-      "projects": [
-        {
-          "id": "repo-keyaku-opengroove",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/bust-a-groove-ps1",
-              "source_id": "bust-a-groove-keyaku",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "PS1",
-              "last_activity": "2026-12-15"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Bust a Groove (1998)",
-          "platform": "PS1",
-          "type": "port",
-          "project": "Keyaku/OpenGroove",
-          "project_url": "https://github.com/Keyaku/OpenGroove",
-          "repo": "Keyaku/OpenGroove",
-          "last_activity": "2026-12-15",
-          "release": "v0.4.0",
-          "targets": [
-            "Windows",
-            "Linux",
-            "macOS",
-            "Android",
-            "iOS"
-          ],
-          "conflicts": {},
-          "status": "unknown"
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "port"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-15",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
-      "id": "burnout-paradise-2008--ps3",
-      "title": "Burnout Paradise (2008)",
+      "id": "burnout-paradise--ps3",
+      "title": "Burnout Paradise",
       "platform": "PS3",
       "projects": [
         {
@@ -21689,25 +21870,15 @@
               "type": "decomp",
               "platform": "PS3",
               "last_activity": "2026-12-15"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/burnout-paradise-ps3",
-              "source_id": "burnout-paradise-burnoutdecomp-2",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "PS3",
-              "last_activity": "2026-12-15"
             }
           ],
           "embedded_sources": [
             "recomp.fyi"
           ],
-          "game": "Burnout Paradise (2008)",
+          "game": "Burnout Paradise",
           "platform": "PS3",
           "type": "decomp",
-          "project": "BurnoutDecomp/BP-Decomp_Workflow",
+          "project": "BP-Decomp_Workflow",
           "project_url": "https://github.com/BurnoutDecomp/BP-Decomp_Workflow",
           "repo": "BurnoutDecomp/BP-Decomp_Workflow",
           "status": "in-progress",
@@ -21725,8 +21896,7 @@
         "in-progress"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-15",
       "best_status": "in-progress",
@@ -21783,8 +21953,8 @@
       "has_conflict": false
     },
     {
-      "id": "burnout-2-point-of-impact-2002--xbox",
-      "title": "Burnout 2: Point of Impact (2002)",
+      "id": "burnout-2-point-of-impact--xbox",
+      "title": "Burnout 2: Point of Impact",
       "platform": "Xbox",
       "projects": [
         {
@@ -21799,16 +21969,6 @@
               "type": "recomp",
               "platform": "Xbox",
               "last_activity": "2026-12-15"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/burnout-2-point-of-impact-xbox",
-              "source_id": "burnout-2-point-of-impact-timftw21",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox",
-              "last_activity": "2026-12-15"
             }
           ],
           "embedded_sources": [
@@ -21816,10 +21976,10 @@
             "recomp.fyi",
             "unbaked"
           ],
-          "game": "Burnout 2: Point of Impact (2002)",
+          "game": "Burnout 2: Point of Impact",
           "platform": "Xbox",
           "type": "recomp",
-          "project": "Burnout 2 Recompilation",
+          "project": "burnout2-recompilation",
           "project_url": "https://github.com/timftw21/burnout2-recompilation",
           "repo": "timftw21/burnout2-recompilation",
           "status": "released",
@@ -21827,13 +21987,8 @@
           "release": "v1.17.1",
           "made": "AI-flagged",
           "stars": 55,
-          "targets": [
-            "Windows",
-            "Linux",
-            "macOS",
-            "Steam Deck"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -21844,8 +21999,7 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-15",
       "best_status": "released",
@@ -22958,8 +23112,8 @@
       "has_conflict": false
     },
     {
-      "id": "ben-10-ultimate-alien-cosmic-destruction--xbox-360",
-      "title": "Ben 10 Ultimate Alien: Cosmic Destruction",
+      "id": "ben-10-ultimate-alien-cosmic-destruction-2010--xbox-360",
+      "title": "Ben 10 Ultimate Alien: Cosmic Destruction (2010)",
       "platform": "Xbox 360",
       "projects": [
         {
@@ -22967,7 +23121,7 @@
           "evidence": [
             {
               "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/ben-10-ultimate-alien-cosmic-destruction-xbox-360-2",
+              "source_url": "https://recomp.fyi/game/ben-10-ultimate-alien-cosmic-destruction-xbox-360",
               "source_id": "ben-10-ultimate-alien-cosmic-destruction-jvsulista",
               "claimed": false,
               "status": "unknown",
@@ -22977,7 +23131,7 @@
             }
           ],
           "embedded_sources": [],
-          "game": "Ben 10 Ultimate Alien: Cosmic Destruction",
+          "game": "Ben 10 Ultimate Alien: Cosmic Destruction (2010)",
           "platform": "Xbox 360",
           "type": "recomp",
           "project": "jvsulista/Cosmic-NX",
@@ -22987,50 +23141,20 @@
           "conflicts": {},
           "status": "unknown",
           "targets": []
-        },
-        {
-          "id": "sig-ben-10-ultimate-alien-cosmic-destruction-cosmic-recomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/cosmic-recomp/",
-              "source_id": "p/cosmic-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-10-28"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Ben 10 Ultimate Alien: Cosmic Destruction",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "Cosmic Recomp",
-          "project_url": "https://www.recompsoftware.com/p/cosmic-recomp/",
-          "status": "released",
-          "last_activity": "2026-10-28",
-          "release": "v0.4.0-alpha.4Oct",
-          "made": "Not stated",
-          "stars": 29,
-          "conflicts": {},
-          "targets": []
         }
       ],
-      "project_count": 2,
+      "project_count": 1,
       "types": [
         "recomp"
       ],
       "statuses": [
-        "released",
         "unknown"
       ],
       "sources": [
-        "recomp-software-recomp",
         "recomp.fyi"
       ],
       "last_activity": "2026-12-15",
-      "best_status": "released",
+      "best_status": "unknown",
       "has_conflict": false
     },
     {
@@ -23845,34 +23969,13 @@
             "Windows"
           ],
           "conflicts": {}
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-15",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "bakugan-battle-brawlers--ps3",
-      "title": "Bakugan Battle Brawlers",
-      "platform": "PS3",
-      "projects": [
+        },
         {
           "id": "repo-mauryln-bakugan-battle-brawlers-ios-recomp",
           "evidence": [
             {
               "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/bakugan-battle-brawlers-ps3-2",
+              "source_url": "https://recomp.fyi/game/bakugan-battle-brawlers-ps3",
               "source_id": "bakugan-battle-brawlers-mauryln-2",
               "claimed": false,
               "status": "unknown",
@@ -23882,7 +23985,7 @@
             }
           ],
           "embedded_sources": [],
-          "game": "Bakugan Battle Brawlers",
+          "game": "Bakugan Battle Brawlers (2009)",
           "platform": "PS3",
           "type": "recomp",
           "project": "Mauryln/Bakugan-Battle-Brawlers-iOS-recomp",
@@ -23894,23 +23997,25 @@
           "targets": []
         }
       ],
-      "project_count": 1,
+      "project_count": 2,
       "types": [
         "recomp"
       ],
       "statuses": [
+        "released",
         "unknown"
       ],
       "sources": [
+        "awesome-decomp-games",
         "recomp.fyi"
       ],
       "last_activity": "2026-12-15",
-      "best_status": "unknown",
+      "best_status": "released",
       "has_conflict": false
     },
     {
-      "id": "bakugan-battle-brawlers--xbox-360",
-      "title": "Bakugan Battle Brawlers",
+      "id": "bakugan-battle-brawlers-2009--xbox-360",
+      "title": "Bakugan Battle Brawlers (2009)",
       "platform": "Xbox 360",
       "projects": [
         {
@@ -23918,7 +24023,7 @@
           "evidence": [
             {
               "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/bakugan-battle-brawlers-xbox-360-2",
+              "source_url": "https://recomp.fyi/game/bakugan-battle-brawlers-xbox-360",
               "source_id": "bakugan-battle-brawlers-higor046",
               "claimed": false,
               "status": "unknown",
@@ -23928,7 +24033,7 @@
             }
           ],
           "embedded_sources": [],
-          "game": "Bakugan Battle Brawlers",
+          "game": "Bakugan Battle Brawlers (2009)",
           "platform": "Xbox 360",
           "type": "recomp",
           "project": "Higor046/project-vestroia",
@@ -24557,8 +24662,8 @@
       "has_conflict": false
     },
     {
-      "id": "american-mcgee-s-alice--pc-windows",
-      "title": "American McGee's Alice",
+      "id": "american-mcgee-s-alice-2000--pc-windows",
+      "title": "American McGee's Alice (2000)",
       "platform": "PC (Windows)",
       "projects": [
         {
@@ -24566,7 +24671,7 @@
           "evidence": [
             {
               "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/american-mcgees-alice-pc-windows-2",
+              "source_url": "https://recomp.fyi/game/american-mcgees-alice-pc-windows",
               "source_id": "american-mcgee-s-alice-banteg",
               "claimed": false,
               "status": "unknown",
@@ -24576,7 +24681,7 @@
             }
           ],
           "embedded_sources": [],
-          "game": "American McGee's Alice",
+          "game": "American McGee's Alice (2000)",
           "platform": "PC (Windows)",
           "type": "port",
           "project": "banteg/alice",
@@ -24722,8 +24827,8 @@
       "has_conflict": false
     },
     {
-      "id": "adventure-island-ii--nes",
-      "title": "Adventure Island II",
+      "id": "adventure-island-ii-1991--nes",
+      "title": "Adventure Island II (1991)",
       "platform": "NES",
       "projects": [
         {
@@ -24731,7 +24836,7 @@
           "evidence": [
             {
               "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/adventure-island-ii-nes-2",
+              "source_url": "https://recomp.fyi/game/adventure-island-ii-nes",
               "source_id": "adventure-island-ii-davlink",
               "claimed": false,
               "status": "unknown",
@@ -24741,7 +24846,7 @@
             }
           ],
           "embedded_sources": [],
-          "game": "Adventure Island II",
+          "game": "Adventure Island II (1991)",
           "platform": "NES",
           "type": "recomp",
           "project": "DavLink/egg-island",
@@ -56718,54 +56823,6 @@
       ],
       "last_activity": "2026-12-11",
       "best_status": "complete",
-      "has_conflict": false
-    },
-    {
-      "id": "call-of-duty-advanced-warfare--xbox-360",
-      "title": "Call of Duty: Advanced Warfare",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "sig-call-of-duty-advanced-warfare-aw-nx-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/aw-nx/",
-              "source_id": "p/aw-nx",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-11"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Call of Duty: Advanced Warfare",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "aw-nx",
-          "project_url": "https://www.recompsoftware.com/p/aw-nx/",
-          "status": "released",
-          "last_activity": "2026-12-11",
-          "release": "v0.3.3Dec",
-          "made": "AI-assisted",
-          "stars": 17,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-12-11",
-      "best_status": "released",
       "has_conflict": false
     },
     {
@@ -138336,6 +138393,54 @@
       ],
       "sources": [
         "awesome-decomp-games"
+      ],
+      "last_activity": "2026-10-28",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "ben-10-ultimate-alien-cosmic-destruction--xbox-360",
+      "title": "Ben 10 Ultimate Alien: Cosmic Destruction",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "sig-ben-10-ultimate-alien-cosmic-destruction-cosmic-recomp-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/cosmic-recomp/",
+              "source_id": "p/cosmic-recomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-10-28"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Ben 10 Ultimate Alien: Cosmic Destruction",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "Cosmic Recomp",
+          "project_url": "https://www.recompsoftware.com/p/cosmic-recomp/",
+          "status": "released",
+          "last_activity": "2026-10-28",
+          "release": "v0.4.0-alpha.4Oct",
+          "made": "Not stated",
+          "stars": 29,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-10-28",
       "best_status": "released",
