@@ -1,9 +1,9 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-16T21:59:49.234472+00:00",
+  "generated_at": "2026-12-17T03:59:59.562174+00:00",
   "summary": {
     "games": 4315,
-    "projects": 4789,
+    "projects": 4790,
     "source_records": 4857,
     "platforms": 90,
     "sources": 4,
@@ -43,7 +43,7 @@
       ],
       [
         "N64",
-        356
+        357
       ],
       [
         "PS1",
@@ -405,7 +405,7 @@
       ],
       [
         "port",
-        889
+        890
       ],
       [
         "tool",
@@ -431,7 +431,7 @@
       ],
       [
         "unknown",
-        69
+        70
       ],
       [
         "exploring",
@@ -440,6 +440,118 @@
     ]
   },
   "games": [
+    {
+      "id": "turok-rage-wars--n64",
+      "title": "Turok: Rage Wars",
+      "platform": "N64",
+      "projects": [
+        {
+          "id": "repo-moattic-monkeywars",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/turok-rage-wars-n64-2",
+              "source_id": "turok-rage-wars-moattic",
+              "claimed": false,
+              "status": "unknown",
+              "type": "port",
+              "platform": "N64",
+              "last_activity": "2026-12-17"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Turok: Rage Wars",
+          "platform": "N64",
+          "type": "port",
+          "project": "MonkeyWars",
+          "project_url": "https://github.com/MoAttic/MonkeyWars",
+          "repo": "MoAttic/MonkeyWars",
+          "last_activity": "2026-12-17",
+          "release": "v1.0.1",
+          "targets": [
+            "Windows",
+            "Linux",
+            "Android"
+          ],
+          "conflicts": {},
+          "status": "unknown"
+        },
+        {
+          "id": "sig-turok-rage-wars-paxdino-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/paxdino/",
+              "source_id": "p/paxdino",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "N64",
+              "last_activity": "2026-12-11"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Turok: Rage Wars",
+          "platform": "N64",
+          "type": "recomp",
+          "project": "PaxDino",
+          "project_url": "https://www.recompsoftware.com/p/paxdino/",
+          "status": "released",
+          "last_activity": "2026-12-11",
+          "release": "v0.1.10Dec",
+          "made": "Not stated",
+          "stars": 22,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-turok-rage-wars-turok-rage-wars-decompilation-decomp",
+          "evidence": [
+            {
+              "source": "recomp-software-decomp",
+              "source_url": "https://www.recompsoftware.com/p/ragewars-decomp/",
+              "source_id": "p/ragewars-decomp",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "decomp",
+              "platform": "N64",
+              "last_activity": null
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Turok: Rage Wars",
+          "platform": "N64",
+          "type": "decomp",
+          "project": "Turok: Rage Wars decompilation",
+          "project_url": "https://www.recompsoftware.com/p/ragewars-decomp/",
+          "status": "in-progress",
+          "progress": 53.14,
+          "made": "Not stated",
+          "stars": 3,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 3,
+      "types": [
+        "decomp",
+        "port",
+        "recomp"
+      ],
+      "statuses": [
+        "in-progress",
+        "released",
+        "unknown"
+      ],
+      "sources": [
+        "recomp-software-decomp",
+        "recomp-software-recomp",
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-17",
+      "best_status": "released",
+      "has_conflict": false
+    },
     {
       "id": "zero-k--unknown",
       "title": "Zero-K",
@@ -14183,8 +14295,104 @@
       "has_conflict": false
     },
     {
-      "id": "back-to-the-future-1989--nes",
-      "title": "Back to the Future (1989)",
+      "id": "azure-dreams-1997--ps1",
+      "title": "Azure Dreams (1997)",
+      "platform": "PS1",
+      "projects": [
+        {
+          "id": "repo-thingstuffs-azure-dreams-decomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/azure-dreams-ps1",
+              "source_id": "azure-dreams-thingstuffs",
+              "claimed": false,
+              "status": "unknown",
+              "type": "decomp",
+              "platform": "PS1",
+              "last_activity": "2026-12-16"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Azure Dreams (1997)",
+          "platform": "PS1",
+          "type": "decomp",
+          "project": "thingstuffs/azure-dreams-decomp",
+          "project_url": "https://github.com/thingstuffs/azure-dreams-decomp",
+          "repo": "thingstuffs/azure-dreams-decomp",
+          "last_activity": "2026-12-16",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-16",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "awesome-reverse-engineered-game-decompilations-reimplementations--unknown",
+      "title": "Awesome Reverse-Engineered: Game Decompilations & Reimplementations",
+      "platform": "Unknown",
+      "projects": [
+        {
+          "id": "repo-alexgaoth-awesome-reverse-engineered",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "alexgaoth-awesome-reverse-engineered",
+              "claimed": false,
+              "status": "released",
+              "type": "port",
+              "platform": "Unknown",
+              "last_activity": "2026-12-16"
+            }
+          ],
+          "embedded_sources": [
+            "awesome-game-remakes"
+          ],
+          "game": "Awesome Reverse-Engineered: Game Decompilations & Reimplementations",
+          "type": "port",
+          "project": "awesome-reverse-engineered",
+          "project_url": "https://github.com/alexgaoth/awesome-reverse-engineered",
+          "repo": "alexgaoth/awesome-reverse-engineered",
+          "status": "released",
+          "last_activity": "2026-12-16",
+          "release": "digest-2026-12-15",
+          "stars": 1889,
+          "conflicts": {},
+          "platform": "Unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "port"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games"
+      ],
+      "last_activity": "2026-12-16",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "attack-of-the-killer-tomatoes-1991--nes",
+      "title": "Attack of the Killer Tomatoes (1991)",
       "platform": "NES",
       "projects": [
         {
@@ -14539,22 +14747,12 @@
               "type": "decomp",
               "platform": "NES",
               "last_activity": "2026-12-16"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/back-to-the-future-nes",
-              "source_id": "back-to-the-future-weisserw",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "NES",
-              "last_activity": "2026-12-16"
             }
           ],
           "embedded_sources": [
             "recomp.fyi"
           ],
-          "game": "Back to the Future (1989)",
+          "game": "Attack of the Killer Tomatoes (1991)",
           "platform": "NES",
           "type": "decomp",
           "project": "weisserw/romatlas",
@@ -14581,102 +14779,6 @@
       ],
       "last_activity": "2026-12-16",
       "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "azure-dreams-1997--ps1",
-      "title": "Azure Dreams (1997)",
-      "platform": "PS1",
-      "projects": [
-        {
-          "id": "repo-thingstuffs-azure-dreams-decomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/azure-dreams-ps1",
-              "source_id": "azure-dreams-thingstuffs",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "PS1",
-              "last_activity": "2026-12-16"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Azure Dreams (1997)",
-          "platform": "PS1",
-          "type": "decomp",
-          "project": "thingstuffs/azure-dreams-decomp",
-          "project_url": "https://github.com/thingstuffs/azure-dreams-decomp",
-          "repo": "thingstuffs/azure-dreams-decomp",
-          "last_activity": "2026-12-16",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-16",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
-      "id": "awesome-reverse-engineered-game-decompilations-reimplementations--unknown",
-      "title": "Awesome Reverse-Engineered: Game Decompilations & Reimplementations",
-      "platform": "Unknown",
-      "projects": [
-        {
-          "id": "repo-alexgaoth-awesome-reverse-engineered",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "alexgaoth-awesome-reverse-engineered",
-              "claimed": false,
-              "status": "released",
-              "type": "port",
-              "platform": "Unknown",
-              "last_activity": "2026-12-16"
-            }
-          ],
-          "embedded_sources": [
-            "awesome-game-remakes"
-          ],
-          "game": "Awesome Reverse-Engineered: Game Decompilations & Reimplementations",
-          "type": "port",
-          "project": "awesome-reverse-engineered",
-          "project_url": "https://github.com/alexgaoth/awesome-reverse-engineered",
-          "repo": "alexgaoth/awesome-reverse-engineered",
-          "status": "released",
-          "last_activity": "2026-12-16",
-          "release": "digest-2026-12-15",
-          "stars": 1889,
-          "conflicts": {},
-          "platform": "Unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "port"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "awesome-decomp-games"
-      ],
-      "last_activity": "2026-12-16",
-      "best_status": "released",
       "has_conflict": false
     },
     {
@@ -53011,84 +53113,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-12-11",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "turok-rage-wars--n64",
-      "title": "Turok: Rage Wars",
-      "platform": "N64",
-      "projects": [
-        {
-          "id": "sig-turok-rage-wars-paxdino-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/paxdino/",
-              "source_id": "p/paxdino",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "N64",
-              "last_activity": "2026-12-11"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Turok: Rage Wars",
-          "platform": "N64",
-          "type": "recomp",
-          "project": "PaxDino",
-          "project_url": "https://www.recompsoftware.com/p/paxdino/",
-          "status": "released",
-          "last_activity": "2026-12-11",
-          "release": "v0.1.10Dec",
-          "made": "Not stated",
-          "stars": 22,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-turok-rage-wars-turok-rage-wars-decompilation-decomp",
-          "evidence": [
-            {
-              "source": "recomp-software-decomp",
-              "source_url": "https://www.recompsoftware.com/p/ragewars-decomp/",
-              "source_id": "p/ragewars-decomp",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": null
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Turok: Rage Wars",
-          "platform": "N64",
-          "type": "decomp",
-          "project": "Turok: Rage Wars decompilation",
-          "project_url": "https://www.recompsoftware.com/p/ragewars-decomp/",
-          "status": "in-progress",
-          "progress": 53.14,
-          "made": "Not stated",
-          "stars": 3,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 2,
-      "types": [
-        "decomp",
-        "recomp"
-      ],
-      "statuses": [
-        "in-progress",
-        "released"
-      ],
-      "sources": [
-        "recomp-software-decomp",
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-11",
       "best_status": "released",
