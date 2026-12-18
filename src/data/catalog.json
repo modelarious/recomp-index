@@ -1,6 +1,6 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-17T16:00:19.953303+00:00",
+  "generated_at": "2026-12-18T01:00:37.241349+00:00",
   "summary": {
     "games": 4328,
     "projects": 4803,
@@ -419,11 +419,11 @@
       ],
       [
         "in-progress",
-        1579
+        1578
       ],
       [
         "paused",
-        525
+        526
       ],
       [
         "complete",
@@ -213990,7 +213990,7 @@
               "source_url": "https://www.recompsoftware.com/p/smas-disassembly/",
               "source_id": "p/smas-disassembly",
               "claimed": false,
-              "status": "in-progress",
+              "status": "paused",
               "type": "decomp",
               "platform": "SNES",
               "last_activity": null
@@ -214002,7 +214002,7 @@
           "type": "decomp",
           "project": "Super Mario All-Stars disassembly",
           "project_url": "https://www.recompsoftware.com/p/smas-disassembly/",
-          "status": "in-progress",
+          "status": "paused",
           "made": "Human-led",
           "stars": 38,
           "conflicts": {},
@@ -214014,13 +214014,13 @@
         "decomp"
       ],
       "statuses": [
-        "in-progress"
+        "paused"
       ],
       "sources": [
         "recomp-software-decomp"
       ],
       "last_activity": null,
-      "best_status": "in-progress",
+      "best_status": "paused",
       "has_conflict": false
     },
     {
