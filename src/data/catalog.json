@@ -1,9 +1,9 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-20T13:02:17.291877+00:00",
+  "generated_at": "2026-12-21T04:02:40.279181+00:00",
   "summary": {
-    "games": 4294,
-    "projects": 4775,
+    "games": 4295,
+    "projects": 4776,
     "source_records": 4841,
     "platforms": 90,
     "sources": 4,
@@ -143,7 +143,7 @@
       ],
       [
         "3DS",
-        29
+        30
       ],
       [
         "Nintendo Switch 2",
@@ -397,7 +397,7 @@
     "types": [
       [
         "recomp",
-        1993
+        1994
       ],
       [
         "decomp",
@@ -415,7 +415,7 @@
     "statuses": [
       [
         "released",
-        2471
+        2472
       ],
       [
         "in-progress",
@@ -440,6 +440,56 @@
     ]
   },
   "games": [
+    {
+      "id": "the-legend-of-zelda-a-link-between-worlds--3ds",
+      "title": "The Legend of Zelda: A Link Between Worlds",
+      "platform": "3DS",
+      "projects": [
+        {
+          "id": "repo-starboard-nx-albw-switch",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/the-legend-of-zelda-a-link-between-worlds-3ds-2",
+              "source_id": "the-legend-of-zelda-a-link-between-world-starboard-nx",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "3DS",
+              "last_activity": "2026-12-21"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "The Legend of Zelda: A Link Between Worlds",
+          "platform": "3DS",
+          "type": "recomp",
+          "project": "albw-switch",
+          "project_url": "https://github.com/starboard-nx/albw-switch",
+          "repo": "starboard-nx/albw-switch",
+          "status": "released",
+          "last_activity": "2026-12-21",
+          "release": "v0.1.0",
+          "toolchain": "Starboard-recomp",
+          "targets": [
+            "Switch"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-21",
+      "best_status": "released",
+      "has_conflict": false
+    },
     {
       "id": "zero-k--unknown",
       "title": "Zero-K",
@@ -11427,8 +11477,8 @@
       "has_conflict": false
     },
     {
-      "id": "bad-news-baseball-1989--nes",
-      "title": "Bad News Baseball (1989)",
+      "id": "bad-dudes-1988--nes",
+      "title": "Bad Dudes (1988)",
       "platform": "NES",
       "projects": [
         {
@@ -11803,20 +11853,10 @@
               "type": "decomp",
               "platform": "NES",
               "last_activity": "2026-12-20"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/bad-news-baseball-nes",
-              "source_id": "bad-news-baseball-weisserw",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "NES",
-              "last_activity": "2026-12-20"
             }
           ],
           "embedded_sources": [],
-          "game": "Bad News Baseball (1989)",
+          "game": "Bad Dudes (1988)",
           "platform": "NES",
           "type": "decomp",
           "project": "weisserw/romatlas",
