@@ -1,9 +1,9 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-22T01:03:18.154726+00:00",
+  "generated_at": "2026-12-22T07:03:27.937329+00:00",
   "summary": {
-    "games": 4288,
-    "projects": 4763,
+    "games": 4289,
+    "projects": 4764,
     "source_records": 4827,
     "platforms": 90,
     "sources": 4,
@@ -39,7 +39,7 @@
       ],
       [
         "Xbox 360",
-        500
+        501
       ],
       [
         "N64",
@@ -47,11 +47,11 @@
       ],
       [
         "PS1",
-        338
+        337
       ],
       [
         "PS2",
-        318
+        319
       ],
       [
         "GameCube",
@@ -87,7 +87,7 @@
       ],
       [
         "NES",
-        103
+        104
       ],
       [
         "SNES",
@@ -143,7 +143,7 @@
       ],
       [
         "3DS",
-        30
+        29
       ],
       [
         "Nintendo Switch 2",
@@ -401,11 +401,11 @@
       ],
       [
         "decomp",
-        1881
+        1880
       ],
       [
         "port",
-        868
+        870
       ],
       [
         "tool",
@@ -431,7 +431,7 @@
       ],
       [
         "unknown",
-        65
+        66
       ],
       [
         "exploring",
@@ -725,6 +725,55 @@
       ],
       "last_activity": "2026-12-22",
       "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "baby-maker-extreme--xbox-360",
+      "title": "Baby Maker Extreme",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "repo-antair267-baby-maker-extreme-native",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/baby-maker-extreme-xbox-360",
+              "source_id": "baby-maker-extreme-antair267",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "port",
+              "platform": "Xbox 360",
+              "last_activity": "2026-12-22"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Baby Maker Extreme",
+          "platform": "Xbox 360",
+          "type": "port",
+          "project": "Baby Maker Extreme, native",
+          "project_url": "https://github.com/AntAir267/baby-maker-extreme-native",
+          "repo": "AntAir267/baby-maker-extreme-native",
+          "status": "in-progress",
+          "last_activity": "2026-12-22",
+          "toolchain": "Sdl3",
+          "targets": [
+            "Linux"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "port"
+      ],
+      "statuses": [
+        "in-progress"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-22",
+      "best_status": "in-progress",
       "has_conflict": false
     },
     {
@@ -15652,8 +15701,176 @@
       "has_conflict": false
     },
     {
-      "id": "anticipation-1988--nes",
-      "title": "Anticipation (1988)",
+      "id": "animal-crossing-new-leaf-welcome-amiibo--3ds",
+      "title": "Animal Crossing: New Leaf - Welcome amiibo",
+      "platform": "3DS",
+      "projects": [
+        {
+          "id": "repo-redshyguy-acnl-decomp",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "redshyguy-acnl-decomp",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "decomp",
+              "platform": "3DS",
+              "last_activity": "2026-12-21"
+            }
+          ],
+          "embedded_sources": [
+            "recomp.fyi",
+            "unbaked"
+          ],
+          "game": "Animal Crossing: New Leaf - Welcome amiibo",
+          "platform": "3DS",
+          "type": "decomp",
+          "project": "acnl-decomp",
+          "project_url": "https://github.com/RedShyGuy/acnl-decomp",
+          "repo": "RedShyGuy/acnl-decomp",
+          "status": "in-progress",
+          "last_activity": "2026-12-21",
+          "stars": 23,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "in-progress"
+      ],
+      "sources": [
+        "awesome-decomp-games"
+      ],
+      "last_activity": "2026-12-21",
+      "best_status": "in-progress",
+      "has_conflict": false
+    },
+    {
+      "id": "americas-launcher--xsx",
+      "title": "Americas Launcher",
+      "platform": "xsx",
+      "projects": [
+        {
+          "id": "repo-isaac-btw-americaslauncher",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "isaac-btw-americaslauncher",
+              "claimed": false,
+              "status": "released",
+              "type": "tool",
+              "platform": "xsx",
+              "last_activity": "2026-12-21"
+            }
+          ],
+          "embedded_sources": [
+            "quiver"
+          ],
+          "game": "Americas Launcher",
+          "platform": "xsx",
+          "type": "tool",
+          "project": "AmericasLauncher",
+          "project_url": "https://github.com/isaac-btw/AmericasLauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "status": "released",
+          "last_activity": "2026-12-21",
+          "release": "v3.5.3",
+          "made": "AI-flagged",
+          "stars": 3618,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "tool"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games"
+      ],
+      "last_activity": "2026-12-21",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "alundra-1997--ps1",
+      "title": "Alundra (1997)",
+      "platform": "PS1",
+      "projects": [
+        {
+          "id": "repo-alexbeavs-ps1-ports-alundra-recomp",
+          "evidence": [
+            {
+              "source": "awesome-decomp-games",
+              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
+              "source_id": "alexbeavs-ps1-ports-alundra-recomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PS1",
+              "last_activity": "2026-12-21"
+            },
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/alundra-ps1",
+              "source_id": "alundra-alexbeavs-ps1-ports",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "PS1",
+              "last_activity": "2026-12-21"
+            }
+          ],
+          "embedded_sources": [
+            "recomp.fyi",
+            "unbaked"
+          ],
+          "game": "Alundra (1997)",
+          "platform": "PS1",
+          "type": "recomp",
+          "project": "alexbeavs-ps1-ports/alundra-recomp",
+          "project_url": "https://github.com/alexbeavs-ps1-ports/alundra-recomp",
+          "repo": "alexbeavs-ps1-ports/alundra-recomp",
+          "status": "released",
+          "last_activity": "2026-12-21",
+          "release": "v0.3.9",
+          "stars": 19,
+          "toolchain": "Psxrecomp",
+          "targets": [
+            "Windows",
+            "Linux",
+            "macOS"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "awesome-decomp-games",
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-21",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "alpha-mission-1986--nes",
+      "title": "Alpha Mission (1986)",
       "platform": "NES",
       "projects": [
         {
@@ -15898,42 +16115,12 @@
               "type": "decomp",
               "platform": "NES",
               "last_activity": "2026-12-21"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/amagon-nes",
-              "source_id": "amagon-weisserw",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "NES",
-              "last_activity": "2026-12-21"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/american-gladiators-nes",
-              "source_id": "american-gladiators-weisserw",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "NES",
-              "last_activity": "2026-12-21"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/anticipation-nes",
-              "source_id": "anticipation-weisserw",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "NES",
-              "last_activity": "2026-12-21"
             }
           ],
           "embedded_sources": [
             "recomp.fyi"
           ],
-          "game": "Anticipation (1988)",
+          "game": "Alpha Mission (1986)",
           "platform": "NES",
           "type": "decomp",
           "project": "weisserw/romatlas",
@@ -15960,284 +16147,6 @@
       ],
       "last_activity": "2026-12-21",
       "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "animal-crossing-new-leaf-welcome-amiibo-2012--3ds",
-      "title": "Animal Crossing: New Leaf - Welcome amiibo (2012)",
-      "platform": "3DS",
-      "projects": [
-        {
-          "id": "repo-redshyguy-acnl-decomp",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "redshyguy-acnl-decomp",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "3DS",
-              "last_activity": "2026-12-21"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/animal-crossing-new-leaf-3ds",
-              "source_id": "animal-crossing-new-leaf-welcome-amiibo-",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "3DS",
-              "last_activity": "2026-12-21"
-            }
-          ],
-          "embedded_sources": [
-            "recomp.fyi",
-            "unbaked"
-          ],
-          "game": "Animal Crossing: New Leaf - Welcome amiibo (2012)",
-          "platform": "3DS",
-          "type": "decomp",
-          "project": "RedShyGuy/acnl-decomp",
-          "project_url": "https://github.com/RedShyGuy/acnl-decomp",
-          "repo": "RedShyGuy/acnl-decomp",
-          "status": "in-progress",
-          "last_activity": "2026-12-21",
-          "stars": 23,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "in-progress"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-21",
-      "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "animal-crossing-new-leaf-2012--3ds",
-      "title": "Animal Crossing: New Leaf (2012)",
-      "platform": "3DS",
-      "projects": [
-        {
-          "id": "repo-algebramaniacabc-acnlwa-decomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/animal-crossing-new-leaf-3ds",
-              "source_id": "animal-crossing-new-leaf-algebramaniacab",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "3DS",
-              "last_activity": "2026-12-21"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Animal Crossing: New Leaf (2012)",
-          "platform": "3DS",
-          "type": "decomp",
-          "project": "acnlwa-decomp",
-          "project_url": "https://github.com/AlgebraManiacABC/acnlwa-decomp",
-          "repo": "AlgebraManiacABC/acnlwa-decomp",
-          "status": "in-progress",
-          "last_activity": "2026-12-21",
-          "toolchain": "3dsd",
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "in-progress"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-21",
-      "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "americas-launcher--xsx",
-      "title": "Americas Launcher",
-      "platform": "xsx",
-      "projects": [
-        {
-          "id": "repo-isaac-btw-americaslauncher",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "isaac-btw-americaslauncher",
-              "claimed": false,
-              "status": "released",
-              "type": "tool",
-              "platform": "xsx",
-              "last_activity": "2026-12-21"
-            }
-          ],
-          "embedded_sources": [
-            "quiver"
-          ],
-          "game": "Americas Launcher",
-          "platform": "xsx",
-          "type": "tool",
-          "project": "AmericasLauncher",
-          "project_url": "https://github.com/isaac-btw/AmericasLauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "status": "released",
-          "last_activity": "2026-12-21",
-          "release": "v3.5.3",
-          "made": "AI-flagged",
-          "stars": 3618,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "tool"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "awesome-decomp-games"
-      ],
-      "last_activity": "2026-12-21",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "alundra-2-1999--ps1",
-      "title": "Alundra 2 (1999)",
-      "platform": "PS1",
-      "projects": [
-        {
-          "id": "repo-alexbeavs-ps1-ports-alundra-2-recomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/alundra-2-ps1",
-              "source_id": "alundra-2-alexbeavs-ps1-ports",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "PS1",
-              "last_activity": "2026-12-21"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Alundra 2 (1999)",
-          "platform": "PS1",
-          "type": "recomp",
-          "project": "alexbeavs-ps1-ports/alundra-2-recomp",
-          "project_url": "https://github.com/alexbeavs-ps1-ports/alundra-2-recomp",
-          "repo": "alexbeavs-ps1-ports/alundra-2-recomp",
-          "last_activity": "2026-12-21",
-          "release": "v0.1.1",
-          "toolchain": "Psxrecomp",
-          "targets": [
-            "Windows",
-            "Linux",
-            "macOS"
-          ],
-          "conflicts": {},
-          "status": "unknown"
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-21",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
-      "id": "alundra-1997--ps1",
-      "title": "Alundra (1997)",
-      "platform": "PS1",
-      "projects": [
-        {
-          "id": "repo-alexbeavs-ps1-ports-alundra-recomp",
-          "evidence": [
-            {
-              "source": "awesome-decomp-games",
-              "source_url": "https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/data/games.json",
-              "source_id": "alexbeavs-ps1-ports-alundra-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PS1",
-              "last_activity": "2026-12-21"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/alundra-ps1",
-              "source_id": "alundra-alexbeavs-ps1-ports",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "PS1",
-              "last_activity": "2026-12-21"
-            }
-          ],
-          "embedded_sources": [
-            "recomp.fyi",
-            "unbaked"
-          ],
-          "game": "Alundra (1997)",
-          "platform": "PS1",
-          "type": "recomp",
-          "project": "alexbeavs-ps1-ports/alundra-recomp",
-          "project_url": "https://github.com/alexbeavs-ps1-ports/alundra-recomp",
-          "repo": "alexbeavs-ps1-ports/alundra-recomp",
-          "status": "released",
-          "last_activity": "2026-12-21",
-          "release": "v0.3.9",
-          "stars": 19,
-          "toolchain": "Psxrecomp",
-          "targets": [
-            "Windows",
-            "Linux",
-            "macOS"
-          ],
-          "conflicts": {}
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-21",
-      "best_status": "released",
       "has_conflict": false
     },
     {
@@ -16914,6 +16823,52 @@
       "has_conflict": false
     },
     {
+      "id": "a-nightmare-on-elm-street--nes",
+      "title": "A Nightmare on Elm Street",
+      "platform": "NES",
+      "projects": [
+        {
+          "id": "repo-fredwurd-nightmareonelmstreetrecomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/a-nightmare-on-elm-street-nes",
+              "source_id": "a-nightmare-on-elm-street-fredwurd",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "NES",
+              "last_activity": "2026-12-21"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "A Nightmare on Elm Street",
+          "platform": "NES",
+          "type": "recomp",
+          "project": "fredwurd/NightmareOnElmStreetRecomp",
+          "project_url": "https://github.com/fredwurd/NightmareOnElmStreetRecomp",
+          "repo": "fredwurd/NightmareOnElmStreetRecomp",
+          "last_activity": "2026-12-21",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-21",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
       "id": "a-link-between-worlds-2013--3ds",
       "title": "A Link Between Worlds (2013)",
       "platform": "3DS",
@@ -17323,6 +17278,82 @@
       "last_activity": "2026-12-21",
       "best_status": "released",
       "has_conflict": true
+    },
+    {
+      "id": "hack-quarantine--ps2",
+      "title": ".hack//Quarantine",
+      "platform": "PS2",
+      "projects": [
+        {
+          "id": "repo-denoflionsx-aura",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/hack-infection-ps2-2",
+              "source_id": "hack-infection-denoflionsx",
+              "claimed": false,
+              "status": "unknown",
+              "type": "port",
+              "platform": "PS2",
+              "last_activity": "2026-12-21"
+            },
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/hack-mutation-ps2-2",
+              "source_id": "hack-mutation-denoflionsx",
+              "claimed": false,
+              "status": "unknown",
+              "type": "port",
+              "platform": "PS2",
+              "last_activity": "2026-12-21"
+            },
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/hack-outbreak-ps2-2",
+              "source_id": "hack-outbreak-denoflionsx",
+              "claimed": false,
+              "status": "unknown",
+              "type": "port",
+              "platform": "PS2",
+              "last_activity": "2026-12-21"
+            },
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/hack-quarantine-ps2-2",
+              "source_id": "hack-quarantine-denoflionsx",
+              "claimed": false,
+              "status": "unknown",
+              "type": "port",
+              "platform": "PS2",
+              "last_activity": "2026-12-21"
+            }
+          ],
+          "embedded_sources": [],
+          "game": ".hack//Quarantine",
+          "platform": "PS2",
+          "type": "port",
+          "project": "denoflionsx/Aura",
+          "project_url": "https://github.com/denoflionsx/Aura",
+          "repo": "denoflionsx/Aura",
+          "last_activity": "2026-12-21",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "port"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-21",
+      "best_status": "unknown",
+      "has_conflict": false
     },
     {
       "id": "zoo-tycoon-1-engine-zt1-engine--pc-windows",
