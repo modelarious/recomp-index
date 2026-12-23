@@ -1,11 +1,11 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-22T19:03:47.556935+00:00",
+  "generated_at": "2026-12-23T01:03:56.538999+00:00",
   "summary": {
-    "games": 4391,
+    "games": 4390,
     "projects": 4868,
     "source_records": 4908,
-    "platforms": 92,
+    "platforms": 93,
     "sources": 4,
     "conflicted_projects": 14
   },
@@ -35,7 +35,7 @@
     "platforms": [
       [
         "PC (Windows)",
-        795
+        793
       ],
       [
         "Xbox 360",
@@ -43,11 +43,11 @@
       ],
       [
         "N64",
-        358
+        357
       ],
       [
         "PS1",
-        338
+        339
       ],
       [
         "PS2",
@@ -87,7 +87,7 @@
       ],
       [
         "NES",
-        105
+        104
       ],
       [
         "SNES",
@@ -147,7 +147,7 @@
       ],
       [
         "Genesis",
-        30
+        31
       ],
       [
         "Nintendo Switch 2",
@@ -290,6 +290,10 @@
         2
       ],
       [
+        "PC (DOS) / Genesis",
+        2
+      ],
+      [
         "PC-98",
         2
       ],
@@ -405,15 +409,15 @@
     "types": [
       [
         "recomp",
-        2056
+        2058
       ],
       [
         "decomp",
-        1908
+        1907
       ],
       [
         "port",
-        882
+        881
       ],
       [
         "tool",
@@ -423,7 +427,7 @@
     "statuses": [
       [
         "released",
-        2531
+        2533
       ],
       [
         "in-progress",
@@ -439,7 +443,7 @@
       ],
       [
         "unknown",
-        82
+        80
       ],
       [
         "playable",
@@ -448,6 +452,202 @@
     ]
   },
   "games": [
+    {
+      "id": "urban-strike-1994--genesis",
+      "title": "Urban Strike (1994)",
+      "platform": "Genesis",
+      "projects": [
+        {
+          "id": "repo-buyukcaglar-urban-strike",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/urban-strike-genesis",
+              "source_id": "urban-strike-buyukcaglar-2",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Genesis",
+              "last_activity": "2026-12-23"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Urban Strike (1994)",
+          "platform": "Genesis",
+          "type": "recomp",
+          "project": "Urban Strike 64bit",
+          "project_url": "https://github.com/Buyukcaglar/urban-strike",
+          "repo": "Buyukcaglar/urban-strike",
+          "status": "released",
+          "last_activity": "2026-12-23",
+          "release": "v1.0",
+          "targets": [
+            "Windows"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-23",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "jungle-strike-1993--pc-dos-genesis",
+      "title": "Jungle Strike (1993)",
+      "platform": "PC (DOS) / Genesis",
+      "projects": [
+        {
+          "id": "repo-buyukcaglar-jungle-strike",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/jungle-strike-genesis",
+              "source_id": "jungle-strike-buyukcaglar-2",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PC (DOS) / Genesis",
+              "last_activity": "2026-12-23"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Jungle Strike (1993)",
+          "platform": "PC (DOS) / Genesis",
+          "type": "recomp",
+          "project": "Jungle Strike 64bit",
+          "project_url": "https://github.com/Buyukcaglar/jungle-strike",
+          "repo": "Buyukcaglar/jungle-strike",
+          "status": "released",
+          "last_activity": "2026-12-23",
+          "release": "v1.0",
+          "targets": [
+            "Windows"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-23",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "desert-strike-return-to-the-gulf-1992--pc-dos-genesis",
+      "title": "Desert Strike: Return to the Gulf (1992)",
+      "platform": "PC (DOS) / Genesis",
+      "projects": [
+        {
+          "id": "repo-buyukcaglar-desert-strike",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/desert-strike-genesis",
+              "source_id": "desert-strike-return-to-the-gulf-buyukcaglar-2",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PC (DOS) / Genesis",
+              "last_activity": "2026-12-23"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Desert Strike: Return to the Gulf (1992)",
+          "platform": "PC (DOS) / Genesis",
+          "type": "recomp",
+          "project": "Desert Strike 64bit",
+          "project_url": "https://github.com/Buyukcaglar/desert-strike",
+          "repo": "Buyukcaglar/desert-strike",
+          "status": "released",
+          "last_activity": "2026-12-23",
+          "release": "v1.0",
+          "targets": [
+            "Windows"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-23",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "battletech-a-game-of-armored-combat--genesis",
+      "title": "BattleTech: A Game of Armored Combat",
+      "platform": "Genesis",
+      "projects": [
+        {
+          "id": "repo-buyukcaglar-battletech",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/battletech-a-game-of-armored-combat-genesis-q6804434",
+              "source_id": "battletech-a-game-of-armored-combat-buyukcaglar-2",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Genesis",
+              "last_activity": "2026-12-23"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "BattleTech: A Game of Armored Combat",
+          "platform": "Genesis",
+          "type": "recomp",
+          "project": "BattleTech 64bit",
+          "project_url": "https://github.com/Buyukcaglar/battletech",
+          "repo": "Buyukcaglar/battletech",
+          "status": "released",
+          "last_activity": "2026-12-23",
+          "release": "v1.0",
+          "targets": [
+            "Windows"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-23",
+      "best_status": "released",
+      "has_conflict": false
+    },
     {
       "id": "zero-k--unknown",
       "title": "Zero-K",
@@ -13985,58 +14185,6 @@
       "has_conflict": false
     },
     {
-      "id": "bear-in-the-big-blue-house-bear-s-sense-of-adventure-1999--pc-windows",
-      "title": "Bear in the Big Blue House: Bear's Sense of Adventure (1999)",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "repo-nostalgiarealm-bear-in-the-big-blue-house-bears-sense-of-adventure",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/bear-in-the-big-blue-house-bears-sense-of-adventure-pc-windows",
-              "source_id": "bear-in-the-big-blue-house-bear-s-sense-",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-22"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Bear in the Big Blue House: Bear's Sense of Adventure (1999)",
-          "platform": "PC (Windows)",
-          "type": "recomp",
-          "project": "NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure",
-          "project_url": "https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure",
-          "repo": "NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure",
-          "status": "released",
-          "last_activity": "2026-12-22",
-          "release": "v1.0.4",
-          "targets": [
-            "Browser",
-            "Windows",
-            "Linux",
-            "macOS"
-          ],
-          "conflicts": {}
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-22",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "bayonetta-2-moon-river--switch",
       "title": "Bayonetta 2 (Moon River)",
       "platform": "Switch",
@@ -14086,200 +14234,6 @@
       ],
       "last_activity": "2026-12-22",
       "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "battletoads-double-dragon-1993--nes",
-      "title": "Battletoads & Double Dragon (1993)",
-      "platform": "NES",
-      "projects": [
-        {
-          "id": "repo-ablindingnight-btdd-port",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/battletoads-and-double-dragon-nes",
-              "source_id": "battletoads-double-dragon-ablindingnight",
-              "claimed": false,
-              "status": "released",
-              "type": "port",
-              "platform": "NES",
-              "last_activity": "2026-12-22"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Battletoads & Double Dragon (1993)",
-          "platform": "NES",
-          "type": "port",
-          "project": "Pond to Pavement",
-          "project_url": "https://github.com/ablindingnight/btdd-port",
-          "repo": "ablindingnight/btdd-port",
-          "status": "released",
-          "last_activity": "2026-12-22",
-          "release": "v0.2.0",
-          "toolchain": "Own (m15 native c11 source port, Cmake)",
-          "targets": [
-            "Windows",
-            "Linux",
-            "macOS"
-          ],
-          "conflicts": {}
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "port"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-22",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "battletech-a-game-of-armored-combat--genesis",
-      "title": "BattleTech: A Game of Armored Combat",
-      "platform": "Genesis",
-      "projects": [
-        {
-          "id": "repo-buyukcaglar-strike-series",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/battletech-a-game-of-armored-combat-genesis",
-              "source_id": "battletech-a-game-of-armored-combat-buyukcaglar",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "Genesis",
-              "last_activity": "2026-12-22"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "BattleTech: A Game of Armored Combat",
-          "platform": "Genesis",
-          "type": "recomp",
-          "project": "Buyukcaglar/strike-series",
-          "project_url": "https://github.com/Buyukcaglar/strike-series",
-          "repo": "Buyukcaglar/strike-series",
-          "last_activity": "2026-12-22",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-22",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
-      "id": "battletanx-1998--n64",
-      "title": "BattleTanx (1998)",
-      "platform": "N64",
-      "projects": [
-        {
-          "id": "repo-moattic-battletanxdecomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/battletanx-n64",
-              "source_id": "battletanx-melalawi",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "N64",
-              "last_activity": "2026-12-22"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "BattleTanx (1998)",
-          "platform": "N64",
-          "type": "decomp",
-          "project": "BattleTanxDecomp",
-          "project_url": "https://github.com/MoAttic/BattleTanxDecomp",
-          "repo": "MoAttic/BattleTanxDecomp",
-          "status": "in-progress",
-          "last_activity": "2026-12-22",
-          "toolchain": "Cakeunbakeframework",
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "in-progress"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-22",
-      "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "battlefield-2-2005--pc-windows",
-      "title": "Battlefield 2 (2005)",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "repo-maplerecompile-rebf2",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/battlefield-2-pc-windows",
-              "source_id": "battlefield-2-maplerecompile",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-22"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Battlefield 2 (2005)",
-          "platform": "PC (Windows)",
-          "type": "recomp",
-          "project": "MapleRecompile/ReBF2",
-          "project_url": "https://github.com/MapleRecompile/ReBF2",
-          "repo": "MapleRecompile/ReBF2",
-          "last_activity": "2026-12-22",
-          "release": "build-123-1",
-          "targets": [
-            "Browser"
-          ],
-          "conflicts": {},
-          "status": "unknown"
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-22",
-      "best_status": "unknown",
       "has_conflict": false
     },
     {
@@ -16163,9 +16117,40 @@
             "Linux"
           ],
           "conflicts": {}
+        },
+        {
+          "id": "repo-nekiklokan-bugslife-recomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/a-bugs-life-ps1",
+              "source_id": "a-bug-s-life-nekiklokan",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "recomp",
+              "platform": "PS1",
+              "last_activity": "2026-12-22"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "A Bug's Life (1998)",
+          "platform": "PS1",
+          "type": "recomp",
+          "project": "A Bug's Life Recompiled",
+          "project_url": "https://github.com/nekiklokan/bugslife-recomp",
+          "repo": "nekiklokan/bugslife-recomp",
+          "status": "in-progress",
+          "last_activity": "2026-12-22",
+          "release": "v0.5.0-alpha",
+          "toolchain": "Psxrecomp",
+          "targets": [
+            "Windows",
+            "Linux"
+          ],
+          "conflicts": {}
         }
       ],
-      "project_count": 1,
+      "project_count": 2,
       "types": [
         "recomp"
       ],
