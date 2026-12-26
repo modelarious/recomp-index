@@ -1,10 +1,10 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-25T16:05:50.265113+00:00",
+  "generated_at": "2026-12-26T04:06:14.512051+00:00",
   "summary": {
-    "games": 4432,
-    "projects": 4917,
-    "source_records": 4982,
+    "games": 4434,
+    "projects": 4918,
+    "source_records": 4983,
     "platforms": 91,
     "sources": 4,
     "conflicted_projects": 15
@@ -23,7 +23,7 @@
     {
       "id": "recomp-software-recomp",
       "url": "https://www.recompsoftware.com/recompiled-games-list/",
-      "records": 638
+      "records": 639
     },
     {
       "id": "recomp-software-decomp",
@@ -39,7 +39,7 @@
       ],
       [
         "Xbox 360",
-        522
+        521
       ],
       [
         "N64",
@@ -51,7 +51,7 @@
       ],
       [
         "PS1",
-        341
+        342
       ],
       [
         "Unknown",
@@ -67,7 +67,7 @@
       ],
       [
         "Xbox",
-        149
+        150
       ],
       [
         "Wii",
@@ -401,7 +401,7 @@
     "types": [
       [
         "recomp",
-        2116
+        2117
       ],
       [
         "decomp",
@@ -419,7 +419,7 @@
     "statuses": [
       [
         "released",
-        2580
+        2581
       ],
       [
         "in-progress",
@@ -9991,7 +9991,7 @@
           "last_activity": "2026-12-25",
           "release": "port-test-android-2026-12-25bDec",
           "progress": 100.0,
-          "made": "Not stated",
+          "made": "AI-assisted",
           "stars": 221,
           "conflicts": {},
           "targets": []
@@ -26873,6 +26873,53 @@
       "has_conflict": false
     },
     {
+      "id": "gekido-urban-fighters-and-gekido-advance-kintaro-s-revenge--ps1",
+      "title": "Gekido: Urban Fighters and Gekido Advance: Kintaro's Revenge",
+      "platform": "PS1",
+      "projects": [
+        {
+          "id": "sig-gekido-urban-fighters-and-gekido-advance-kintaro-s-revenge-gekido-collection-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/gekido-collection/",
+              "source_id": "p/gekido-collection",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PS1",
+              "last_activity": "2026-12-24"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Gekido: Urban Fighters and Gekido Advance: Kintaro's Revenge",
+          "platform": "PS1",
+          "type": "recomp",
+          "project": "Gekido Collection",
+          "project_url": "https://www.recompsoftware.com/p/gekido-collection/",
+          "status": "released",
+          "last_activity": "2026-12-24",
+          "release": "v1.0.2Dec",
+          "made": "AI-assisted",
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-12-24",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
       "id": "freeorion--pc-windows",
       "title": "freeorion",
       "platform": "PC (Windows)",
@@ -42263,6 +42310,53 @@
       "has_conflict": false
     },
     {
+      "id": "unreal-championship-2-the-liandri-conflict--xbox",
+      "title": "Unreal Championship 2: The Liandri Conflict",
+      "platform": "Xbox",
+      "projects": [
+        {
+          "id": "sig-unreal-championship-2-the-liandri-conflict-swords-to-a-gunfight-2-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/swords-to-a-gunfight-2/",
+              "source_id": "p/swords-to-a-gunfight-2",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox",
+              "last_activity": "2026-12-22"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Unreal Championship 2: The Liandri Conflict",
+          "platform": "Xbox",
+          "type": "recomp",
+          "project": "Swords to a Gunfight 2",
+          "project_url": "https://www.recompsoftware.com/p/swords-to-a-gunfight-2/",
+          "status": "released",
+          "last_activity": "2026-12-22",
+          "release": "v0.9.1-betaDec",
+          "made": "AI-assisted",
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
+      ],
+      "last_activity": "2026-12-22",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
       "id": "ultima-underworld-i-and-ii--pc-dos",
       "title": "Ultima Underworld I and II",
       "platform": "PC (DOS)",
@@ -44828,110 +44922,6 @@
       ],
       "sources": [
         "awesome-decomp-games"
-      ],
-      "last_activity": "2026-12-22",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "ninja-gaiden-ii--xbox-360",
-      "title": "Ninja Gaiden II",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "sig-ninja-gaiden-ii-ninja-gaiden-ii-recompiled-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/ng2recomp/",
-              "source_id": "p/ng2recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-22"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Ninja Gaiden II",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "Ninja Gaiden II Recompiled",
-          "project_url": "https://www.recompsoftware.com/p/ng2recomp/",
-          "status": "released",
-          "last_activity": "2026-12-22",
-          "release": "v0.9.15Dec",
-          "made": "AI-assisted",
-          "stars": 441,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-ninja-gaiden-ii-izunarecomp-the-izuna-project-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/izunarecomp/",
-              "source_id": "p/izunarecomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-16"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Ninja Gaiden II",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "IzunaRecomp — The Izuna Project",
-          "project_url": "https://www.recompsoftware.com/p/izunarecomp/",
-          "status": "released",
-          "last_activity": "2026-11-16",
-          "release": "v0.2.2.1Nov",
-          "made": "AI-generated",
-          "stars": 91,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-ninja-gaiden-ii-openng2-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/openng2/",
-              "source_id": "p/openng2",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-11-05"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Ninja Gaiden II",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "openNG2",
-          "project_url": "https://www.recompsoftware.com/p/openng2/",
-          "status": "released",
-          "last_activity": "2026-11-05",
-          "release": "v1.1.0Nov",
-          "made": "AI-assisted",
-          "stars": 34,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 3,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-22",
       "best_status": "released",
@@ -121731,6 +121721,82 @@
       ],
       "sources": [
         "awesome-decomp-games"
+      ],
+      "last_activity": "2026-11-16",
+      "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "ninja-gaiden-ii--xbox-360",
+      "title": "Ninja Gaiden II",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "sig-ninja-gaiden-ii-izunarecomp-the-izuna-project-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/izunarecomp/",
+              "source_id": "p/izunarecomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-16"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Ninja Gaiden II",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "IzunaRecomp — The Izuna Project",
+          "project_url": "https://www.recompsoftware.com/p/izunarecomp/",
+          "status": "released",
+          "last_activity": "2026-11-16",
+          "release": "v0.2.2.1Nov",
+          "made": "AI-generated",
+          "stars": 91,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-ninja-gaiden-ii-openng2-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/openng2/",
+              "source_id": "p/openng2",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-11-05"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Ninja Gaiden II",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "openNG2",
+          "project_url": "https://www.recompsoftware.com/p/openng2/",
+          "status": "released",
+          "last_activity": "2026-11-05",
+          "release": "v1.1.0Nov",
+          "made": "AI-assisted",
+          "stars": 34,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 2,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-11-16",
       "best_status": "released",
