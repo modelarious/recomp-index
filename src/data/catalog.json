@@ -1,6 +1,6 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-28T16:13:05.588724+00:00",
+  "generated_at": "2026-12-29T07:13:55.830556+00:00",
   "summary": {
     "games": 4439,
     "projects": 4928,
@@ -35,7 +35,7 @@
     "platforms": [
       [
         "PC (Windows)",
-        781
+        782
       ],
       [
         "Xbox 360",
@@ -51,7 +51,7 @@
       ],
       [
         "PS1",
-        342
+        341
       ],
       [
         "Unknown",
@@ -401,7 +401,7 @@
     "types": [
       [
         "recomp",
-        2127
+        2128
       ],
       [
         "decomp",
@@ -409,7 +409,7 @@
       ],
       [
         "port",
-        869
+        868
       ],
       [
         "tool",
@@ -419,7 +419,7 @@
     "statuses": [
       [
         "released",
-        2586
+        2587
       ],
       [
         "in-progress",
@@ -435,7 +435,7 @@
       ],
       [
         "unknown",
-        80
+        79
       ],
       [
         "playable",
@@ -444,6 +444,56 @@
     ]
   },
   "games": [
+    {
+      "id": "math-blaster-ages-69--pc-windows",
+      "title": "Math Blaster Ages 6–9",
+      "platform": "PC (Windows)",
+      "projects": [
+        {
+          "id": "repo-codalilitari-math-blaster-6-9-recomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/math-blaster-ages-6-9-pc-windows",
+              "source_id": "math-blaster-ages-6-9-codalilitari",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-12-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Math Blaster Ages 6–9",
+          "platform": "PC (Windows)",
+          "type": "recomp",
+          "project": "math-blaster-6-9-recomp",
+          "project_url": "https://github.com/CodaLilitari/math-blaster-6-9-recomp",
+          "repo": "CodaLilitari/math-blaster-6-9-recomp",
+          "status": "released",
+          "last_activity": "2026-12-29",
+          "release": "v0.1.0",
+          "toolchain": "Pcrecomp",
+          "targets": [
+            "Windows"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-29",
+      "best_status": "released",
+      "has_conflict": false
+    },
     {
       "id": "zero-k--unknown",
       "title": "Zero-K",
@@ -14112,53 +14162,6 @@
       ],
       "last_activity": "2026-12-28",
       "best_status": "released",
-      "has_conflict": false
-    },
-    {
-      "id": "brigandine-grand-edition-2000--ps1",
-      "title": "Brigandine: Grand Edition (2000)",
-      "platform": "PS1",
-      "projects": [
-        {
-          "id": "repo-tranminator-brigandinege-pc",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/brigandine-grand-edition-ps1",
-              "source_id": "brigandine-grand-edition-tranminator",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "PS1",
-              "last_activity": "2026-12-28"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Brigandine: Grand Edition (2000)",
-          "platform": "PS1",
-          "type": "port",
-          "project": "Tranminator/BrigandineGE-PC",
-          "project_url": "https://github.com/Tranminator/BrigandineGE-PC",
-          "repo": "Tranminator/BrigandineGE-PC",
-          "last_activity": "2026-12-28",
-          "release": "v0.1.0",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "port"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-28",
-      "best_status": "unknown",
       "has_conflict": false
     },
     {
