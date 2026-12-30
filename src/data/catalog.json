@@ -1,6 +1,6 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-29T19:16:10.053347+00:00",
+  "generated_at": "2026-12-30T01:16:35.253209+00:00",
   "summary": {
     "games": 4612,
     "projects": 5106,
@@ -35,7 +35,7 @@
     "platforms": [
       [
         "PC (Windows)",
-        809
+        808
       ],
       [
         "Xbox 360",
@@ -51,7 +51,7 @@
       ],
       [
         "PS1",
-        353
+        354
       ],
       [
         "GameCube",
@@ -405,11 +405,11 @@
     "types": [
       [
         "recomp",
-        2257
+        2258
       ],
       [
         "decomp",
-        1931
+        1930
       ],
       [
         "port",
@@ -427,7 +427,7 @@
       ],
       [
         "in-progress",
-        1583
+        1584
       ],
       [
         "paused",
@@ -439,7 +439,7 @@
       ],
       [
         "unknown",
-        77
+        76
       ],
       [
         "playable",
@@ -15410,52 +15410,6 @@
       "has_conflict": false
     },
     {
-      "id": "bulanci-2001--pc-windows",
-      "title": "Bulánci (2001)",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "repo-lofcz-bulanci-decomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/bulanci-pc-windows",
-              "source_id": "bulanci-lofcz",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-29"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Bulánci (2001)",
-          "platform": "PC (Windows)",
-          "type": "decomp",
-          "project": "lofcz/bulanci-decomp",
-          "project_url": "https://github.com/lofcz/bulanci-decomp",
-          "repo": "lofcz/bulanci-decomp",
-          "last_activity": "2026-12-29",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-29",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
       "id": "buffy-the-vampire-slayer-2002--xbox",
       "title": "Buffy the Vampire Slayer (2002)",
       "platform": "Xbox",
@@ -18699,6 +18653,57 @@
       "last_activity": "2026-12-29",
       "best_status": "released",
       "has_conflict": true
+    },
+    {
+      "id": "a-bug-s-life-1998--ps1",
+      "title": "A Bug's Life (1998)",
+      "platform": "PS1",
+      "projects": [
+        {
+          "id": "repo-nekiklokan-bugslife-recomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/a-bugs-life-ps1",
+              "source_id": "a-bug-s-life-nekiklokan",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "recomp",
+              "platform": "PS1",
+              "last_activity": "2026-12-29"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "A Bug's Life (1998)",
+          "platform": "PS1",
+          "type": "recomp",
+          "project": "A Bug's Life Recompiled",
+          "project_url": "https://github.com/nekiklokan/bugslife-recomp",
+          "repo": "nekiklokan/bugslife-recomp",
+          "status": "in-progress",
+          "last_activity": "2026-12-29",
+          "release": "v0.5.1-alpha",
+          "toolchain": "Psxrecomp",
+          "targets": [
+            "Windows",
+            "Linux"
+          ],
+          "conflicts": {}
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "in-progress"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-29",
+      "best_status": "in-progress",
+      "has_conflict": false
     },
     {
       "id": "3-d-ultra-radio-control-racers-1999--pc-windows",
