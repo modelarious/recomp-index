@@ -1,13 +1,13 @@
 {
   "schema": "recomp-index/v1",
-  "generated_at": "2026-12-30T13:16:57.054961+00:00",
+  "generated_at": "2026-12-30T19:17:08.278259+00:00",
   "summary": {
-    "games": 4615,
-    "projects": 5105,
+    "games": 4617,
+    "projects": 5109,
     "source_records": 5156,
     "platforms": 92,
     "sources": 4,
-    "conflicted_projects": 15
+    "conflicted_projects": 14
   },
   "sources": [
     {
@@ -35,23 +35,23 @@
     "platforms": [
       [
         "PC (Windows)",
-        809
+        808
       ],
       [
         "Xbox 360",
-        546
+        549
       ],
       [
         "PS2",
-        376
+        375
       ],
       [
         "N64",
-        368
+        367
       ],
       [
         "PS1",
-        355
+        356
       ],
       [
         "GameCube",
@@ -71,7 +71,7 @@
       ],
       [
         "Wii",
-        148
+        149
       ],
       [
         "Arcade",
@@ -95,7 +95,7 @@
       ],
       [
         "PS3",
-        90
+        91
       ],
       [
         "Mobile",
@@ -150,12 +150,12 @@
         33
       ],
       [
-        "Nintendo Switch 2",
+        "Genesis",
         30
       ],
       [
-        "Genesis",
-        29
+        "Nintendo Switch 2",
+        30
       ],
       [
         "Switch 2",
@@ -405,11 +405,11 @@
     "types": [
       [
         "recomp",
-        2246
+        2251
       ],
       [
         "decomp",
-        1941
+        1940
       ],
       [
         "port",
@@ -439,7 +439,7 @@
       ],
       [
         "unknown",
-        80
+        84
       ],
       [
         "playable",
@@ -14401,150 +14401,8 @@
       "has_conflict": false
     },
     {
-      "id": "bulanci-2001--pc-windows",
-      "title": "Bulánci (2001)",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "repo-lofcz-bulanci-decomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/bulanci-pc-windows",
-              "source_id": "bulanci-lofcz",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-30"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Bulánci (2001)",
-          "platform": "PC (Windows)",
-          "type": "decomp",
-          "project": "lofcz/bulanci-decomp",
-          "project_url": "https://github.com/lofcz/bulanci-decomp",
-          "repo": "lofcz/bulanci-decomp",
-          "last_activity": "2026-12-30",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-30",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
-      "id": "bugs-bunny-lost-in-time-1999--pc-windows",
-      "title": "Bugs Bunny: Lost in Time (1999)",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "repo-missingthedao-renowhere",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/bugs-bunny-lost-in-time-pc-windows",
-              "source_id": "bugs-bunny-lost-in-time-missingthedao",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-30"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Bugs Bunny: Lost in Time (1999)",
-          "platform": "PC (Windows)",
-          "type": "recomp",
-          "project": "MissingTheDao/reNowhere",
-          "project_url": "https://github.com/MissingTheDao/reNowhere",
-          "repo": "MissingTheDao/reNowhere",
-          "last_activity": "2026-12-30",
-          "release": "v0.4.3",
-          "targets": [
-            "Windows",
-            "Linux"
-          ],
-          "conflicts": {},
-          "status": "unknown"
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-30",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
-      "id": "breath-of-fire-dragon-quarter-2002--ps2",
-      "title": "Breath of Fire: Dragon Quarter (2002)",
-      "platform": "PS2",
-      "projects": [
-        {
-          "id": "repo-bauntiiii-bofv-matching-decomp-ai",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/breath-of-fire-dragon-quarter-ps2",
-              "source_id": "breath-of-fire-dragon-quarter-bauntiiii",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "PS2",
-              "last_activity": "2026-12-30"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Breath of Fire: Dragon Quarter (2002)",
-          "platform": "PS2",
-          "type": "decomp",
-          "project": "bauntiiii/BoFV-Decomp",
-          "project_url": "https://github.com/bauntiiii/BoFV-Matching-Decomp-AI",
-          "repo": "bauntiiii/BoFV-Matching-Decomp-AI",
-          "last_activity": "2026-12-30",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-30",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
-      "id": "breath-of-fire-iii-1997--ps1",
-      "title": "Breath of Fire III (1997)",
+      "id": "breath-of-fire-iii--ps1",
+      "title": "Breath of Fire III",
       "platform": "PS1",
       "projects": [
         {
@@ -14559,26 +14417,16 @@
               "type": "decomp",
               "platform": "PS1",
               "last_activity": "2026-12-30"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/breath-of-fire-iii-ps1",
-              "source_id": "breath-of-fire-iii-raulcorreia7",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "PS1",
-              "last_activity": "2026-12-30"
             }
           ],
           "embedded_sources": [
             "recomp.fyi",
             "unbaked"
           ],
-          "game": "Breath of Fire III (1997)",
+          "game": "Breath of Fire III",
           "platform": "PS1",
           "type": "decomp",
-          "project": "raulcorreia7/bof3-decomp",
+          "project": "bof3-decomp",
           "project_url": "https://github.com/raulcorreia7/bof3-decomp",
           "repo": "raulcorreia7/bof3-decomp",
           "status": "in-progress",
@@ -14596,16 +14444,15 @@
         "in-progress"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-30",
       "best_status": "in-progress",
       "has_conflict": false
     },
     {
-      "id": "breakers-revenge-1998--neo-geo",
-      "title": "Breakers Revenge (1998)",
+      "id": "breakers-revenge--neo-geo",
+      "title": "Breakers Revenge",
       "platform": "Neo Geo",
       "projects": [
         {
@@ -14620,38 +14467,23 @@
               "type": "recomp",
               "platform": "Neo Geo",
               "last_activity": "2026-12-30"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/breakers-revenge-neo-geo",
-              "source_id": "breakers-revenge-tmcleroy",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "Neo Geo",
-              "last_activity": "2026-12-30"
             }
           ],
           "embedded_sources": [
             "recomp.fyi"
           ],
-          "game": "Breakers Revenge (1998)",
+          "game": "Breakers Revenge",
           "platform": "Neo Geo",
           "type": "recomp",
-          "project": "tmcleroy/neogecomp",
+          "project": "neogecomp",
           "project_url": "https://github.com/tmcleroy/neogecomp",
           "repo": "tmcleroy/neogecomp",
           "status": "released",
           "last_activity": "2026-12-30",
           "release": "v1.2.0",
           "stars": 76,
-          "targets": [
-            "Windows",
-            "Linux",
-            "macOS",
-            "Android"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -14662,62 +14494,15 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-30",
       "best_status": "released",
       "has_conflict": false
     },
     {
-      "id": "borderlands-2-2012--pc-windows",
-      "title": "Borderlands 2 (2012)",
-      "platform": "PC (Windows)",
-      "projects": [
-        {
-          "id": "repo-thesaltysorcerer-bl2-decomp",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/borderlands-2-pc-windows",
-              "source_id": "borderlands-2-thesaltysorcerer",
-              "claimed": false,
-              "status": "unknown",
-              "type": "decomp",
-              "platform": "PC (Windows)",
-              "last_activity": "2026-12-30"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Borderlands 2 (2012)",
-          "platform": "PC (Windows)",
-          "type": "decomp",
-          "project": "TheSaltySorcerer/bl2_decomp",
-          "project_url": "https://github.com/TheSaltySorcerer/bl2_decomp",
-          "repo": "TheSaltySorcerer/bl2_decomp",
-          "last_activity": "2026-12-30",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "decomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-30",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
-      "id": "boom-boom-rocket-2007--xbox-360",
-      "title": "Boom Boom Rocket (2007)",
+      "id": "boom-boom-rocket--xbox-360",
+      "title": "Boom Boom Rocket",
       "platform": "Xbox 360",
       "projects": [
         {
@@ -14732,26 +14517,16 @@
               "type": "recomp",
               "platform": "Xbox 360",
               "last_activity": "2026-12-30"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/boom-boom-rocket-xbox-360",
-              "source_id": "boom-boom-rocket-caiuscodes",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-12-30"
             }
           ],
           "embedded_sources": [
             "quiver",
             "recomp.fyi"
           ],
-          "game": "Boom Boom Rocket (2007)",
+          "game": "Boom Boom Rocket",
           "platform": "Xbox 360",
           "type": "recomp",
-          "project": "CaiusCodes/Boom-Boom-Rocket-XBLA-PC-Recomp",
+          "project": "Boom-Boom-Rocket-XBLA-PC-Recomp",
           "project_url": "https://github.com/CaiusCodes/Boom-Boom-Rocket-XBLA-PC-Recomp",
           "repo": "CaiusCodes/Boom-Boom-Rocket-XBLA-PC-Recomp",
           "status": "released",
@@ -14759,12 +14534,8 @@
           "release": "v0.9.3c",
           "made": "AI-flagged",
           "stars": 5,
-          "toolchain": "Rexglue",
-          "targets": [
-            "Windows",
-            "Linux"
-          ],
-          "conflicts": {}
+          "conflicts": {},
+          "targets": []
         }
       ],
       "project_count": 1,
@@ -14775,115 +14546,15 @@
         "released"
       ],
       "sources": [
-        "awesome-decomp-games",
-        "recomp.fyi"
+        "awesome-decomp-games"
       ],
       "last_activity": "2026-12-30",
       "best_status": "released",
       "has_conflict": false
     },
     {
-      "id": "boogerman-a-pick-and-flick-adventure-1994--snes",
-      "title": "Boogerman: A Pick and Flick Adventure (1994)",
-      "platform": "SNES",
-      "projects": [
-        {
-          "id": "repo-demerest-boogerman-pc",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/boogerman-a-pick-and-flick-adventure-snes",
-              "source_id": "boogerman-a-pick-and-flick-adventure-demerest",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "SNES",
-              "last_activity": "2026-12-30"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Boogerman: A Pick and Flick Adventure (1994)",
-          "platform": "SNES",
-          "type": "recomp",
-          "project": "demerest/boogerman-pc",
-          "project_url": "https://github.com/demerest/boogerman-pc",
-          "repo": "demerest/boogerman-pc",
-          "last_activity": "2026-12-30",
-          "release": "v0.6.0",
-          "targets": [
-            "Windows",
-            "Linux"
-          ],
-          "conflicts": {},
-          "status": "unknown"
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-30",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
-      "id": "bomberman-hero-1998--n64",
-      "title": "Bomberman Hero (1998)",
-      "platform": "N64",
-      "projects": [
-        {
-          "id": "repo-wootbeer-millianhero",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/bomberman-hero-n64",
-              "source_id": "bomberman-hero-wootbeer",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "N64",
-              "last_activity": "2026-12-30"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Bomberman Hero (1998)",
-          "platform": "N64",
-          "type": "recomp",
-          "project": "wootbeer/millianhero",
-          "project_url": "https://github.com/wootbeer/millianhero",
-          "repo": "wootbeer/millianhero",
-          "last_activity": "2026-12-30",
-          "toolchain": "N64recomp",
-          "targets": [
-            "Android"
-          ],
-          "conflicts": {},
-          "status": "unknown"
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-30",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
-      "id": "bloodborne-2015--ps4",
-      "title": "Bloodborne (2015)",
+      "id": "bloodborne--ps4",
+      "title": "Bloodborne",
       "platform": "PS4",
       "projects": [
         {
@@ -14898,57 +14569,95 @@
               "type": "recomp",
               "platform": "PS4",
               "last_activity": "2026-12-30"
-            },
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/bloodborne-ps4",
-              "source_id": "bloodborne-lapothecary",
-              "claimed": false,
-              "status": "unknown",
-              "type": "port",
-              "platform": "PS4",
-              "last_activity": "2026-12-30"
             }
           ],
           "embedded_sources": [
             "recomp.fyi"
           ],
-          "game": "Bloodborne (2015)",
+          "game": "Bloodborne",
           "platform": "PS4",
-          "type": "port",
-          "project": "lapothecary/bloodborne-pc-vulkan",
+          "type": "recomp",
+          "project": "bloodborne-pc-vulkan",
           "project_url": "https://github.com/lapothecary/bloodborne-pc-vulkan",
           "repo": "lapothecary/bloodborne-pc-vulkan",
           "status": "released",
           "last_activity": "2026-12-30",
-          "release": "v1.3.9-beta",
+          "release": "v1.3.8",
           "stars": 110,
-          "targets": [
-            "Windows",
-            "Linux"
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-bloodborne-paleblood-decomp",
+          "evidence": [
+            {
+              "source": "recomp-software-decomp",
+              "source_url": "https://www.recompsoftware.com/p/paleblood/",
+              "source_id": "p/paleblood",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "decomp",
+              "platform": "PS4",
+              "last_activity": null
+            }
           ],
-          "conflicts": {
-            "type": [
-              "port",
-              "recomp"
-            ]
-          }
+          "embedded_sources": [],
+          "game": "Bloodborne",
+          "platform": "PS4",
+          "type": "decomp",
+          "project": "Paleblood",
+          "project_url": "https://www.recompsoftware.com/p/paleblood/",
+          "status": "in-progress",
+          "progress": 0.01,
+          "made": "Not stated",
+          "stars": 251,
+          "conflicts": {},
+          "targets": []
+        },
+        {
+          "id": "sig-bloodborne-bloodborne-ios-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/bloodborne-ios/",
+              "source_id": "p/bloodborne-ios",
+              "claimed": false,
+              "status": "in-progress",
+              "type": "recomp",
+              "platform": "PS4",
+              "last_activity": null
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Bloodborne",
+          "platform": "PS4",
+          "type": "recomp",
+          "project": "bloodborne-ios",
+          "project_url": "https://www.recompsoftware.com/p/bloodborne-ios/",
+          "status": "in-progress",
+          "made": "AI-assisted",
+          "stars": 8,
+          "conflicts": {},
+          "targets": []
         }
       ],
-      "project_count": 1,
+      "project_count": 3,
       "types": [
-        "port"
+        "decomp",
+        "recomp"
       ],
       "statuses": [
+        "in-progress",
         "released"
       ],
       "sources": [
         "awesome-decomp-games",
-        "recomp.fyi"
+        "recomp-software-decomp",
+        "recomp-software-recomp"
       ],
       "last_activity": "2026-12-30",
       "best_status": "released",
-      "has_conflict": true
+      "has_conflict": false
     },
     {
       "id": "black-white-2001--pc-windows",
@@ -15015,6 +14724,52 @@
       "has_conflict": false
     },
     {
+      "id": "bionicle-heroes--pc-windows",
+      "title": "Bionicle Heroes",
+      "platform": "PC (Windows)",
+      "projects": [
+        {
+          "id": "repo-opensagadev-bionicle",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/bionicle-heroes-pc-windows",
+              "source_id": "bionicle-heroes-opensagadev",
+              "claimed": false,
+              "status": "unknown",
+              "type": "decomp",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Bionicle Heroes",
+          "platform": "PC (Windows)",
+          "type": "decomp",
+          "project": "opensagadev/bionicle",
+          "project_url": "https://github.com/opensagadev/bionicle",
+          "repo": "opensagadev/bionicle",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
       "id": "ben-10-omniverse-2012--xbox-360",
       "title": "Ben 10: Omniverse (2012)",
       "platform": "Xbox 360",
@@ -15064,6 +14819,128 @@
       ],
       "last_activity": "2026-12-30",
       "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "ben-10-alien-force-vilgax-attacks--xbox-360",
+      "title": "Ben 10: Alien Force - Vilgax Attacks",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "repo-data-storage-cloud-dev-ben-10-af-va",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/ben-10-alien-force-vilgax-attacks-xbox-360-2",
+              "source_id": "ben-10-alien-force-vilgax-attacks-data-storage-cloud-dev",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Ben 10: Alien Force - Vilgax Attacks",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "Data-Storage-Cloud-Dev/Ben-10-AF-VA",
+          "project_url": "https://github.com/Data-Storage-Cloud-Dev/Ben-10-AF-VA",
+          "repo": "Data-Storage-Cloud-Dev/Ben-10-AF-VA",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "ben-10-ultimate-alien-cosmic-destruction--xbox-360",
+      "title": "Ben 10 Ultimate Alien: Cosmic Destruction",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "repo-data-storage-cloud-dev-ben-10-ultimate-alien-cosmic-destruction-native-pc-port",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/ben-10-ultimate-alien-cosmic-destruction-xbox-360-2",
+              "source_id": "ben-10-ultimate-alien-cosmic-destruction-data-storage-cloud",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Ben 10 Ultimate Alien: Cosmic Destruction",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "Data-Storage-Cloud-Dev/Ben-10-Ultimate-Alien-Cosmic-Destruction-NATIVE-PC-PORT",
+          "project_url": "https://github.com/Data-Storage-Cloud-Dev/Ben-10-Ultimate-Alien-Cosmic-Destruction-NATIVE-PC-PORT",
+          "repo": "Data-Storage-Cloud-Dev/Ben-10-Ultimate-Alien-Cosmic-Destruction-NATIVE-PC-PORT",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        },
+        {
+          "id": "sig-ben-10-ultimate-alien-cosmic-destruction-cosmic-recomp-recomp",
+          "evidence": [
+            {
+              "source": "recomp-software-recomp",
+              "source_url": "https://www.recompsoftware.com/p/cosmic-recomp/",
+              "source_id": "p/cosmic-recomp",
+              "claimed": false,
+              "status": "released",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-10-28"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Ben 10 Ultimate Alien: Cosmic Destruction",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "Cosmic Recomp",
+          "project_url": "https://www.recompsoftware.com/p/cosmic-recomp/",
+          "status": "released",
+          "last_activity": "2026-10-28",
+          "release": "v0.4.0-alpha.4Oct",
+          "made": "Not stated",
+          "stars": 32,
+          "conflicts": {},
+          "targets": []
+        }
+      ],
+      "project_count": 2,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "released",
+        "unknown"
+      ],
+      "sources": [
+        "recomp-software-recomp",
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "released",
       "has_conflict": false
     },
     {
@@ -15614,6 +15491,52 @@
       "has_conflict": false
     },
     {
+      "id": "batman-arkham-origins--xbox-360",
+      "title": "Batman: Arkham Origins",
+      "platform": "Xbox 360",
+      "projects": [
+        {
+          "id": "repo-kdot756-arkhamrecomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/batman-arkham-origins-xbox-360",
+              "source_id": "batman-arkham-origins-kdot756",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Xbox 360",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Batman: Arkham Origins",
+          "platform": "Xbox 360",
+          "type": "recomp",
+          "project": "kdot756/ArkhamRecomp",
+          "project_url": "https://github.com/kdot756/ArkhamRecomp",
+          "repo": "kdot756/ArkhamRecomp",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
       "id": "batman-begins-2005--gamecube",
       "title": "Batman Begins (2005)",
       "platform": "GameCube",
@@ -15661,27 +15584,27 @@
       "has_conflict": false
     },
     {
-      "id": "baroque-1998--ps2",
+      "id": "baroque-1998--ps1",
       "title": "Baroque (1998)",
-      "platform": "PS2",
+      "platform": "PS1",
       "projects": [
         {
           "id": "repo-perdueegg-sephirah",
           "evidence": [
             {
               "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/baroque-ps2",
+              "source_url": "https://recomp.fyi/game/baroque-ps1",
               "source_id": "baroque-perdueegg-2",
               "claimed": false,
               "status": "unknown",
               "type": "port",
-              "platform": "PS2",
+              "platform": "PS1",
               "last_activity": "2026-12-30"
             }
           ],
           "embedded_sources": [],
           "game": "Baroque (1998)",
-          "platform": "PS2",
+          "platform": "PS1",
           "type": "port",
           "project": "PerdueEgg/sephirah",
           "project_url": "https://github.com/PerdueEgg/sephirah",
@@ -16584,6 +16507,52 @@
       "has_conflict": false
     },
     {
+      "id": "armored-core-verdict-day--ps3",
+      "title": "Armored Core: Verdict Day",
+      "platform": "PS3",
+      "projects": [
+        {
+          "id": "repo-dimi-sama-mechanizedrecomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/armored-core-verdict-day-ps3-2",
+              "source_id": "armored-core-verdict-day-dimi-sama",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "PS3",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Armored Core: Verdict Day",
+          "platform": "PS3",
+          "type": "recomp",
+          "project": "Dimi-Sama/MechanizedRecomp",
+          "project_url": "https://github.com/Dimi-Sama/MechanizedRecomp",
+          "repo": "Dimi-Sama/MechanizedRecomp",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
       "id": "armored-core-v-armored-core-verdict-day--ps3",
       "title": "Armored Core V / Armored Core: Verdict Day",
       "platform": "PS3",
@@ -16837,53 +16806,6 @@
       "has_conflict": true
     },
     {
-      "id": "ar-tonelico-melody-of-elemia-2006--ps2",
-      "title": "Ar tonelico: Melody of Elemia (2006)",
-      "platform": "PS2",
-      "projects": [
-        {
-          "id": "repo-xipong-artonelico-nativeremaster",
-          "evidence": [
-            {
-              "source": "recomp.fyi",
-              "source_url": "https://recomp.fyi/game/ar-tonelico-melody-of-elemia-ps2",
-              "source_id": "ar-tonelico-melody-of-elemia-xipong",
-              "claimed": false,
-              "status": "unknown",
-              "type": "recomp",
-              "platform": "PS2",
-              "last_activity": "2026-12-30"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Ar tonelico: Melody of Elemia (2006)",
-          "platform": "PS2",
-          "type": "recomp",
-          "project": "Xipong/ArTonelico-NativeRemaster",
-          "project_url": "https://github.com/Xipong/ArTonelico-NativeRemaster",
-          "repo": "Xipong/ArTonelico-NativeRemaster",
-          "last_activity": "2026-12-30",
-          "release": "contributor-5066543",
-          "conflicts": {},
-          "status": "unknown",
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "unknown"
-      ],
-      "sources": [
-        "recomp.fyi"
-      ],
-      "last_activity": "2026-12-30",
-      "best_status": "unknown",
-      "has_conflict": false
-    },
-    {
       "id": "ape-escape-2-2002--ps2",
       "title": "Ape Escape 2 (2002)",
       "platform": "PS2",
@@ -16918,6 +16840,52 @@
       "project_count": 1,
       "types": [
         "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "ape-escape-2--ps2",
+      "title": "Ape Escape 2",
+      "platform": "PS2",
+      "projects": [
+        {
+          "id": "repo-goodshepherd23-apeescape2-recomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/ape-escape-2-ps2-2",
+              "source_id": "ape-escape-2-goodshepherd23",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "PS2",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Ape Escape 2",
+          "platform": "PS2",
+          "type": "recomp",
+          "project": "goodshepherd23/ApeEscape2-Recomp",
+          "project_url": "https://github.com/goodshepherd23/ApeEscape2-Recomp",
+          "repo": "goodshepherd23/ApeEscape2-Recomp",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
       ],
       "statuses": [
         "unknown"
@@ -16996,6 +16964,52 @@
       ],
       "last_activity": "2026-12-30",
       "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "another-code-r-a-journey-into-lost-memories--wii",
+      "title": "Another Code: R - A Journey into Lost Memories",
+      "platform": "Wii",
+      "projects": [
+        {
+          "id": "repo-olivergrosche-another-code-r-port",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/another-code-r-a-journey-into-lost-memories-wii",
+              "source_id": "another-code-r-a-journey-into-lost-memor-olivergrosche",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Wii",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Another Code: R - A Journey into Lost Memories",
+          "platform": "Wii",
+          "type": "recomp",
+          "project": "olivergrosche/another-code-r-port",
+          "project_url": "https://github.com/olivergrosche/another-code-r-port",
+          "repo": "olivergrosche/another-code-r-port",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "unknown",
       "has_conflict": false
     },
     {
@@ -17178,6 +17192,52 @@
       "has_conflict": false
     },
     {
+      "id": "alias--ps2",
+      "title": "Alias",
+      "platform": "PS2",
+      "projects": [
+        {
+          "id": "repo-byrgenwerth-labs-alias-prototype-decomp",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/alias-ps2",
+              "source_id": "alias-byrgenwerth-labs",
+              "claimed": false,
+              "status": "unknown",
+              "type": "decomp",
+              "platform": "PS2",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Alias",
+          "platform": "PS2",
+          "type": "decomp",
+          "project": "Byrgenwerth-Labs/alias-prototype-decomp",
+          "project_url": "https://github.com/Byrgenwerth-Labs/alias-prototype-decomp",
+          "repo": "Byrgenwerth-Labs/alias-prototype-decomp",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
       "id": "alex-kidd-in-miracle-world-1986--master-system",
       "title": "Alex Kidd in Miracle World (1986)",
       "platform": "Master System",
@@ -17327,6 +17387,52 @@
       "project_count": 1,
       "types": [
         "decomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "age-of-wonders--pc-windows",
+      "title": "Age of Wonders",
+      "platform": "PC (Windows)",
+      "projects": [
+        {
+          "id": "repo-int19h-open-aow",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/age-of-wonders-pc-windows",
+              "source_id": "age-of-wonders-int19h",
+              "claimed": false,
+              "status": "unknown",
+              "type": "port",
+              "platform": "PC (Windows)",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Age of Wonders",
+          "platform": "PC (Windows)",
+          "type": "port",
+          "project": "int19h/open-aow",
+          "project_url": "https://github.com/int19h/open-aow",
+          "repo": "int19h/open-aow",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "port"
       ],
       "statuses": [
         "unknown"
@@ -17502,6 +17608,98 @@
       ],
       "last_activity": "2026-12-30",
       "best_status": "released",
+      "has_conflict": false
+    },
+    {
+      "id": "advanced-daisenryaku--genesis",
+      "title": "Advanced Daisenryaku",
+      "platform": "Genesis",
+      "projects": [
+        {
+          "id": "repo-saintzou86-code-advanced-daisenryaku-hd-cn",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/advanced-daisenryaku-genesis",
+              "source_id": "advanced-daisenryaku-saintzou86-code",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "Genesis",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "Advanced Daisenryaku",
+          "platform": "Genesis",
+          "type": "recomp",
+          "project": "saintzou86-code/advanced-daisenryaku-hd-cn",
+          "project_url": "https://github.com/saintzou86-code/advanced-daisenryaku-hd-cn",
+          "repo": "saintzou86-code/advanced-daisenryaku-hd-cn",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "unknown",
+      "has_conflict": false
+    },
+    {
+      "id": "actraiser-2--snes",
+      "title": "ActRaiser 2",
+      "platform": "SNES",
+      "projects": [
+        {
+          "id": "repo-ucraneo83-actraiser2-enhanced",
+          "evidence": [
+            {
+              "source": "recomp.fyi",
+              "source_url": "https://recomp.fyi/game/actraiser-2-snes",
+              "source_id": "actraiser-2-ucraneo83",
+              "claimed": false,
+              "status": "unknown",
+              "type": "recomp",
+              "platform": "SNES",
+              "last_activity": "2026-12-30"
+            }
+          ],
+          "embedded_sources": [],
+          "game": "ActRaiser 2",
+          "platform": "SNES",
+          "type": "recomp",
+          "project": "ucraneo83/ActRaiser2-Enhanced",
+          "project_url": "https://github.com/ucraneo83/ActRaiser2-Enhanced",
+          "repo": "ucraneo83/ActRaiser2-Enhanced",
+          "last_activity": "2026-12-30",
+          "conflicts": {},
+          "status": "unknown",
+          "targets": []
+        }
+      ],
+      "project_count": 1,
+      "types": [
+        "recomp"
+      ],
+      "statuses": [
+        "unknown"
+      ],
+      "sources": [
+        "recomp.fyi"
+      ],
+      "last_activity": "2026-12-30",
+      "best_status": "unknown",
       "has_conflict": false
     },
     {
@@ -156519,54 +156717,6 @@
       "has_conflict": false
     },
     {
-      "id": "ben-10-ultimate-alien-cosmic-destruction--xbox-360",
-      "title": "Ben 10 Ultimate Alien: Cosmic Destruction",
-      "platform": "Xbox 360",
-      "projects": [
-        {
-          "id": "sig-ben-10-ultimate-alien-cosmic-destruction-cosmic-recomp-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/cosmic-recomp/",
-              "source_id": "p/cosmic-recomp",
-              "claimed": false,
-              "status": "released",
-              "type": "recomp",
-              "platform": "Xbox 360",
-              "last_activity": "2026-10-28"
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Ben 10 Ultimate Alien: Cosmic Destruction",
-          "platform": "Xbox 360",
-          "type": "recomp",
-          "project": "Cosmic Recomp",
-          "project_url": "https://www.recompsoftware.com/p/cosmic-recomp/",
-          "status": "released",
-          "last_activity": "2026-10-28",
-          "release": "v0.4.0-alpha.4Oct",
-          "made": "Not stated",
-          "stars": 32,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 1,
-      "types": [
-        "recomp"
-      ],
-      "statuses": [
-        "released"
-      ],
-      "sources": [
-        "recomp-software-recomp"
-      ],
-      "last_activity": "2026-10-28",
-      "best_status": "released",
-      "has_conflict": false
-    },
-    {
       "id": "abuse-abuse-sdl2--pc-windows",
       "title": "Abuse (Abuse (SDL2))",
       "platform": "PC (Windows)",
@@ -242946,81 +243096,6 @@
       ],
       "sources": [
         "recomp-software-decomp"
-      ],
-      "last_activity": null,
-      "best_status": "in-progress",
-      "has_conflict": false
-    },
-    {
-      "id": "bloodborne--ps4",
-      "title": "Bloodborne",
-      "platform": "PS4",
-      "projects": [
-        {
-          "id": "sig-bloodborne-paleblood-decomp",
-          "evidence": [
-            {
-              "source": "recomp-software-decomp",
-              "source_url": "https://www.recompsoftware.com/p/paleblood/",
-              "source_id": "p/paleblood",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "decomp",
-              "platform": "PS4",
-              "last_activity": null
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Bloodborne",
-          "platform": "PS4",
-          "type": "decomp",
-          "project": "Paleblood",
-          "project_url": "https://www.recompsoftware.com/p/paleblood/",
-          "status": "in-progress",
-          "progress": 0.01,
-          "made": "Not stated",
-          "stars": 251,
-          "conflicts": {},
-          "targets": []
-        },
-        {
-          "id": "sig-bloodborne-bloodborne-ios-recomp",
-          "evidence": [
-            {
-              "source": "recomp-software-recomp",
-              "source_url": "https://www.recompsoftware.com/p/bloodborne-ios/",
-              "source_id": "p/bloodborne-ios",
-              "claimed": false,
-              "status": "in-progress",
-              "type": "recomp",
-              "platform": "PS4",
-              "last_activity": null
-            }
-          ],
-          "embedded_sources": [],
-          "game": "Bloodborne",
-          "platform": "PS4",
-          "type": "recomp",
-          "project": "bloodborne-ios",
-          "project_url": "https://www.recompsoftware.com/p/bloodborne-ios/",
-          "status": "in-progress",
-          "made": "AI-assisted",
-          "stars": 8,
-          "conflicts": {},
-          "targets": []
-        }
-      ],
-      "project_count": 2,
-      "types": [
-        "decomp",
-        "recomp"
-      ],
-      "statuses": [
-        "in-progress"
-      ],
-      "sources": [
-        "recomp-software-decomp",
-        "recomp-software-recomp"
       ],
       "last_activity": null,
       "best_status": "in-progress",
